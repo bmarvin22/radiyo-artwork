@@ -1781,3 +1781,5 @@ This folder grows in state batches. The app repository's `batches/` folder recor
 | Radioeins | `radioeins.webp` | 192x192 PNG (upscaled) | https://www.radioeins.de/content/dam/rbb/rbb/logos/touch/rad-192.png |
 | Berliner Rundfunk - Non-Stop Musik | `berliner-rundfunk-non-stop-musik.webp` | 1024x768 WEBP | https://images.berliner-rundfunk.de/files/2024-03/spree-river-with-rathausbrucke-in-berlin-2023-11-27-05-21-53-utc.jpg?crop=2667%2C2000%2Ccenter%2Cmiddle&h=&rect=center%2Cmiddle%2C2667%2C2000&w=800&width=1024 |
 | radio 3 \| rbb \| LQ | `radio-3-rbb-lq.webp` | 1920x1080 JPEG | https://www.radiodrei.de/content/dam/rbb/rbb/rbb24/2026/2026_10/rbb-reporter/gen-z-protest-brandenburger-tor-berlin.jpg.jpg/img.jpg |
+| SR1 | `sr1.webp` | 479x282 PNG | https://www.sr.de/sr/static/svg/logos/SR_3_invertiert.svg |
+| OnkelsRadio Saarbrigge | `onkelsradio-saarbrigge.webp` | 852x852 PNG | https://www.radio.de/assets/images/station_avatar.svg |

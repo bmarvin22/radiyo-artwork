@@ -3519,6 +3519,13 @@
       "source": "https://image.atsw.de/atsw/production/2024-07/bigfm-sl-web-clean-1600x1600_1.jpg?crop=1600%2C1200%2C0%2C200&h=&rect=0%2C200%2C1600%2C1200&w=800&width=1024"
     },
     {
+      "id": "eefe756b-2390-4558-9c63-beb71d961ed2",
+      "name": "BigFM Saarland",
+      "file": "de/bigfm-saarland.webp",
+      "original": "1024x768 WEBP",
+      "source": "https://image.atsw.de/atsw/production/2024-07/bigfm-sl-web-clean-1600x1600_1.jpg?crop=1600%2C1200%2C0%2C200&h=&rect=0%2C200%2C1600%2C1200&w=800&width=1024"
+    },
+    {
       "id": "886d733b-8151-47ae-b1e0-58834f73dd9e",
       "name": "bigFM Slow Jamz",
       "file": "de/bigfm-xmas.webp",
@@ -8284,6 +8291,13 @@
       "file": "de/once-fm.webp",
       "original": "2048x2048 PNG",
       "source": "https://assets.laut.fm/63b5467eb2c4ee79fdae8caa4fb74f72"
+    },
+    {
+      "id": "9dca2337-15b9-4c4a-a841-61fa0605fb54",
+      "name": "OnkelsRadio Saarbrigge",
+      "file": "de/onkelsradio-saarbrigge.webp",
+      "original": "852x852 PNG",
+      "source": "https://www.radio.de/assets/images/station_avatar.svg"
     },
     {
       "id": "3325d215-7e62-477f-8c4f-48412839b5d0",
@@ -13121,6 +13135,13 @@
       "file": "de/sr3-saarlandwelle-128k.webp",
       "original": "500x281 JPEG (upscaled)",
       "source": "https://www.sr.de/sr/logo_sr_socialmedia_share100~_v-sr__169__500.jpeg"
+    },
+    {
+      "id": "d1edcf5b-d7e5-4ea7-9b3b-5913c2ecf9f6",
+      "name": "SR1",
+      "file": "de/sr1.webp",
+      "original": "479x282 PNG",
+      "source": "https://www.sr.de/sr/static/svg/logos/SR_3_invertiert.svg"
     },
     {
       "id": "8b2d3a89-9a48-11e8-a767-52543be04c81",
