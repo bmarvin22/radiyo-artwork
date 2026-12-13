@@ -1552,3 +1552,68 @@ This folder grows in state batches. The app repository's `batches/` folder recor
 | radio SAW - Good Life | `radio-saw-weihnachten.webp` | 192x192 PNG (upscaled) | https://www.radiosaw.de/android-icon-192x192.png |
 | radio SAW Region Anhalt/Wittenberg | `radio-saw-region-anhalt-wittenberg.webp` | 200x200 WEBP (upscaled) | https://backend.radiosaw.de/sites/default/files/styles/square_tiny_200_x_200/public/2023-11/radio-saw-simulcast-anhalt-wittenberg.png.webp |
 | MDF1 HD - Regionalfernsehen Magdeburg | `mdf1-hd-regionalfernsehen-magdeburg.webp` | 120x120 PNG (upscaled) | https://www.mdf1.de/img/apple-touch-icon-120x120.png |
+| 80s80s Christmas | `80s80s-christmas.webp` | 1024x768 WEBP | https://images.80s80s.de/files/2020-04/80s80s_fallback.jpg?crop=1440%2C1080%2C292%2C0&h=&rect=292%2C0%2C1440%2C1080&w=800&width=1024 |
+| NDR 1 Welle Nord | `ndr-1-welle-nord.webp` | 1920x1080 WEBP | https://images.ndr.de/image/ead95faa-16d2-4168-b84d-ac24a4cfc780/AAABkXg5Tt0/AAABnSSvrFg/16x9-big/ndrlogo120.webp?width=1920 |
+| 80s80s Depeche Mode | `80s80s-christmas.webp` | 1024x768 WEBP | https://images.80s80s.de/files/2020-04/80s80s_fallback.jpg?crop=1440%2C1080%2C292%2C0&h=&rect=292%2C0%2C1440%2C1080&w=800&width=1024 |
+| NDR Info (Schleswig-Holstein) | `ndr-info-schleswig-holstein.webp` | 1920x1080 WEBP | https://images.ndr.de/image/e03539c6-eebc-482a-911f-4b4d115c1c7d/AAABnoyc4w4/AAABnSSvrFg/16x9-big/logoinfotv100.webp?width=1920 |
+| 80s80s Michael Jackson | `80s80s-michael-jackson.webp` | 512x512 PNG | https://upload.80s80s.de/production/static/1796397155317/icons/icon_512.ewwAEi8A30w.png |
+| delta radio | `delta-radio.webp` | 1024x768 WEBP | https://images.deltaradio.de/files/2020-10/deltaradio.jpg?crop=1276%2C957%2C0%2C73&h=&rect=0%2C73%2C1276%2C957&w=800&width=1024 |
+| 80s80s NDW | `80s80s-christmas.webp` | 1024x768 WEBP | https://images.80s80s.de/files/2020-04/80s80s_fallback.jpg?crop=1440%2C1080%2C292%2C0&h=&rect=292%2C0%2C1440%2C1080&w=800&width=1024 |
+| 90s90s Black & RnB HQ | `90s90s-black-rnb-hq.webp` | 1024x1024 WEBP | https://images.90s90s.de/files/2019-03/FFD_Logo_schraeg_CMYK_1.png?crop=1200%2C1200%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C1200%2C1200&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| delta radio Grunge | `delta-radio.webp` | 1024x768 WEBP | https://images.deltaradio.de/files/2020-10/deltaradio.jpg?crop=1276%2C957%2C0%2C73&h=&rect=0%2C73%2C1276%2C957&w=800&width=1024 |
+| 90s90s Christmas | `90s90s-black-rnb-hq.webp` | 1024x1024 WEBP | https://images.90s90s.de/files/2019-03/FFD_Logo_schraeg_CMYK_1.png?crop=1200%2C1200%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C1200%2C1200&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| 80s80s EBM | `80s80s-christmas.webp` | 1024x768 WEBP | https://images.80s80s.de/files/2020-04/80s80s_fallback.jpg?crop=1440%2C1080%2C292%2C0&h=&rect=292%2C0%2C1440%2C1080&w=800&width=1024 |
+| 90s90s IBIZA | `90s90s-ibiza.webp` | 1440x1080 WEBP | https://images.90s90s.de/files/2026-06/90s90s_ibiza_1920x1080.jpg?crop=1440%2C1080%2C239%2C0&rect=239%2C0%2C1440%2C1080 |
+| NDR 1 Welle Nord \| Lübeck | `ndr-1-welle-nord-lubeck.webp` | 1920x1080 WEBP | https://images.ndr.de/image/19dbb61c-880c-4653-a9d6-ef6f9dadcbc9/AAABl4hb08I/AAABnSSvrFg/16x9-big/logo-visual-radio-fallback-100.webp?width=1920 |
+| Radio Lübeck | `radio-lubeck.webp` | 1024x1024 PNG | https://cms.ekko.nuuk.de/api/media/file/radio-luebeck-logo-square-1028.png |
+| 90s90s - HIPHOP-ESSENTIALS | `90s90s-hiphop-essentials.webp` | 1080x1080 WEBP | https://images.90s90s.de/files/2026-10/90s90s_hiphop-essentials_1920x1080.jpg?crop=1080%2C1080%2C422%2C0&rect=422%2C0%2C1080%2C1080 |
+| delta radio Alternative | `delta-radio.webp` | 1024x768 WEBP | https://images.deltaradio.de/files/2020-10/deltaradio.jpg?crop=1276%2C957%2C0%2C73&h=&rect=0%2C73%2C1276%2C957&w=800&width=1024 |
+| R.SH Live | `r-sh-live.webp` | 600x600 PNG | https://agginfo.quantumcast.cloud/m/rc/branding/f7bd28cb-fb50-443b-80d7-748114a83b17/rsh_live_600x600.png |
+| delta radio Indie | `delta-radio.webp` | 1024x768 WEBP | https://images.deltaradio.de/files/2020-10/deltaradio.jpg?crop=1276%2C957%2C0%2C73&h=&rect=0%2C73%2C1276%2C957&w=800&width=1024 |
+| 90s90s The Beat | `90s90s-black-rnb-hq.webp` | 1024x1024 WEBP | https://images.90s90s.de/files/2019-03/FFD_Logo_schraeg_CMYK_1.png?crop=1200%2C1200%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C1200%2C1200&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| Radio BOB! SH Livestream | `radio-bob-sh-livestream.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| 80s80s Bowie | `80s80s-christmas.webp` | 1024x768 WEBP | https://images.80s80s.de/files/2020-04/80s80s_fallback.jpg?crop=1440%2C1080%2C292%2C0&h=&rect=292%2C0%2C1440%2C1080&w=800&width=1024 |
+| 90s90s - TECHNO - ESSENTIALS | `90s90s-techno-essentials.webp` | 1080x1080 WEBP | https://images.90s90s.de/files/2025-10/90s90s-channel-player-technoessentialstomwax.jpg?crop=1080%2C1080%2C420%2C0&rect=420%2C0%2C1080%2C1080 |
+| RSH Sylt | `rsh-sylt.webp` | 1024x768 WEBP | https://images.rsh.de/files/2019-06/rsh_fallback.jpg?crop=1120%2C840%2C370%2C0&h=&rect=370%2C0%2C1120%2C840&w=800&width=1024 |
+| 80s80s Prince | `80s80s-christmas.webp` | 1024x768 WEBP | https://images.80s80s.de/files/2020-04/80s80s_fallback.jpg?crop=1440%2C1080%2C292%2C0&h=&rect=292%2C0%2C1440%2C1080&w=800&width=1024 |
+| 90s90s Boygroups | `90s90s-black-rnb-hq.webp` | 1024x1024 WEBP | https://images.90s90s.de/files/2019-03/FFD_Logo_schraeg_CMYK_1.png?crop=1200%2C1200%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C1200%2C1200&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| delta radio At Home | `delta-radio.webp` | 1024x768 WEBP | https://images.deltaradio.de/files/2020-10/deltaradio.jpg?crop=1276%2C957%2C0%2C73&h=&rect=0%2C73%2C1276%2C957&w=800&width=1024 |
+| delta radio Föhnfrisur | `delta-radio.webp` | 1024x768 WEBP | https://images.deltaradio.de/files/2020-10/deltaradio.jpg?crop=1276%2C957%2C0%2C73&h=&rect=0%2C73%2C1276%2C957&w=800&width=1024 |
+| delta radio HIP HOP | `delta-radio.webp` | 1024x768 WEBP | https://images.deltaradio.de/files/2020-10/deltaradio.jpg?crop=1276%2C957%2C0%2C73&h=&rect=0%2C73%2C1276%2C957&w=800&width=1024 |
+| Schlagerradio Schleswig-Holstein | `schlagerradio-schleswig-holstein.webp` | 1548x1214 WEBP | https://www.schlagerradio.de/wp-content/themes/ella-radio-theme/assets/images/logo-with-slogan.png?v=2 |
+| NDR 1 Welle Nord Norderstedt | `ndr-1-welle-nord.webp` | 1920x1080 WEBP | https://images.ndr.de/image/ead95faa-16d2-4168-b84d-ac24a4cfc780/AAABkXg5Tt0/AAABnSSvrFg/16x9-big/ndrlogo120.webp?width=1920 |
+| NDR 1 Welle Nord Flensburg | `ndr-1-welle-nord-flensburg.webp` | 256x256 PNG | https://www.ndr.de/resources/assets/resources/images/favicon/favicon.svg |
+| NORA Oldies | `nora-oldies.webp` | 1024x768 WEBP | https://images.norawebstreams.de/files/2020-04/nora_fallback.jpg?crop=1440%2C1080%2Ccenter%2Cmiddle&h=&rect=center%2Cmiddle%2C1440%2C1080&w=800&width=1024 |
+| NDR 1 Welle Nord (Kiel) | `ndr-1-welle-nord.webp` | 1920x1080 WEBP | https://images.ndr.de/image/ead95faa-16d2-4168-b84d-ac24a4cfc780/AAABkXg5Tt0/AAABnSSvrFg/16x9-big/ndrlogo120.webp?width=1920 |
+| Sprollywood | `sprollywood.webp` | 600x600 PNG | https://assets.laut.fm/b94f782f42ccda4118a8c06c8c0ad652 |
+| RADIO SYLT | `radio-sylt.webp` | 2500x2500 PNG | https://i.ibb.co/ynYVwzGY/Radio-Sylt-Logo-2500px.png |
+| Freies Radio FRATZ - Flensburg | `freies-radio-fratz-flensburg.webp` | 512x512 PNG | https://radio-fratz.de/wp-content/uploads/2026/05/cropped-lono_old_tr.png |
+| NORA Webstream | `nora-oldies.webp` | 1024x768 WEBP | https://images.norawebstreams.de/files/2020-04/nora_fallback.jpg?crop=1440%2C1080%2Ccenter%2Cmiddle&h=&rect=center%2Cmiddle%2C1440%2C1080&w=800&width=1024 |
+| NDR Fernsehen SH | `ndr-1-welle-nord-flensburg.webp` | 256x256 PNG | https://www.ndr.de/resources/assets/resources/images/favicon/favicon.svg |
+| RADIOBOB! SH | `radio-bob-sh-livestream.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| R.SH auf Sylt | `rsh-sylt.webp` | 1024x768 WEBP | https://images.rsh.de/files/2019-06/rsh_fallback.jpg?crop=1120%2C840%2C370%2C0&h=&rect=370%2C0%2C1120%2C840&w=800&width=1024 |
+| Freies Radio Neumünster | `freies-radio-neumunster.webp` | 512x512 PNG | https://freiesradio-nms.de/wp-content/uploads/2019/05/cropped-FRN_Social-Media-Button.png |
+| AC+ | `ac.webp` | 2000x2000 PNG | https://img.webme.com/pic/a/ac-plus/AC-PLUS_Icon2022.png |
+| Lübeck FM | `lubeck-fm.webp` | 512x512 PNG | https://www.mediahub-hl.de/_assets/55677024bca418fec9b8238ffe29059a/Icons/favicon.png |
+| R.SH Top 40 | `rsh-sylt.webp` | 1024x768 WEBP | https://images.rsh.de/files/2019-06/rsh_fallback.jpg?crop=1120%2C840%2C370%2C0&h=&rect=370%2C0%2C1120%2C840&w=800&width=1024 |
+| R.SH Musik-Mix-Nonstop | `rsh-sylt.webp` | 1024x768 WEBP | https://images.rsh.de/files/2019-06/rsh_fallback.jpg?crop=1120%2C840%2C370%2C0&h=&rect=370%2C0%2C1120%2C840&w=800&width=1024 |
+| NORA 80er | `nora-oldies.webp` | 1024x768 WEBP | https://images.norawebstreams.de/files/2020-04/nora_fallback.jpg?crop=1440%2C1080%2Ccenter%2Cmiddle&h=&rect=center%2Cmiddle%2C1440%2C1080&w=800&width=1024 |
+| midnox Radio | `midnox-radio.webp` | 1024x1024 PNG | https://midnox.de/midnox_radio_logo.png |
+| delta radio X-Mas | `delta-radio.webp` | 1024x768 WEBP | https://images.deltaradio.de/files/2020-10/deltaradio.jpg?crop=1276%2C957%2C0%2C73&h=&rect=0%2C73%2C1276%2C957&w=800&width=1024 |
+| Radio Bob! M. Sammet | `radio-bob-m-sammet.webp` | 600x600 PNG | https://agginfo.quantumcast.cloud/m/rc/branding/4e0fa665-6c43-413d-b797-fa261e34e78d/bob_2000er-rock_600x600.png |
+| Radiopluna | `radiopluna.webp` | 1280x1024 PNG | https://radiopluna.de/themes/new_musikstyle_weihnachten/images/logo_rp.avif |
+| delta radio Countdown | `delta-radio.webp` | 1024x768 WEBP | https://images.deltaradio.de/files/2020-10/deltaradio.jpg?crop=1276%2C957%2C0%2C73&h=&rect=0%2C73%2C1276%2C957&w=800&width=1024 |
+| R.SH - Oldies | `r-sh-oldies.webp` | 1400x1400 PNG | https://agginfo.quantumcast.cloud/m/rc/branding/4ff5a96d-8a99-4de1-a46f-4ab7f53fac71/rsh_oldies_1400x1400.png |
+| delta radio deutsch | `delta-radio.webp` | 1024x768 WEBP | https://images.deltaradio.de/files/2020-10/deltaradio.jpg?crop=1276%2C957%2C0%2C73&h=&rect=0%2C73%2C1276%2C957&w=800&width=1024 |
+| R.SH Mittmann Mix | `rsh-sylt.webp` | 1024x768 WEBP | https://images.rsh.de/files/2019-06/rsh_fallback.jpg?crop=1120%2C840%2C370%2C0&h=&rect=370%2C0%2C1120%2C840&w=800&width=1024 |
+| Kiel FM | `lubeck-fm.webp` | 512x512 PNG | https://www.mediahub-ki.de/_assets/55677024bca418fec9b8238ffe29059a/Icons/favicon.png |
+| R.SH 80er | `rsh-sylt.webp` | 1024x768 WEBP | https://images.rsh.de/files/2019-06/rsh_fallback.jpg?crop=1120%2C840%2C370%2C0&h=&rect=370%2C0%2C1120%2C840&w=800&width=1024 |
+| R.SH 90er | `rsh-sylt.webp` | 1024x768 WEBP | https://images.rsh.de/files/2019-06/rsh_fallback.jpg?crop=1120%2C840%2C370%2C0&h=&rect=370%2C0%2C1120%2C840&w=800&width=1024 |
+| Radio Bob! unplugged | `radio-bob-m-sammet.webp` | 600x600 PNG | https://agginfo.quantumcast.cloud/m/rc/branding/4e0fa665-6c43-413d-b797-fa261e34e78d/bob_2000er-rock_600x600.png |
+| Radio Regentrude | `radio-regentrude.webp` | 316x315 PNG | https://www.radioregentrude.de/wp-content/uploads/2026/04/RadioGarden_app_logo.png |
+| R.SH Dance | `rsh-sylt.webp` | 1024x768 WEBP | https://images.rsh.de/files/2019-06/rsh_fallback.jpg?crop=1120%2C840%2C370%2C0&h=&rect=370%2C0%2C1120%2C840&w=800&width=1024 |
+| R.SH Relax | `rsh-sylt.webp` | 1024x768 WEBP | https://images.rsh.de/files/2019-06/rsh_fallback.jpg?crop=1120%2C840%2C370%2C0&h=&rect=370%2C0%2C1120%2C840&w=800&width=1024 |
+| R.SH Gute-Laune | `rsh-sylt.webp` | 1024x768 WEBP | https://images.rsh.de/files/2019-06/rsh_fallback.jpg?crop=1120%2C840%2C370%2C0&h=&rect=370%2C0%2C1120%2C840&w=800&width=1024 |
+| R.SH Fresh | `rsh-sylt.webp` | 1024x768 WEBP | https://images.rsh.de/files/2019-06/rsh_fallback.jpg?crop=1120%2C840%2C370%2C0&h=&rect=370%2C0%2C1120%2C840&w=800&width=1024 |
+| R.SH Deutsch | `rsh-sylt.webp` | 1024x768 WEBP | https://images.rsh.de/files/2019-06/rsh_fallback.jpg?crop=1120%2C840%2C370%2C0&h=&rect=370%2C0%2C1120%2C840&w=800&width=1024 |
+| I love radio | `i-love-radio.webp` | 96x96 PNG (upscaled) | https://ilovemusic.de/favicon.png |
