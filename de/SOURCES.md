@@ -1783,3 +1783,5 @@ This folder grows in state batches. The app repository's `batches/` folder recor
 | radio 3 \| rbb \| LQ | `radio-3-rbb-lq.webp` | 1920x1080 JPEG | https://www.radiodrei.de/content/dam/rbb/rbb/rbb24/2026/2026_10/rbb-reporter/gen-z-protest-brandenburger-tor-berlin.jpg.jpg/img.jpg |
 | SR1 | `sr1.webp` | 479x282 PNG | https://www.sr.de/sr/static/svg/logos/SR_3_invertiert.svg |
 | OnkelsRadio Saarbrigge | `onkelsradio-saarbrigge.webp` | 852x852 PNG | https://www.radio.de/assets/images/station_avatar.svg |
+| antenne Thüringen Rock | `antenne-thuringen-rock.webp` | 100x100 WEBP (upscaled) | https://www.antennethueringen.de/img/Logo-Thueringer-HC_1599.jpg |
+| Chartradio24 | `chartradio24.webp` | 640x640 PNG | https://meinradio.com/?mr_logo=christmasradio24 |

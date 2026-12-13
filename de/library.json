@@ -2840,6 +2840,13 @@
       "source": "https://www.antennethueringen.de/img/Logo-Thueringer-HC_1599.jpg"
     },
     {
+      "id": "eb0aec91-0e75-11e8-ae97-52543be04c81",
+      "name": "antenne Thüringen Rock",
+      "file": "de/antenne-thuringen-rock.webp",
+      "original": "100x100 WEBP (upscaled)",
+      "source": "https://www.antennethueringen.de/img/Logo-Thueringer-HC_1599.jpg"
+    },
+    {
       "id": "aeb71f1f-0e78-11e8-ae97-52543be04c81",
       "name": "antenne Thüringen Weihnachtshits",
       "file": "de/antenne-thuringen-weihnachtshits.webp",
@@ -3909,6 +3916,13 @@
       "file": "de/charivari-regensburg.webp",
       "original": "1000x1000 PNG",
       "source": "https://www.charivari.com/storage/thumbs/1000x1000/r:1794242665/bdvapd50myczm.png"
+    },
+    {
+      "id": "c0f6174a-1f6f-489f-ae27-61476db345a3",
+      "name": "Chartradio24",
+      "file": "de/chartradio24.webp",
+      "original": "640x640 PNG",
+      "source": "https://meinradio.com/?mr_logo=christmasradio24"
     },
     {
       "id": "cb72f281-e0c3-4e16-bc9a-3e2665da2008",
