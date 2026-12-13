@@ -1181,6 +1181,13 @@
       "source": "https://i.ibb.co/b7gfKT6/TOP-100-DJ-CHARTS-GPT.jpg"
     },
     {
+      "id": "d06dd5cb-97f4-48f6-8146-ec89e7b94cc0",
+      "name": "-- # TOP 100 CHARTS --- DJ MIXES -- Pop, Rock, Dance, House, Techno, Trance, Electro, Hip-Hop, Rap, RnB, Reggaeton, Latin, Jazz, Blues, Soul, Funk, Metal, Indie, Alternative, Chillout, Lounge, Ambient, Classical, Acoustic, Party, Hits, Charts, Oldies, 80s, 90s, EDM, Club, Deep House, Tropical, Mood, Love Songs, Workout, Relax",
+      "file": "de/top-100-charts-dj-mixes-pop-rock.webp",
+      "original": "1000×1000 PNG",
+      "source": "https://i.ibb.co/m5695X1x/T100-BRR-CH.png"
+    },
+    {
       "id": "3233b11e-bfc7-48e9-ab2b-42b60807b2f7",
       "name": "!DEEJAY MIXES!",
       "file": "de/remix-mashup-radio.webp",
@@ -2000,6 +2007,13 @@
       "source": "https://www.charivari.de/wp-content/uploads/2024/05/955charivari-tom-novy-chillout-mix-1200x628-1.jpg"
     },
     {
+      "id": "a6d1b200-17e6-434b-9de2-9c52344e36fe",
+      "name": "95.5 Charivari Tom Novy Club Mix",
+      "file": "de/95-5-charivari-tom-novy-club-mix.webp",
+      "original": "1200x628 JPEG",
+      "source": "https://www.charivari.de/wp-content/uploads/2024/05/955charivari-tom-novy-club-mix-1200x628-1.jpg"
+    },
+    {
       "id": "ec92b295-eb66-4201-8090-29b410d10336",
       "name": "95.9 RTL",
       "file": "de/95-9-rtl.webp",
@@ -2406,11 +2420,25 @@
       "source": "https://i.postimg.cc/TYJQSsJx/1000002936.webp"
     },
     {
+      "id": "78d27eb0-ad49-4188-be72-38f7137e4164",
+      "name": "Antenne Bayern",
+      "file": "de/antenne-bayern.webp",
+      "original": "800×800 WEBP",
+      "source": "https://i.postimg.cc/TYJQSsJx/1000002936.webp"
+    },
+    {
       "id": "2446bc54-bfbb-41b4-afac-4a1c0fb4b141",
       "name": "Antenne Bayern - Bayern Sound",
       "file": "de/antenne-bayern-bayern-sound.webp",
       "original": "300x300 WEBP",
       "source": "https://cdn-profiles.tunein.com/s309706/images/logod.jpg?t=637538489160000000"
+    },
+    {
+      "id": "9615dc04-0601-11e8-ae97-52543be04c81",
+      "name": "Antenne Bayern - Classic Rock Live (MP3)",
+      "file": "de/antenne-bayern-classic-rock-live-mp3.webp",
+      "original": "180x180 PNG (upscaled)",
+      "source": "http://www.antenne.de/logos/station-antenne-bayern/apple-touch-icon.png"
     },
     {
       "id": "9611d8eb-0601-11e8-ae97-52543be04c81",
@@ -2894,6 +2922,13 @@
       "file": "de/bauhaus-fm.webp",
       "original": "512x512 WEBP",
       "source": "https://i0.wp.com/www.uni-weimar.de/projekte/bauhaus-fm/wp-content/uploads/2018/11/cropped-3667_4_bauhaus-fm-logo_1024.jpg?fit=512%2C512&ssl=1"
+    },
+    {
+      "id": "566ca5d3-83b4-4352-8d59-c91446df0716",
+      "name": "BavariaBeats",
+      "file": "de/bavariabeats.webp",
+      "original": "512x512 JPEG",
+      "source": "https://bavariabeats.de/wp-content/uploads/2020/08/cropped-Profilbild-Bavaria-Beats-Logo-Pure-small.jpg"
     },
     {
       "id": "3a0985e9-788d-11e8-83fa-52543be04c81",
@@ -3757,11 +3792,25 @@
       "source": "https://esch-taunus.de/wp-content/uploads/2016/08/Club-74.jpg?w=2048"
     },
     {
+      "id": "099b1a44-0475-4aa3-a0fb-ef9e878e650b",
+      "name": "Club FM Bamberg",
+      "file": "de/club-fm-bamberg.webp",
+      "original": "600x735 PNG",
+      "source": "https://www.clubfm.de/storage/thumbs/600x/r:1702208261/g4456a8qn7vnb.png"
+    },
+    {
       "id": "d4161d25-c12d-4297-aa63-fce935dd5da6",
       "name": "Club FM MP3 192 kbit/s",
       "file": "de/club-fm-mp3-192-kbit-s.webp",
       "original": "1000x1000 PNG",
       "source": "https://www.clubfm.de/storage/thumbs/1000x1000/r:1702213123/3g44xmm5mvka0.png"
+    },
+    {
+      "id": "f97ddafe-f86f-44d0-9888-9ee07137fb00",
+      "name": "club.radio",
+      "file": "de/club-radio.webp",
+      "original": "260x151 PNG (upscaled)",
+      "source": "https://club.radio/media/logo.png"
     },
     {
       "id": "02623349-57c7-4319-a54b-06472c67adc8",
@@ -4254,6 +4303,13 @@
       "source": "https://www.egofm.de/images/site/logo_white.svg"
     },
     {
+      "id": "43d17c5a-1fd0-4f64-9f14-9d9fafa77823",
+      "name": "egoFM Bayern",
+      "file": "de/egofm-bayern.webp",
+      "original": "17128x5707 PNG",
+      "source": "https://egofm.de/images/site/logo_white.svg"
+    },
+    {
       "id": "e12fc796-dfc6-467e-8af3-30af755b507d",
       "name": "egoFM BW [HQ]",
       "file": "de/egofm-bw-hq.webp",
@@ -4289,6 +4345,13 @@
       "source": "https://www.egofm.de/images/site/logo_white.svg"
     },
     {
+      "id": "85557442-cf21-40ed-acb3-cfb9ee56625c",
+      "name": "egoFM Fame",
+      "file": "de/egofm.webp",
+      "original": "17128x5707 PNG",
+      "source": "https://www.egofm.de/images/site/logo_white.svg"
+    },
+    {
       "id": "8e9eaf59-20f5-41b9-acc5-9d9703683fed",
       "name": "egoFM H&K [HQ]",
       "file": "de/egofm.webp",
@@ -4303,9 +4366,30 @@
       "source": "https://www.egofm.de/images/site/logo_white.svg"
     },
     {
+      "id": "71ddcbfb-57c4-4330-bc42-1aae7dc3614c",
+      "name": "egoFM Hall of Fame [LQ]",
+      "file": "de/egofm-bayern.webp",
+      "original": "17128x5707 PNG",
+      "source": "https://www.egofm.de/images/site/logo_white.svg"
+    },
+    {
+      "id": "f445170a-f4a5-480a-bc0b-753fcec13ae5",
+      "name": "egoFM Jazz",
+      "file": "de/egofm-bayern.webp",
+      "original": "17128x5707 PNG",
+      "source": "https://www.egofm.de/images/site/logo_white.svg"
+    },
+    {
       "id": "60ddb20c-ab4f-4951-9875-68583853e8e0",
       "name": "egoFM Kavka [HQ]",
       "file": "de/egofm.webp",
+      "original": "17128x5707 PNG",
+      "source": "https://www.egofm.de/images/site/logo_white.svg"
+    },
+    {
+      "id": "a37d3b98-9d52-4629-9b62-8b01ff3f72c4",
+      "name": "egoFM Kavka [LQ]",
+      "file": "de/egofm-bayern.webp",
       "original": "17128x5707 PNG",
       "source": "https://www.egofm.de/images/site/logo_white.svg"
     },
@@ -5843,6 +5927,13 @@
       "source": "https://gongfm.s3-cdn.welocal.cloud/sources/5fb569edbb934.svg"
     },
     {
+      "id": "61a0b37a-62d2-4ab4-aa7b-323662c8c785",
+      "name": "Gong FM DJ Mix",
+      "file": "de/gong-fm-dj-mix.webp",
+      "original": "1920x1920 PNG",
+      "source": "https://gongfm.s3-cdn.welocal.cloud/sources/5fb569ee0751f.svg"
+    },
+    {
       "id": "cc411171-81e1-429b-84ad-9d58065647e5",
       "name": "Gong FM Workout",
       "file": "de/gong-fm-workout.webp",
@@ -6156,6 +6247,13 @@
       "file": "de/rt1-relax.webp",
       "original": "512x512 PNG",
       "source": "https://rt1.imsueden.de/storage/thumbs/512x512/r:1678126825/1618.png"
+    },
+    {
+      "id": "6565a196-b3c0-4aa2-8aa8-c378c62ccbde",
+      "name": "Hitradio RT1 Südschwaben",
+      "file": "de/hitradio-rt1-sudschwaben.webp",
+      "original": "180x180 WEBP (upscaled)",
+      "source": "https://www.radio.de/assets/fav/apple-touch-icon.png"
     },
     {
       "id": "e8325853-56c0-4a1f-b273-9ee0dce784ca",
@@ -7335,6 +7433,13 @@
     },
     {
       "id": "96f40ac9-f891-46a0-a39c-e312ad4dae2d",
+      "name": "Munich's Hardest Hits",
+      "file": "de/munich-s-hardest-hits.webp",
+      "original": "600x600 PNG",
+      "source": "https://www.munichshardesthits.com/images/MHH-Logo_rund-gelb.png"
+    },
+    {
+      "id": "b686e717-1f5a-11ea-a955-52543be04c81",
       "name": "Munich's Hardest Hits",
       "file": "de/munich-s-hardest-hits.webp",
       "original": "600x600 PNG",
@@ -8594,6 +8699,13 @@
       "source": "https://images.radio7.de/files/media/image/file/radio7_0.jpg?crop=1440%2C1080%2Ccenter%2Cmiddle&h=&rect=center%2Cmiddle%2C1440%2C1080&w=800&width=1024"
     },
     {
+      "id": "2bb4e180-e23d-43fc-a8a1-ffb0a21ea799",
+      "name": "Radio 8 - Ansbach DE",
+      "file": "de/radio-8-ansbach-de.webp",
+      "original": "512x512 PNG",
+      "source": "https://www.radio8.de/storage/thumbs/512x512/r:1518431307/27773.png"
+    },
+    {
       "id": "b0a7fe74-f66b-4514-90a0-2d189b7fa61b",
       "name": "Radio 8 - Megaher(t)z für Mittelfranken",
       "file": "de/radio-8-megaher-t-z-fur-mittelfranken.webp",
@@ -9502,6 +9614,13 @@
       "file": "de/radio-gong-96-3-munchen-akustic-covers.webp",
       "original": "192x192 PNG (upscaled)",
       "source": "https://www.radiogong.de/x-beliebige/favicons/android-chrome-192x192.png"
+    },
+    {
+      "id": "cedc7749-4394-430d-96b0-11904037e769",
+      "name": "Radio Gong 97.1",
+      "file": "de/radio-gong-97-1.webp",
+      "original": "512x512 PNG",
+      "source": "https://www.gong971.de/storage/thumbs/512x512/r:1724409813/s6vqkg7vaqfi4.png"
     },
     {
       "id": "46a4b1bd-4599-42c2-8a71-9c2435f91d38",
@@ -11303,6 +11422,13 @@
       "source": "https://www.inforadio.de/content/dam/rbb/rbb/logos/touch/inf-192.png"
     },
     {
+      "id": "c26f30d5-3fd2-4353-9601-b668fda28207",
+      "name": "re:union Radio",
+      "file": "de/re-union-radio.webp",
+      "original": "512x512 PNG",
+      "source": "https://reunion-radio.com/app-icons/icon-512.png"
+    },
+    {
       "id": "685672a3-ccc3-4ccc-bc8e-b52eee963c9e",
       "name": "REGENBOGEN 2 - METAL",
       "file": "de/regenbogen-2-metal.webp",
@@ -11423,6 +11549,13 @@
     },
     {
       "id": "acb5c97f-b572-4820-bf05-054b4f4ce413",
+      "name": "Rock Antenne Coversongs",
+      "file": "de/rock-antenne-hamburg-aac.webp",
+      "original": "1024x1024 JPEG",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/81/24/d381242e-12fa-4c1b-d06a-85084fad04ea/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.jpg"
+    },
+    {
+      "id": "964a8539-0601-11e8-ae97-52543be04c81",
       "name": "Rock Antenne Coversongs",
       "file": "de/rock-antenne-hamburg-aac.webp",
       "original": "1024x1024 JPEG",
@@ -12171,11 +12304,25 @@
       "source": "https://rt1.imsueden.de/storage/thumbs/512x512/r:1678126825/1618.png"
     },
     {
+      "id": "37efd306-ab35-4f49-87b8-926f5e1effe5",
+      "name": "RT1 Classic Rock",
+      "file": "de/rt1-classic-rock.webp",
+      "original": "512x512 PNG",
+      "source": "https://rt1.imsueden.de/storage/thumbs/512x512/r:1678126825/1618.png"
+    },
+    {
       "id": "7bd36834-3868-4ce4-abb9-cca0ee002e47",
       "name": "RT1 Coffee",
       "file": "de/rt1-relax.webp",
       "original": "512x512 PNG",
       "source": "https://rt1.imsueden.de/storage/thumbs/512x512/r:1678126825/1618.png"
+    },
+    {
+      "id": "79661c51-b032-4cc5-a96d-c6a4c406ef3e",
+      "name": "RT1 Deutsche Hits",
+      "file": "de/rt1-deutsche-hits.webp",
+      "original": "1024x1024 WEBP",
+      "source": "https://rt1.imsueden.de/storage/thumbs/1024x/1948.webp"
     },
     {
       "id": "b5bc1732-d554-4c8f-be2f-66b546e76c2e",

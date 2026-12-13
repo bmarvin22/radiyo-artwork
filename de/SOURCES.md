@@ -1705,3 +1705,19 @@ This folder grows in state batches. The app repository's `batches/` folder recor
 | BO Radio | `bo-radio.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
 | Radio Gegenplan | `radio-gegenplan.webp` | 1000x1000 PNG | https://radio.gegenplan.net/wp-content/uploads/2026/10/Gegenplan-Logo-1.1.png |
 | Radio Homburg | `cityradio-st-wendel.webp` | 512x512 PNG | https://cityradio.saarland/assets/img/icon.svg |
+| Antenne Bayern - Classic Rock Live (MP3) | `antenne-bayern-classic-rock-live-mp3.webp` | 180x180 PNG (upscaled) | http://www.antenne.de/logos/station-antenne-bayern/apple-touch-icon.png |
+| egoFM Bayern | `egofm-bayern.webp` | 17128x5707 PNG | https://egofm.de/images/site/logo_white.svg |
+| Radio Gong 97.1 | `radio-gong-97-1.webp` | 512x512 PNG | https://www.gong971.de/storage/thumbs/512x512/r:1724409813/s6vqkg7vaqfi4.png |
+| Hitradio RT1 Südschwaben | `hitradio-rt1-sudschwaben.webp` | 180x180 WEBP (upscaled) | https://www.radio.de/assets/fav/apple-touch-icon.png |
+| Club FM Bamberg | `club-fm-bamberg.webp` | 600x735 PNG | https://www.clubfm.de/storage/thumbs/600x/r:1702208261/g4456a8qn7vnb.png |
+| re:union Radio | `re-union-radio.webp` | 512x512 PNG | https://reunion-radio.com/app-icons/icon-512.png |
+| club.radio | `club-radio.webp` | 260x151 PNG (upscaled) | https://club.radio/media/logo.png |
+| Gong FM DJ Mix | `gong-fm-dj-mix.webp` | 1920x1920 PNG | https://gongfm.s3-cdn.welocal.cloud/sources/5fb569ee0751f.svg |
+| RT1 Deutsche Hits | `rt1-deutsche-hits.webp` | 1024x1024 WEBP | https://rt1.imsueden.de/storage/thumbs/1024x/1948.webp |
+| egoFM Kavka [LQ] | `egofm-bayern.webp` | 17128x5707 PNG | https://www.egofm.de/images/site/logo_white.svg |
+| 95.5 Charivari Tom Novy Club Mix | `95-5-charivari-tom-novy-club-mix.webp` | 1200x628 JPEG | https://www.charivari.de/wp-content/uploads/2024/05/955charivari-tom-novy-club-mix-1200x628-1.jpg |
+| RT1 Classic Rock | `rt1-classic-rock.webp` | 512x512 PNG | https://rt1.imsueden.de/storage/thumbs/512x512/r:1678126825/1618.png |
+| egoFM Jazz | `egofm-bayern.webp` | 17128x5707 PNG | https://www.egofm.de/images/site/logo_white.svg |
+| egoFM Hall of Fame [LQ] | `egofm-bayern.webp` | 17128x5707 PNG | https://www.egofm.de/images/site/logo_white.svg |
+| BavariaBeats | `bavariabeats.webp` | 512x512 JPEG | https://bavariabeats.de/wp-content/uploads/2020/08/cropped-Profilbild-Bavaria-Beats-Logo-Pure-small.jpg |
+| Radio 8 - Ansbach DE | `radio-8-ansbach-de.webp` | 512x512 PNG | https://www.radio8.de/storage/thumbs/512x512/r:1518431307/27773.png |
