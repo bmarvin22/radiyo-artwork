@@ -1657,6 +1657,13 @@
       "source": "https://minemusic.eu/img/webp/logo_winter.png"
     },
     {
+      "id": "0d9562fd-4485-4911-b695-3a1fe1efb465",
+      "name": "70ER-80ER KULTNIGHT",
+      "file": "de/harmony-fm.webp",
+      "original": "1200x675 WEBP",
+      "source": "https://www.harmonyfm.de/fileadmin/_processed_/8/4/csm_harmony_logo_2018_16x9_c178e77962.png"
+    },
+    {
       "id": "6082809b-2729-4df2-8738-fd56376defc1",
       "name": "80er Hits (by MineMusic)",
       "file": "de/2000er-hits-by-minemusic.webp",
@@ -1664,11 +1671,25 @@
       "source": "https://minemusic.eu/img/webp/logo_winter.png"
     },
     {
+      "id": "be179d1f-6f75-4683-86c4-38d3dab3cfba",
+      "name": "80ER KULTNIGHT",
+      "file": "de/harmony-fm.webp",
+      "original": "1200x675 WEBP",
+      "source": "https://www.harmonyfm.de/fileadmin/_processed_/8/4/csm_harmony_logo_2018_16x9_c178e77962.png"
+    },
+    {
       "id": "934827a6-857c-4eaf-ae4d-b70399b7136f",
       "name": "80s80s NDS",
       "file": "de/80s80s-nds.webp",
       "original": "1024x768 WEBP",
       "source": "https://images.80s80s.de/files/2020-04/80s80s_fallback.jpg?crop=1440%2C1080%2C292%2C0&h=&rect=292%2C0%2C1440%2C1080&w=800&width=1024"
+    },
+    {
+      "id": "17aaf07c-84c9-4d98-a1be-9302c1857525",
+      "name": "9090s Hessen",
+      "file": "de/9090s-hessen.webp",
+      "original": "1024x576 WEBP",
+      "source": "https://images.90s90s.de/files/2025-08/90s90s_90s90s-dab_16x9_2x.png?crop=3840%2C2160%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C3840%2C2160&fit=crop&crop=faces&w=700&h=394&dpr=1&width=1024&height=1024&fm=webp"
     },
     {
       "id": "4a9263c0-bb3c-40d2-a4e3-8e57f3b5586b",
@@ -1683,6 +1704,13 @@
       "file": "de/90mil-radio.webp",
       "original": "144x144 PNG (upscaled)",
       "source": "https://radio.90mil.berlin/assets/icons/favicon.png"
+    },
+    {
+      "id": "3e85747c-dbc0-4698-97de-c1735badd86f",
+      "name": "90s90s Hessen",
+      "file": "de/90s90s-hessen.webp",
+      "original": "600x600 PNG",
+      "source": "https://agginfo.quantumcast.cloud/m/rc/branding/287bf768-f5bc-417d-8140-2ea20a2f7a92/90s90s_90s90s-hessen_600x600.png"
     },
     {
       "id": "b4ccd6f9-36da-4267-baaf-6ee5710421f6",
@@ -1996,6 +2024,13 @@
       "id": "962580e6-0601-11e8-ae97-52543be04c81",
       "name": "AFN 360 Stuttgart",
       "file": "de/afn-360-stuttgart.webp",
+      "original": "734x216 PNG (upscaled)",
+      "source": "https://www.afn.mil/Portals/156/AFN%204Pub%20BY.png?ver=Wl8ep_ARMAfjqjTTj64zfg%3d%3d"
+    },
+    {
+      "id": "963c4c7e-0601-11e8-ae97-52543be04c81",
+      "name": "AFN 360 Wiesbaden",
+      "file": "de/afn-360-wiesbaden.webp",
       "original": "734x216 PNG (upscaled)",
       "source": "https://www.afn.mil/Portals/156/AFN%204Pub%20BY.png?ver=Wl8ep_ARMAfjqjTTj64zfg%3d%3d"
     },
@@ -2378,6 +2413,13 @@
       "source": "https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/01ba-10-28.png"
     },
     {
+      "id": "00705334-8462-4b81-8372-07af848cd32b",
+      "name": "antenne WIESBADEN",
+      "file": "de/antenne-wiesbaden.webp",
+      "original": "2200x2200 JPEG",
+      "source": "https://i.ibb.co/LDxCj60L/logo-up-2200.jpg"
+    },
+    {
       "id": "d706cd02-0e85-4af3-87af-707ac3ad642d",
       "name": "antenne1",
       "file": "de/hitradio-antenne-1.webp",
@@ -2467,6 +2509,13 @@
       "file": "de/balkan-beatz-radio.webp",
       "original": "512x512 PNG",
       "source": "https://balkanbeatz.de/marke/favicon.svg?v=20261003b"
+    },
+    {
+      "id": "6dac6ba7-79b7-4aac-aa2a-e2fdf44d85eb",
+      "name": "Baltic Radio",
+      "file": "de/baltic-radio.webp",
+      "original": "512x512 PNG",
+      "source": "https://baltic-radio.de/wp-content/uploads/2020/06/cropped-baltic-radio_box-1.png"
     },
     {
       "id": "3a0985e9-788d-11e8-83fa-52543be04c81",
@@ -2817,6 +2866,13 @@
       "file": "de/bigfm-hamburg.webp",
       "original": "600x600 WEBP",
       "source": "https://image.atsw.de/atsw/production/2024-07/bigfm_hamburg_600x600_px.jpg"
+    },
+    {
+      "id": "fe1a50df-bb3b-44de-aefb-5fbdd8bc12da",
+      "name": "bigFM Hessen",
+      "file": "de/bigfm-hessen.webp",
+      "original": "600x600 WEBP",
+      "source": "https://image.atsw.de/atsw/production/2024-07/bigfm_hessen_600x600_px.jpg"
     },
     {
       "id": "5b6d47d6-6941-4278-8f30-bbd9e8745f3c",
@@ -3204,6 +3260,27 @@
       "source": "https://christlichesradio.de/storage/thumbs/512x512/r:1729866404/791lo3107c01q.png"
     },
     {
+      "id": "e1af7a1b-197a-11e9-a80b-52543be04c81",
+      "name": "CIA Radio",
+      "file": "de/cia-radio.webp",
+      "original": "500x503 PNG",
+      "source": "https://cia-radio.de/wp-content/uploads/2026/11/Radio-Rock-Logoschwarz-blau-gruen-vers-2.png"
+    },
+    {
+      "id": "4b8175ea-9a2c-4f3f-b675-74df47407f22",
+      "name": "City Hunter OST 24/7",
+      "file": "de/city-hunter-ost-24-7.webp",
+      "original": "512x512 PNG",
+      "source": "http://5.178.110.76:8000/logo.png"
+    },
+    {
+      "id": "0275f1fc-e179-4c0e-a0ed-be03b1f22f4c",
+      "name": "Club 74 Discothek Esch",
+      "file": "de/club-74-discothek-esch.webp",
+      "original": "826x800 JPEG",
+      "source": "https://esch-taunus.de/wp-content/uploads/2016/08/Club-74.jpg?w=2048"
+    },
+    {
       "id": "d4161d25-c12d-4297-aa63-fce935dd5da6",
       "name": "Club FM MP3 192 kbit/s",
       "file": "de/club-fm-mp3-192-kbit-s.webp",
@@ -3232,11 +3309,25 @@
       "source": "https://programm.coloradio.org/agenda/img/favicons/apple-touch-icon.png"
     },
     {
+      "id": "0a6104f1-cc19-47f9-bb98-3026b1a6cd5f",
+      "name": "Connecting Beats",
+      "file": "de/connecting-beats.webp",
+      "original": "1097x1015 PNG",
+      "source": "https://connectingbeats.de/media/templates/site/cbradio/images/system/joomla-favicon.svg"
+    },
+    {
       "id": "960d1692-0601-11e8-ae97-52543be04c81",
       "name": "Country 108",
       "file": "de/country-108.webp",
       "original": "128x128 PNG (upscaled)",
       "source": "https://www.country108.com/favicon.png.pagespeed.ce.tuEDsXNmeM.png"
+    },
+    {
+      "id": "ad78d1b1-a712-4e86-850f-9f546ff65f84",
+      "name": "CreativeRadio Germany",
+      "file": "de/creativeradio-germany.webp",
+      "original": "512x512 PNG",
+      "source": "https://www.creative-radio.de/wp-content/uploads/2025/10/cropped-Sender-Radioapp-Logo.png"
     },
     {
       "id": "74475ea7-5717-4a9d-bf09-5457695368ec",
@@ -4128,6 +4219,13 @@
       "source": "https://ero-radio.de/assets/img/favicon-512.png"
     },
     {
+      "id": "25dc4f0d-457f-4113-97d6-8273c307500a",
+      "name": "Es wird Morgen",
+      "file": "de/es-wird-morgen.webp",
+      "original": "640x640 JPEG",
+      "source": "https://assets.laut.fm/04b227c7425b3cb8974156895d6e001e?t=_120x120"
+    },
+    {
       "id": "1382c2fb-0063-426c-bb64-98ed0d3548f3",
       "name": "ET-Radio",
       "file": "de/et-radio.webp",
@@ -4196,6 +4294,27 @@
       "file": "de/festival-radio.webp",
       "original": "600x600 WEBP",
       "source": "https://image.atsw.de/atsw/production/2025-04/festival-radio-600x600.jpg"
+    },
+    {
+      "id": "bc32fd0a-9f8e-4f70-afc4-471999f4ad3d",
+      "name": "FFH Country Radio",
+      "file": "de/ffh-country-radio.webp",
+      "original": "600x600 WEBP",
+      "source": "https://www.ffh.de/fileadmin/fm-dam/ffh.de/pages/musik/webradios/channels/ffh_countryRadio_600x600_nologo.jpg"
+    },
+    {
+      "id": "eed9592b-3f91-4557-958d-e79cffdaa35b",
+      "name": "FFH Just White",
+      "file": "de/ffh-just-white.webp",
+      "original": "256x256 PNG",
+      "source": "https://www.ffh.de/favicon.ico"
+    },
+    {
+      "id": "2d168d0e-3865-497c-a1da-304b6cf37000",
+      "name": "FFH Weihnachtsklassiker",
+      "file": "de/ffh-weihnachtsklassiker.webp",
+      "original": "600x600 WEBP",
+      "source": "https://www.ffh.de/fileadmin/fm-dam/ffh.de/pages/musik/webradios/nologo/xmas-classix_600x600_nologo.jpg"
     },
     {
       "id": "e57301ff-24b8-473e-a77f-da87db04f2eb",
@@ -4947,6 +5066,13 @@
       "source": "https://www.freies-radio.de/themes/custom/frs/images/logo.png"
     },
     {
+      "id": "9619d23f-0601-11e8-ae97-52543be04c81",
+      "name": "Freies Radio Kassel",
+      "file": "de/freies-radio-kassel.webp",
+      "original": "200x192 JPEG (upscaled)",
+      "source": "https://www.freies-radio-kassel.de/fileadmin/user_upload/LogoFRK200.jpg"
+    },
+    {
       "id": "a75db90a-591c-4d67-9036-cbaecd8b98ec",
       "name": "Freies Radio Stuttgart",
       "file": "de/freies-radio-fur-stuttgart.webp",
@@ -4959,6 +5085,13 @@
       "file": "de/full-beans-radio.webp",
       "original": "180x180 PNG (upscaled)",
       "source": "https://www.fullbeansradio.com/assets/graphics/favicon/apple-touch-icon.png?v=20261110"
+    },
+    {
+      "id": "9c5cdaea-0e00-11e9-a80b-52543be04c81",
+      "name": "GANORIUM Radio",
+      "file": "de/ganorium-radio.webp",
+      "original": "3000x3000 PNG",
+      "source": "https://www.ganorium.com/wp-content/uploads/2018/10/ganorium-radio-2018-favicon.png"
     },
     {
       "id": "8ba9281c-f9d9-442a-b227-11e590a7c396",
@@ -5052,6 +5185,62 @@
       "source": "https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQfUpwi2fcEGJGYuBsllxIbt1AW4qzQRuKoQCRQdfu5VrQTFU70tYu2b_2nm98-xk1Dbi4YYUXsgCcUGIIoaYBcJDKD35Xr5EeXpPgma7Bm4ruN_rZAplHUKTmgx87dCz7n7VS2FGwigLzt_7LhzTYVhlHhibQfXCzyVYWQDmwmRC3uCnq8c3xlvXRqxEVREkCLTFGrnw_r-ivWnxLFxcASjvw"
     },
     {
+      "id": "8725b1da-6881-4dfd-bbd4-e3c8b4a3d460",
+      "name": "HardJasp",
+      "file": "de/hardjasp.webp",
+      "original": "1000x1000 JPEG",
+      "source": "https://api.nobexradio.com/public/stations/hardjasp/logo?v=233f9c93e4c7"
+    },
+    {
+      "id": "d7889964-7386-4950-b04f-6fb6312bbc2f",
+      "name": "harmony +70er",
+      "file": "de/harmony-70er.webp",
+      "original": "600x600 WEBP",
+      "source": "https://www.harmonyfm.de/fileadmin/_processed_/3/f/csm_harmony_70er_1400x1400_5b518021a3.jpg"
+    },
+    {
+      "id": "f84f8e06-88a9-434e-8f49-eb5df8e0b4b1",
+      "name": "HARMONY +70ER",
+      "file": "de/harmony-70er.webp",
+      "original": "600x600 WEBP",
+      "source": "https://www.harmonyfm.de/fileadmin/_processed_/3/f/csm_harmony_70er_1400x1400_5b518021a3.jpg"
+    },
+    {
+      "id": "bfaa5981-4b9d-4fce-a66f-e495d4efa04f",
+      "name": "HARMONY +90ER",
+      "file": "de/harmony-fm.webp",
+      "original": "1200x675 WEBP",
+      "source": "https://www.harmonyfm.de/fileadmin/_processed_/8/4/csm_harmony_logo_2018_16x9_c178e77962.png"
+    },
+    {
+      "id": "fc2162db-392d-4649-9011-7cb8e22e109f",
+      "name": "HARMONY +WEIHNACHTEN",
+      "file": "de/harmony-fm.webp",
+      "original": "1200x675 WEBP",
+      "source": "https://www.harmonyfm.de/fileadmin/_processed_/8/4/csm_harmony_logo_2018_16x9_c178e77962.png"
+    },
+    {
+      "id": "24f29aa7-1ad1-4fd9-9499-66a8a15b870e",
+      "name": "HARMONY FEELINGS",
+      "file": "de/harmony-fm.webp",
+      "original": "1200x675 WEBP",
+      "source": "https://www.harmonyfm.de/fileadmin/_processed_/8/4/csm_harmony_logo_2018_16x9_c178e77962.png"
+    },
+    {
+      "id": "48fec1e3-a4f1-4bb0-a987-9c4784dde8e4",
+      "name": "HARMONY SCHLAGER RADIO",
+      "file": "de/harmony-fm.webp",
+      "original": "1200x675 WEBP",
+      "source": "https://www.harmonyfm.de/fileadmin/_processed_/8/4/csm_harmony_logo_2018_16x9_c178e77962.png"
+    },
+    {
+      "id": "5a2281f3-4297-4936-ad66-96dcf25c67bc",
+      "name": "HARMONY.FM",
+      "file": "de/harmony-fm.webp",
+      "original": "1200x675 WEBP",
+      "source": "https://www.harmonyfm.de/fileadmin/_processed_/8/4/csm_harmony_logo_2018_16x9_c178e77962.png"
+    },
+    {
       "id": "67ca4a77-b5bd-46fa-a6b1-717281dcfb4b",
       "name": "Hashtag+",
       "file": "de/hashtag.webp",
@@ -5059,11 +5248,95 @@
       "source": "https://www.radiohashtagplus.de/wp-content/uploads/2022/09/cropped-Favicon.png"
     },
     {
+      "id": "8efb79e4-2330-48ad-b543-dce74b35cd95",
+      "name": "Hasi from Hell",
+      "file": "de/hasi-from-hell.webp",
+      "original": "1200x1200 PNG",
+      "source": "https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png"
+    },
+    {
       "id": "96853554-2a23-49f9-a1dd-57765e63503b",
       "name": "Hellweg Radio",
       "file": "de/hellweg-radio.webp",
       "original": "512x512 PNG",
       "source": "https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/01b4-22-28.png"
+    },
+    {
+      "id": "96056147-0601-11e8-ae97-52543be04c81",
+      "name": "Hit Radio FFH",
+      "file": "de/hit-radio-ffh.webp",
+      "original": "1024×1024 JPEG",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e1/e0/29/e1e029e2-99e1-880b-94cf-8f35211403a9/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/1024x1024bb.jpg"
+    },
+    {
+      "id": "960567ca-0601-11e8-ae97-52543be04c81",
+      "name": "Hit Radio FFH - Eurodance",
+      "file": "de/hit-radio-ffh-weihnachtsradio.webp",
+      "original": "1024x1024 JPEG",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e1/e0/29/e1e029e2-99e1-880b-94cf-8f35211403a9/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/1024x1024bb.jpg"
+    },
+    {
+      "id": "9642b446-0601-11e8-ae97-52543be04c81",
+      "name": "Hit Radio FFH - Leider Geil",
+      "file": "de/hit-radio-ffh-weihnachtsradio.webp",
+      "original": "1024x1024 JPEG",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e1/e0/29/e1e029e2-99e1-880b-94cf-8f35211403a9/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/1024x1024bb.jpg"
+    },
+    {
+      "id": "96056a78-0601-11e8-ae97-52543be04c81",
+      "name": "Hit Radio FFH - Schlagerkult",
+      "file": "de/hit-radio-ffh-weihnachtsradio.webp",
+      "original": "1024x1024 JPEG",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e1/e0/29/e1e029e2-99e1-880b-94cf-8f35211403a9/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/1024x1024bb.jpg"
+    },
+    {
+      "id": "96054dc3-0601-11e8-ae97-52543be04c81",
+      "name": "Hit Radio FFH - Top 40",
+      "file": "de/hit-radio-ffh-weihnachtsradio.webp",
+      "original": "1024x1024 JPEG",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e1/e0/29/e1e029e2-99e1-880b-94cf-8f35211403a9/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/1024x1024bb.jpg"
+    },
+    {
+      "id": "9608ac90-0601-11e8-ae97-52543be04c81",
+      "name": "Hit Radio FFH - Weihnachtsradio",
+      "file": "de/hit-radio-ffh-weihnachtsradio.webp",
+      "original": "1024x1024 JPEG",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e1/e0/29/e1e029e2-99e1-880b-94cf-8f35211403a9/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/1024x1024bb.jpg"
+    },
+    {
+      "id": "1249399d-55fd-4b63-9f78-c7f2b4fbc743",
+      "name": "Hit Radio FFH (105,9)",
+      "file": "de/hit-radio-ffh-weihnachtsradio.webp",
+      "original": "1024x1024 JPEG",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e1/e0/29/e1e029e2-99e1-880b-94cf-8f35211403a9/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/1024x1024bb.jpg"
+    },
+    {
+      "id": "6813dd12-751b-433e-b624-413a187ecc21",
+      "name": "HIT RADIO FFH Osthessen",
+      "file": "de/hit-radio-ffh-weihnachtsradio.webp",
+      "original": "1024x1024 JPEG",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e1/e0/29/e1e029e2-99e1-880b-94cf-8f35211403a9/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/1024x1024bb.jpg"
+    },
+    {
+      "id": "c8b724da-568a-4369-9c2f-0978d496c387",
+      "name": "HIT RADIO FFH Rhein-Main",
+      "file": "de/hit-radio-ffh-weihnachtsradio.webp",
+      "original": "1024x1024 JPEG",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e1/e0/29/e1e029e2-99e1-880b-94cf-8f35211403a9/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/1024x1024bb.jpg"
+    },
+    {
+      "id": "cccbb07e-e45f-4f65-a90d-7a0bc22bca45",
+      "name": "HIT RADIO FFH Südhessen",
+      "file": "de/hit-radio-ffh-weihnachtsradio.webp",
+      "original": "1024x1024 JPEG",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e1/e0/29/e1e029e2-99e1-880b-94cf-8f35211403a9/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/1024x1024bb.jpg"
+    },
+    {
+      "id": "8fee0027-fd3f-4e7c-949c-59fc1cda800c",
+      "name": "HIT RADIO FFH Wiesbaden",
+      "file": "de/hit-radio-ffh-weihnachtsradio.webp",
+      "original": "1024x1024 JPEG",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e1/e0/29/e1e029e2-99e1-880b-94cf-8f35211403a9/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/1024x1024bb.jpg"
     },
     {
       "id": "3ff055a4-75c4-478b-820e-6091b068f856",
@@ -5216,6 +5489,202 @@
       "id": "2b7309d9-8909-4f7f-b646-daa0f87496c9",
       "name": "HR 4",
       "file": "de/hr-4.webp",
+      "original": "512x512 PNG",
+      "source": "https://www.hr4.de/favicon.min.svg?v=4.54.0"
+    },
+    {
+      "id": "a52e7c19-4844-4699-9848-947e96e9a1dc",
+      "name": "HR HD",
+      "file": "de/hr-hd.webp",
+      "original": "512x512 PNG",
+      "source": "https://www.hr-fernsehen.de/favicon.min.svg?v=4.54.0"
+    },
+    {
+      "id": "5cfa5b31-87af-4492-a8fd-507db12dd519",
+      "name": "HR Info",
+      "file": "de/hr-info.webp",
+      "original": "190x190 PNG",
+      "source": "https://www.hr-inforadio.de/favicon.min.svg?v=4.54.0"
+    },
+    {
+      "id": "04054a99-b749-41d8-b8a3-635ac8fef779",
+      "name": "hr-fernsehen HD",
+      "file": "de/hr-hd.webp",
+      "original": "512x512 PNG",
+      "source": "https://www.hr-fernsehen.de/favicon.min.svg?v=4.54.0"
+    },
+    {
+      "id": "60035159-1931-4de9-a270-15958b071bbb",
+      "name": "hr-info",
+      "file": "de/hr-info.webp",
+      "original": "190x190 PNG",
+      "source": "https://www.hr-inforadio.de/favicon.min.svg?v=4.54.0"
+    },
+    {
+      "id": "28e10e63-56c0-43d2-af15-034f0b20e5ea",
+      "name": "hr-iNFO (128k)",
+      "file": "de/hr-info.webp",
+      "original": "190x190 PNG",
+      "source": "https://www.hr-inforadio.de/favicon.min.svg?v=4.54.0"
+    },
+    {
+      "id": "04156077-30d1-49f9-9531-6f6a59a40012",
+      "name": "hr1",
+      "file": "de/hr1.webp",
+      "original": "512x512 PNG",
+      "source": "https://www.hr1.de/favicon.min.svg?v=4.54.0"
+    },
+    {
+      "id": "85b47887-ad89-45fc-97ab-d826f9e440b7",
+      "name": "hr1",
+      "file": "de/hr1.webp",
+      "original": "512x512 PNG",
+      "source": "https://www.hr1.de/favicon.min.svg?v=4.54.0"
+    },
+    {
+      "id": "ea4bc0ca-1cd0-43f0-b774-b7ae520a5615",
+      "name": "HR1",
+      "file": "de/hr1.webp",
+      "original": "512x512 PNG",
+      "source": "https://www.hr1.de/favicon.min.svg?v=4.54.0"
+    },
+    {
+      "id": "cdd2d737-5643-4eab-8208-b2b0404f8608",
+      "name": "HR1",
+      "file": "de/hr1.webp",
+      "original": "512x512 PNG",
+      "source": "https://www.hr1.de/favicon.min.svg?v=4.54.0"
+    },
+    {
+      "id": "d192d38f-193e-4647-9d4c-0bdbb106282b",
+      "name": "hr1 192k AAC",
+      "file": "de/hr1-192k-aac.webp",
+      "original": "2048x2048 PNG",
+      "source": "https://api.ardmediathek.de/image-service/images/urn:ard:image:9afb82e0cabb6596?w=2048"
+    },
+    {
+      "id": "7b569f9d-ec68-4772-b324-675a4f6ca77e",
+      "name": "hr1 Mittelhessen",
+      "file": "de/hr1.webp",
+      "original": "512x512 PNG",
+      "source": "https://www.hr1.de/favicon.min.svg?v=4.54.0"
+    },
+    {
+      "id": "4d35d32a-90bf-42cb-b29b-8bd2b3662ef7",
+      "name": "hr1 Nordhessen",
+      "file": "de/hr1.webp",
+      "original": "512x512 PNG",
+      "source": "https://www.hr1.de/favicon.min.svg?v=4.54.0"
+    },
+    {
+      "id": "7caad7cb-5751-4e13-8ca4-6b2970128ab4",
+      "name": "hr1 Osthessen",
+      "file": "de/hr1.webp",
+      "original": "512x512 PNG",
+      "source": "https://www.hr1.de/favicon.min.svg?v=4.54.0"
+    },
+    {
+      "id": "4669013a-5396-4666-bfe4-b8ab8bc52e2b",
+      "name": "hr1 Rhein-Main",
+      "file": "de/hr1.webp",
+      "original": "512x512 PNG",
+      "source": "https://www.hr1.de/favicon.min.svg?v=4.54.0"
+    },
+    {
+      "id": "aa4ff657-8c47-4c45-aa8e-f6ece6d4001c",
+      "name": "hr1 Südhessen",
+      "file": "de/hr1.webp",
+      "original": "512x512 PNG",
+      "source": "https://www.hr1.de/favicon.min.svg?v=4.54.0"
+    },
+    {
+      "id": "70614720-560e-4638-913d-0f682d3f9fa7",
+      "name": "hr2-kultur",
+      "file": "de/hr2-kultur.webp",
+      "original": "512x512 PNG",
+      "source": "https://www.hr2.de/favicon.min.svg?v=4.54.0"
+    },
+    {
+      "id": "edb437d4-fd65-4d2d-881e-553ff6ca4170",
+      "name": "hr2-kultur",
+      "file": "de/hr2-kultur.webp",
+      "original": "512x512 PNG",
+      "source": "https://www.hr2.de/favicon.min.svg?v=4.54.0"
+    },
+    {
+      "id": "fca7524f-7baa-432e-8f61-670b5115d387",
+      "name": "hr2-kultur 128kb mp3",
+      "file": "de/hr2-kultur.webp",
+      "original": "512x512 PNG",
+      "source": "https://www.hr2.de/favicon.min.svg?v=4.54.0"
+    },
+    {
+      "id": "94313e55-8641-4cb2-85c9-644ce850dfc5",
+      "name": "hr3 Mittgelhessen",
+      "file": "de/hr3-rhein-main.webp",
+      "original": "512x512 PNG",
+      "source": "https://www.hr3.de/favicon.min.svg?v=4.54.0"
+    },
+    {
+      "id": "3b48fe80-1dc7-43f6-8dd0-79c59aca3a45",
+      "name": "hr3 Nordhessen",
+      "file": "de/hr3-rhein-main.webp",
+      "original": "512x512 PNG",
+      "source": "https://www.hr3.de/favicon.min.svg?v=4.54.0"
+    },
+    {
+      "id": "af4a240d-a329-4726-947e-744722fec01e",
+      "name": "hr3 Osthessen",
+      "file": "de/hr3-rhein-main.webp",
+      "original": "512x512 PNG",
+      "source": "https://www.hr3.de/favicon.min.svg?v=4.54.0"
+    },
+    {
+      "id": "ca08591c-4be0-4324-a049-ac22285d0ef8",
+      "name": "hr3 Rhein-Main",
+      "file": "de/hr3-rhein-main.webp",
+      "original": "512x512 PNG",
+      "source": "https://www.hr3.de/favicon.min.svg?v=4.54.0"
+    },
+    {
+      "id": "7337fd46-737f-4050-8e6d-05fb151f2fcc",
+      "name": "hr3 Südhessen",
+      "file": "de/hr3-rhein-main.webp",
+      "original": "512x512 PNG",
+      "source": "https://www.hr3.de/favicon.min.svg?v=4.54.0"
+    },
+    {
+      "id": "e9b0ba3e-bb7d-4a61-94f4-0e5f650402c5",
+      "name": "hr4",
+      "file": "de/hr4-mittelhessen.webp",
+      "original": "512x512 PNG",
+      "source": "https://www.hr4.de/favicon.min.svg?v=4.54.0"
+    },
+    {
+      "id": "6edf9450-d2b0-4221-8b0d-d7e84de8e098",
+      "name": "hr4 Mittelhessen",
+      "file": "de/hr4-mittelhessen.webp",
+      "original": "512x512 PNG",
+      "source": "https://www.hr4.de/favicon.min.svg?v=4.54.0"
+    },
+    {
+      "id": "e791177f-c9b9-40a2-83cd-9e2ae6a39141",
+      "name": "hr4 Nordhessen",
+      "file": "de/hr4-mittelhessen.webp",
+      "original": "512x512 PNG",
+      "source": "https://www.hr4.de/favicon.min.svg?v=4.54.0"
+    },
+    {
+      "id": "1f90e5f4-ea3a-43ca-a1cb-21ff6e5ace54",
+      "name": "hr4 Osthessen",
+      "file": "de/hr4-mittelhessen.webp",
+      "original": "512x512 PNG",
+      "source": "https://www.hr4.de/favicon.min.svg?v=4.54.0"
+    },
+    {
+      "id": "76a4d33f-cf89-4db5-973f-dce2bcc51276",
+      "name": "hr4 Südhessen",
+      "file": "de/hr4-mittelhessen.webp",
       "original": "512x512 PNG",
       "source": "https://www.hr4.de/favicon.min.svg?v=4.54.0"
     },
@@ -5514,6 +5983,13 @@
       "source": "https://l-unico.uni-paderborn.de/wp-content/uploads/2016/05/cropped-LUniCo-icon.png"
     },
     {
+      "id": "975fc38f-cf2e-4516-b20f-6b245ef0c801",
+      "name": "MAGIC CHRISTMAS",
+      "file": "de/magic-christmas.webp",
+      "original": "500x500 PNG",
+      "source": "https://assets.production.linktr.ee/profiles/_next/static/logo-assets/favicon.svg"
+    },
+    {
       "id": "78012206-1aa1-11e9-a80b-52543be04c81",
       "name": "MANGORADIO",
       "file": "de/mangoradio.webp",
@@ -5778,6 +6254,13 @@
       "file": "de/munih-radyo.webp",
       "original": "251x251 PNG (upscaled)",
       "source": "https://www.munihradio.com/public/default/images/upload/1552273831472687.png"
+    },
+    {
+      "id": "5373c87c-50c6-4b08-91e3-9448116d19c4",
+      "name": "Musicradiostation",
+      "file": "de/musicradiostation.webp",
+      "original": "113x100 PNG (upscaled)",
+      "source": "https://www.musicradiostation.de/wp-content/uploads/2022/12/mrs-Logo_rgb_mit-pfad113x100.png"
     },
     {
       "id": "5cddf728-c055-462c-80ee-a66232041790",
@@ -6123,6 +6606,20 @@
       "source": "https://osradio.de/wp-content/uploads/2026/02/Favicon_neu.png"
     },
     {
+      "id": "10d43d1c-69c7-4877-b8ba-74728b656137",
+      "name": "PET SHOP BOYS RADIO",
+      "file": "de/harmony-fm.webp",
+      "original": "1200x675 WEBP",
+      "source": "https://www.harmonyfm.de/fileadmin/_processed_/8/4/csm_harmony_logo_2018_16x9_c178e77962.png"
+    },
+    {
+      "id": "853bd977-8a86-4e60-bfa5-c32d01bc9acd",
+      "name": "PHIL COLLINS RADIO",
+      "file": "de/harmony-fm.webp",
+      "original": "1200x675 WEBP",
+      "source": "https://www.harmonyfm.de/fileadmin/_processed_/8/4/csm_harmony_logo_2018_16x9_c178e77962.png"
+    },
+    {
       "id": "82a2da71-9025-421b-b9f2-3fa26eb30260",
       "name": "Phönix Power Radio",
       "file": "de/phonix-power-radio.webp",
@@ -6156,6 +6653,27 @@
       "file": "de/pirate-radio.webp",
       "original": "512x512 PNG",
       "source": "https://www.digitalpirate.de/storage/thumbs/512x512/r:1728477799/n7uloq9bs4ddz.png"
+    },
+    {
+      "id": "96474269-0601-11e8-ae97-52543be04c81",
+      "name": "planet radio",
+      "file": "de/planet-radio.webp",
+      "original": "1200x675 WEBP",
+      "source": "https://www.planetradio.de/fileadmin/_processed_/9/a/csm_planet_logo_16x9_7cb921ed76.png"
+    },
+    {
+      "id": "793b503a-d123-11e8-a54a-52543be04c81",
+      "name": "planet radio oldschool",
+      "file": "de/planet-radio.webp",
+      "original": "1200x675 WEBP",
+      "source": "https://www.planetradio.de/fileadmin/_processed_/9/a/csm_planet_logo_16x9_7cb921ed76.png"
+    },
+    {
+      "id": "130a65b4-7084-4bf9-a882-7477210da77f",
+      "name": "planet radio plus Xmas",
+      "file": "de/planet-radio.webp",
+      "original": "1200x675 WEBP",
+      "source": "https://www.planetradio.de/fileadmin/_processed_/9/a/csm_planet_logo_16x9_7cb921ed76.png"
     },
     {
       "id": "1fcc0cee-2c35-411b-844e-295819712bae",
@@ -6212,6 +6730,13 @@
       "file": "de/pure-fm.webp",
       "original": "512x512 JPEG",
       "source": "https://pure-fm.de/wp-content/uploads/cropped-cover-logo-pu-106-8-scaled-1.jpg"
+    },
+    {
+      "id": "d3406cc1-bf56-49e4-9579-7cf3f75b3ac4",
+      "name": "QUEEN RADIO",
+      "file": "de/harmony-fm.webp",
+      "original": "1200x675 WEBP",
+      "source": "https://www.harmonyfm.de/fileadmin/_processed_/8/4/csm_harmony_logo_2018_16x9_c178e77962.png"
     },
     {
       "id": "961267ef-0601-11e8-ae97-52543be04c81",
@@ -6795,11 +7320,116 @@
       "source": "https://intern.radioblau.de/static/img/radioblau-logo.svg"
     },
     {
+      "id": "e1a1b66a-bdf8-44f4-993c-531be699fa5b",
+      "name": "Radio BOB",
+      "file": "de/radiobob.webp",
+      "original": "1024x1024 WEBP",
+      "source": "https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024"
+    },
+    {
       "id": "67f6a513-a243-41c6-8f72-45a815240599",
       "name": "Radio Bob - Women of Rock",
       "file": "de/radio-bob-women-of-rock.webp",
       "original": "1024x1024 WEBP",
       "source": "https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024"
+    },
+    {
+      "id": "317f2199-6b41-448f-a414-24c051781d84",
+      "name": "Radio BOB ACDC Collection",
+      "file": "de/radiobob.webp",
+      "original": "1024x1024 WEBP",
+      "source": "https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024"
+    },
+    {
+      "id": "4dc166c7-acde-405e-b134-eba17c514215",
+      "name": "RADIO BOB Classic Rock",
+      "file": "de/radiobob.webp",
+      "original": "1024x1024 WEBP",
+      "source": "https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024"
+    },
+    {
+      "id": "d7a0642f-a862-4916-add5-06812a6485af",
+      "name": "Radio BOB Gaming",
+      "file": "de/radiobob.webp",
+      "original": "1024x1024 WEBP",
+      "source": "https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024"
+    },
+    {
+      "id": "5f729860-a726-4468-bf41-67986e60bdef",
+      "name": "Radio BOB Progressive Rock",
+      "file": "de/radio-bob-progressive-rock.webp",
+      "original": "512x512 PNG",
+      "source": "https://upload.radiobob.de/production/static/1796906073142/icons/icon_512.8WpccMNcjjc.png"
+    },
+    {
+      "id": "7457a846-2cb1-4edd-9ef3-ad99b9c51ea7",
+      "name": "Radio BOB! - Classic Rock",
+      "file": "de/radiobob.webp",
+      "original": "1024x1024 WEBP",
+      "source": "https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024"
+    },
+    {
+      "id": "85131571-aa06-4e14-82d4-0c34d6fed6bc",
+      "name": "RADIO BOB! 2000er Rock [64 kbit/s AAC]",
+      "file": "de/radio-bob-2000er-rock-64-kbit-s.webp",
+      "original": "1024x768 WEBP",
+      "source": "https://images.radiobob.de/files/2025-05/2000er_homepage.jpg?crop=1440%2C1080%2C240%2C0&h=&rect=240%2C0%2C1440%2C1080&w=800&width=1024"
+    },
+    {
+      "id": "ee1d698f-b77b-11e9-acb2-52543be04c81",
+      "name": "RADIO BOB! BOBs Harte Saite",
+      "file": "de/radiobob.webp",
+      "original": "1024x1024 WEBP",
+      "source": "https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024"
+    },
+    {
+      "id": "648f3f74-6db2-4e8b-96c3-4f01feb30aa2",
+      "name": "RADIO BOB! BOBs Live-Stream Hessen",
+      "file": "de/radiobob.webp",
+      "original": "1024x1024 WEBP",
+      "source": "https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024"
+    },
+    {
+      "id": "b9cbac10-b77f-11e9-acb2-52543be04c81",
+      "name": "Radio Bob! chillout-unplugged",
+      "file": "de/radiobob.webp",
+      "original": "1024x1024 WEBP",
+      "source": "https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024"
+    },
+    {
+      "id": "69ff933d-b77f-11e9-acb2-52543be04c81",
+      "name": "Radio Bob! chillout-unplugged",
+      "file": "de/radiobob.webp",
+      "original": "1024x1024 WEBP",
+      "source": "https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024"
+    },
+    {
+      "id": "407dcf1c-f8be-4ec1-91ef-54c257ddcbdb",
+      "name": "Radio BOB! Death Metal (192kbps)",
+      "file": "de/radiobob.webp",
+      "original": "1024x1024 WEBP",
+      "source": "https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024"
+    },
+    {
+      "id": "784c7215-31fe-4c86-9780-b622d2105408",
+      "name": "RADIO BOB! DONOTS",
+      "file": "de/radiobob.webp",
+      "original": "1024x1024 WEBP",
+      "source": "https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024"
+    },
+    {
+      "id": "ed9c9f14-e998-488c-801f-7d59c6f11cf8",
+      "name": "Radio BOB! Metal (192kbps)",
+      "file": "de/radiobob.webp",
+      "original": "1024x1024 WEBP",
+      "source": "https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024"
+    },
+    {
+      "id": "a3bf0cf0-489f-11e9-80ab-52543be04c81",
+      "name": "Radio BOB! Mittelalter-Rock",
+      "file": "de/radio-bob-progressive-rock.webp",
+      "original": "512x512 PNG",
+      "source": "https://upload.radiobob.de/production/static/1796906073142/icons/icon_512.8WpccMNcjjc.png"
     },
     {
       "id": "f5df395e-8ff4-446c-89cb-41e04b9dca05",
@@ -7173,6 +7803,13 @@
       "source": "https://foxandmore.de/wp-content/uploads/2023/08/image.jpg"
     },
     {
+      "id": "c1450051-84bf-44eb-9585-795dc31fb225",
+      "name": "Radio Frankfurt",
+      "file": "de/radio-frankfurt.webp",
+      "original": "512x512 PNG",
+      "source": "https://radiofrankfurt.de/wp-content/uploads/2026/07/cropped-Favicon.png"
+    },
+    {
       "id": "57f91dff-0d23-4406-9a58-5f86456edaeb",
       "name": "Radio Fränkisch Spoken",
       "file": "de/radio-frankisch-spoken.webp",
@@ -7276,6 +7913,13 @@
       "file": "de/radio-grammo.webp",
       "original": "250x250 WEBP (upscaled)",
       "source": "https://myonlineradio.de/public/uploads/radio_img/radio-grammo/play_250_250.webp"
+    },
+    {
+      "id": "23f96aac-c6ea-431b-89be-1158d02a466c",
+      "name": "Radio GUDE",
+      "file": "de/radio-gude.webp",
+      "original": "512x512 PNG",
+      "source": "https://radio-gude.de/wp-content/uploads/2025/09/cropped-Radio_Gude_Logo_Varianten_Page_2-scaled-1.png"
     },
     {
       "id": "61955898-c641-45a0-9bb6-98751a2e9c8c",
@@ -7593,6 +8237,13 @@
       "source": "https://radiomuenchen.net/media/system/images/joomla-favicon.svg"
     },
     {
+      "id": "8b1fdba5-eb8e-4a1b-935f-b18fe649529a",
+      "name": "Radio Nele",
+      "file": "de/radio-nele.webp",
+      "original": "1024x1024 WEBP",
+      "source": "https://primary.jwwb.nl/public/u/p/o/temp-qvtrjyjhnqwpmjdsdfau/chatgpt-image-2-2026-19_58_33-high-6kiyrk.png?enable-io=true&enable=upscale&fit=bounds&width=1024"
+    },
+    {
       "id": "8f31b95b-35e4-4ffc-894f-4a7e4f8f6a02",
       "name": "Radio Nordseewelle",
       "file": "de/radio-nordseewelle-ostfriesland.webp",
@@ -7661,6 +8312,13 @@
       "file": "de/radio-oberhausen.webp",
       "original": "800x800 PNG",
       "source": "https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/01c7-2-28.png"
+    },
+    {
+      "id": "9bb1390f-46b0-4a60-92e5-19c9e36a6d83",
+      "name": "Radio Odenwald",
+      "file": "de/radio-odenwald.webp",
+      "original": "1024x1024 PNG",
+      "source": "https://radio-odenwald.de/brand/v1/favicon.svg"
     },
     {
       "id": "5f34a8e2-f98f-47bf-ae55-05b9f25bfeb6",
@@ -8195,6 +8853,20 @@
       "source": "https://image.atsw.de/atsw/production/2023-11/tanzbarmix600x600.jpg"
     },
     {
+      "id": "710c3d5a-209c-405f-9a5a-9889736416db",
+      "name": "Radio RFM (Rundfunk Meissner e.V.)",
+      "file": "de/radio-rfm-rundfunk-meissner-e-v.webp",
+      "original": "512x512 JPEG",
+      "source": "https://radiorfm.de/wp-content/uploads/2020/06/cropped-Logo_RFM_300dpi_20x20cm_CMYK_frei.jpg"
+    },
+    {
+      "id": "9ed7e1a6-f2be-48a8-b64f-1cd66f336b89",
+      "name": "Radio RFM (Rundfunk Meissner e.V.)",
+      "file": "de/radio-rfm-rundfunk-meissner-e-v.webp",
+      "original": "512x512 JPEG",
+      "source": "https://radiorfm.de/wp-content/uploads/2020/06/cropped-Logo_RFM_300dpi_20x20cm_CMYK_frei.jpg"
+    },
+    {
       "id": "c1dd7414-1aa2-4d83-bcad-018b51a16bc5",
       "name": "Radio Rheinland",
       "file": "de/radio-rheinland.webp",
@@ -8375,6 +9047,13 @@
       "file": "de/radio-tonkuhle.webp",
       "original": "512x512 PNG",
       "source": "https://www.tonkuhle.de/templates/tonkuhle/android-chrome-512x512.png"
+    },
+    {
+      "id": "96055064-0601-11e8-ae97-52543be04c81",
+      "name": "Radio Unerhört Marburg",
+      "file": "de/radio-unerhort-marburg.webp",
+      "original": "1000x588 PNG",
+      "source": "https://www.radio-rum.de/web/wp-content/uploads/2026/05/DABplus_Logo_Schwarz-Weiss_sRGB.png"
     },
     {
       "id": "b9e0b4ea-def1-4819-a633-6938c06cb8e5",
@@ -8585,6 +9264,13 @@
       "file": "de/radiobaj-live.webp",
       "original": "300x99 JPEG (upscaled)",
       "source": "https://www.radiobaj.com/images/logo.jpg"
+    },
+    {
+      "id": "0b71e546-8bb4-4677-ac1c-5f081344f377",
+      "name": "RadioBob",
+      "file": "de/radiobob.webp",
+      "original": "1024x1024 WEBP",
+      "source": "https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024"
     },
     {
       "id": "ab605847-8f05-4533-afa6-d1b01825fb7e",
@@ -9770,6 +10456,13 @@
       "source": "https://www.starsat.de/wp-content/uploads/2024/01/Favicon.jpg"
     },
     {
+      "id": "25af5a1d-3061-491b-b826-b8f1edeef581",
+      "name": "STÖRSIGNAL",
+      "file": "de/storsignal.webp",
+      "original": "512x512 PNG",
+      "source": "https://monolith-transmissions.com/icon-512.png"
+    },
+    {
       "id": "871304a3-cf31-4a4a-850c-c1cb898ff2ad",
       "name": "STREETFIGHTER",
       "file": "de/streetfighter.webp",
@@ -10253,6 +10946,48 @@
       "source": "https://www.the-wolf.de/fileadmin/footer-logos/Rockland-Radio_White_Glyphe_Kontur.svg"
     },
     {
+      "id": "ffc0129a-0592-4b97-80ec-bc5e8cc921d2",
+      "name": "The WOLF - Nordhessen",
+      "file": "de/the-wolf-sudhessen-aac.webp",
+      "original": "596x596 PNG",
+      "source": "https://www.the-wolf.de/fileadmin/footer-logos/Rockland-Radio_White_Glyphe_Kontur.svg"
+    },
+    {
+      "id": "986c1d8e-d6a5-4320-bc7c-8ab7a9c4bca2",
+      "name": "The WOLF - Südhessen",
+      "file": "de/the-wolf-sudhessen-aac.webp",
+      "original": "596x596 PNG",
+      "source": "https://www.the-wolf.de/fileadmin/footer-logos/Rockland-Radio_White_Glyphe_Kontur.svg"
+    },
+    {
+      "id": "c12a2739-20b5-4486-ad6f-6142e0807a34",
+      "name": "The WOLF - Südhessen",
+      "file": "de/the-wolf-sudhessen-aac.webp",
+      "original": "596x596 PNG",
+      "source": "https://www.the-wolf.de/fileadmin/footer-logos/Rockland-Radio_White_Glyphe_Kontur.svg"
+    },
+    {
+      "id": "384fcc90-f3f4-49c8-bdb6-96478a8f9977",
+      "name": "The WOLF - Südhessen (aac+)",
+      "file": "de/the-wolf-sudhessen-aac.webp",
+      "original": "596x596 PNG",
+      "source": "https://www.the-wolf.de/fileadmin/footer-logos/Rockland-Radio_White_Glyphe_Kontur.svg"
+    },
+    {
+      "id": "00016c64-cd89-458d-beb5-0951b2cfbbf5",
+      "name": "The WOLF – Nordhessen",
+      "file": "de/the-wolf-sudhessen-aac.webp",
+      "original": "596x596 PNG",
+      "source": "https://www.the-wolf.de/fileadmin/footer-logos/Rockland-Radio_White_Glyphe_Kontur.svg"
+    },
+    {
+      "id": "fc6c5c4e-f315-4ca2-a032-1dec4459db59",
+      "name": "The WOLF – Nordhessen (aac+)",
+      "file": "de/the-wolf-sudhessen-aac.webp",
+      "original": "596x596 PNG",
+      "source": "https://www.the-wolf.de/fileadmin/footer-logos/Rockland-Radio_White_Glyphe_Kontur.svg"
+    },
+    {
       "id": "08b28430-6cbd-4e0d-b9a6-d23e7e6ae64b",
       "name": "The Wolf Rheinland-Pfalz",
       "file": "de/the-wolf-rheinland-pfalz.webp",
@@ -10272,6 +11007,13 @@
       "file": "de/thf-radio.webp",
       "original": "512x512 PNG",
       "source": "https://www.thfradio.space/icon-512.png"
+    },
+    {
+      "id": "4b3078ca-29bd-46c1-9bc9-20482ca2058f",
+      "name": "TINA TURNER RADIO",
+      "file": "de/harmony-fm.webp",
+      "original": "1200x675 WEBP",
+      "source": "https://www.harmonyfm.de/fileadmin/_processed_/8/4/csm_harmony_logo_2018_16x9_c178e77962.png"
     },
     {
       "id": "254fabb0-0c71-4391-b48d-b52296a7c803",
@@ -10300,6 +11042,13 @@
       "file": "de/trancebase-fm-aac-96k.webp",
       "original": "395x103 PNG (upscaled)",
       "source": "https://www.trancebase.fm/content/images/site/logo-trancebase.fm.png"
+    },
+    {
+      "id": "92fcd6e8-374d-4f49-af97-7ec3837e2e82",
+      "name": "Troostradio.nl",
+      "file": "de/magic-christmas.webp",
+      "original": "500x500 PNG",
+      "source": "https://assets.production.linktr.ee/profiles/_next/static/logo-assets/favicon.svg"
     },
     {
       "id": "fefcd817-c686-40d1-8027-0ee2fdc74d84",
@@ -10818,6 +11567,13 @@
       "file": "de/wolke7.webp",
       "original": "600x600 WEBP",
       "source": "https://cdn-profiles.tunein.com/s311063/images/logog.png?t=890"
+    },
+    {
+      "id": "bfd55baa-e4dc-4726-ba51-956756821b20",
+      "name": "WORLD CLUB DOME Radio - Das offizielle Radio des WORLD CLUB DOME Festivals mit den besten DJ-Sets und dem Livestream vom größten Club der Welt - Dance, Electro, EDM, Techno, DJ Live Sets",
+      "file": "de/world-club-dome-radio-das-offizielle-radio.webp",
+      "original": "2500x2500 JPEG",
+      "source": "https://i.ibb.co/xtxNVZnG/Logo-WORLD-CLUB-DOME-Radio-2500x2500.jpg"
     },
     {
       "id": "e89f0e19-c502-4e4c-9958-61c2af1cfb96",

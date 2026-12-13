@@ -1338,3 +1338,99 @@ This folder grows in state batches. The app repository's `batches/` folder recor
 | RPR1. Pappnasen | `rpr1-koblenz.webp` | 1024x768 WEBP | https://image.atsw.de/atsw/production/2026-07/rpr1_dab_1200x1200.jpg?crop=1200%2C900%2C0%2C42&h=&rect=0%2C42%2C1200%2C900&w=800&width=1024 |
 | Studio Nahe | `studio-nahe.webp` | 600x600 PNG | https://www.studio-nahe.de/logo-studio-nahe.png |
 | Radio Joystick \| JOY | `radio-joystick-laut-fm-joy.webp` | 512x512 JPEG | https://radiojoystick.de/wp-content/uploads/2024/06/cropped-cropped-cropped-CPS-Logo_n.jpg |
+| HR Info | `hr-info.webp` | 190x190 PNG | https://www.hr-inforadio.de/favicon.min.svg?v=4.54.0 |
+| HR1 | `hr1.webp` | 512x512 PNG | https://www.hr1.de/favicon.min.svg?v=4.54.0 |
+| RadioBob | `radiobob.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| Hit Radio FFH - Weihnachtsradio | `hit-radio-ffh-weihnachtsradio.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e1/e0/29/e1e029e2-99e1-880b-94cf-8f35211403a9/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/1024x1024bb.jpg |
+| hr3 Rhein-Main | `hr3-rhein-main.webp` | 512x512 PNG | https://www.hr3.de/favicon.min.svg?v=4.54.0 |
+| hr3 Nordhessen | `hr3-rhein-main.webp` | 512x512 PNG | https://www.hr3.de/favicon.min.svg?v=4.54.0 |
+| Radio BOB | `radiobob.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| Radio BOB Progressive Rock | `radio-bob-progressive-rock.webp` | 512x512 PNG | https://upload.radiobob.de/production/static/1796906073142/icons/icon_512.8WpccMNcjjc.png |
+| hr1 Südhessen | `hr1.webp` | 512x512 PNG | https://www.hr1.de/favicon.min.svg?v=4.54.0 |
+| planet radio | `planet-radio.webp` | 1200x675 WEBP | https://www.planetradio.de/fileadmin/_processed_/9/a/csm_planet_logo_16x9_7cb921ed76.png |
+| hr4 Mittelhessen | `hr4-mittelhessen.webp` | 512x512 PNG | https://www.hr4.de/favicon.min.svg?v=4.54.0 |
+| hr3 Südhessen | `hr3-rhein-main.webp` | 512x512 PNG | https://www.hr3.de/favicon.min.svg?v=4.54.0 |
+| hr2-kultur | `hr2-kultur.webp` | 512x512 PNG | https://www.hr2.de/favicon.min.svg?v=4.54.0 |
+| RADIO BOB Classic Rock | `radiobob.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| hr-iNFO (128k) | `hr-info.webp` | 190x190 PNG | https://www.hr-inforadio.de/favicon.min.svg?v=4.54.0 |
+| hr1 Mittelhessen | `hr1.webp` | 512x512 PNG | https://www.hr1.de/favicon.min.svg?v=4.54.0 |
+| Hit Radio FFH - Eurodance | `hit-radio-ffh-weihnachtsradio.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e1/e0/29/e1e029e2-99e1-880b-94cf-8f35211403a9/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/1024x1024bb.jpg |
+| Hit Radio FFH (105,9) | `hit-radio-ffh-weihnachtsradio.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e1/e0/29/e1e029e2-99e1-880b-94cf-8f35211403a9/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/1024x1024bb.jpg |
+| hr1 Nordhessen | `hr1.webp` | 512x512 PNG | https://www.hr1.de/favicon.min.svg?v=4.54.0 |
+| HARMONY.FM | `harmony-fm.webp` | 1200x675 WEBP | https://www.harmonyfm.de/fileadmin/_processed_/8/4/csm_harmony_logo_2018_16x9_c178e77962.png |
+| hr4 Nordhessen | `hr4-mittelhessen.webp` | 512x512 PNG | https://www.hr4.de/favicon.min.svg?v=4.54.0 |
+| hr3 Osthessen | `hr3-rhein-main.webp` | 512x512 PNG | https://www.hr3.de/favicon.min.svg?v=4.54.0 |
+| HARMONY +WEIHNACHTEN | `harmony-fm.webp` | 1200x675 WEBP | https://www.harmonyfm.de/fileadmin/_processed_/8/4/csm_harmony_logo_2018_16x9_c178e77962.png |
+| FFH Weihnachtsklassiker | `ffh-weihnachtsklassiker.webp` | 600x600 WEBP | https://www.ffh.de/fileadmin/fm-dam/ffh.de/pages/musik/webradios/nologo/xmas-classix_600x600_nologo.jpg |
+| hr3 Mittgelhessen | `hr3-rhein-main.webp` | 512x512 PNG | https://www.hr3.de/favicon.min.svg?v=4.54.0 |
+| City Hunter OST 24/7 | `city-hunter-ost-24-7.webp` | 512x512 PNG | http://5.178.110.76:8000/logo.png |
+| RADIO BOB! BOBs Live-Stream Hessen | `radiobob.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| Hit Radio FFH - Top 40 | `hit-radio-ffh-weihnachtsradio.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e1/e0/29/e1e029e2-99e1-880b-94cf-8f35211403a9/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/1024x1024bb.jpg |
+| harmony +70er | `harmony-70er.webp` | 600x600 WEBP | https://www.harmonyfm.de/fileadmin/_processed_/3/f/csm_harmony_70er_1400x1400_5b518021a3.jpg |
+| 90s90s Hessen | `90s90s-hessen.webp` | 600x600 PNG | https://agginfo.quantumcast.cloud/m/rc/branding/287bf768-f5bc-417d-8140-2ea20a2f7a92/90s90s_90s90s-hessen_600x600.png |
+| bigFM Hessen | `bigfm-hessen.webp` | 600x600 WEBP | https://image.atsw.de/atsw/production/2024-07/bigfm_hessen_600x600_px.jpg |
+| RADIO BOB! BOBs Harte Saite | `radiobob.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| RADIO BOB! 2000er Rock [64 kbit/s AAC] | `radio-bob-2000er-rock-64-kbit-s.webp` | 1024x768 WEBP | https://images.radiobob.de/files/2025-05/2000er_homepage.jpg?crop=1440%2C1080%2C240%2C0&h=&rect=240%2C0%2C1440%2C1080&w=800&width=1024 |
+| hr4 | `hr4-mittelhessen.webp` | 512x512 PNG | https://www.hr4.de/favicon.min.svg?v=4.54.0 |
+| 70ER-80ER KULTNIGHT | `harmony-fm.webp` | 1200x675 WEBP | https://www.harmonyfm.de/fileadmin/_processed_/8/4/csm_harmony_logo_2018_16x9_c178e77962.png |
+| hr4 Südhessen | `hr4-mittelhessen.webp` | 512x512 PNG | https://www.hr4.de/favicon.min.svg?v=4.54.0 |
+| WORLD CLUB DOME Radio - Das offizielle Radio des WORLD CLUB DOME Festivals mit den besten DJ-Sets und dem Livestream vom größten Club der Welt - Dance, Electro, EDM, Techno, DJ Live Sets | `world-club-dome-radio-das-offizielle-radio.webp` | 2500x2500 JPEG | https://i.ibb.co/xtxNVZnG/Logo-WORLD-CLUB-DOME-Radio-2500x2500.jpg |
+| Radio BOB! Mittelalter-Rock | `radio-bob-progressive-rock.webp` | 512x512 PNG | https://upload.radiobob.de/production/static/1796906073142/icons/icon_512.8WpccMNcjjc.png |
+| AFN 360 Wiesbaden | `afn-360-wiesbaden.webp` | 734x216 PNG (upscaled) | https://www.afn.mil/Portals/156/AFN%204Pub%20BY.png?ver=Wl8ep_ARMAfjqjTTj64zfg%3d%3d |
+| hr2-kultur 128kb mp3 | `hr2-kultur.webp` | 512x512 PNG | https://www.hr2.de/favicon.min.svg?v=4.54.0 |
+| HARMONY +90ER | `harmony-fm.webp` | 1200x675 WEBP | https://www.harmonyfm.de/fileadmin/_processed_/8/4/csm_harmony_logo_2018_16x9_c178e77962.png |
+| planet radio plus Xmas | `planet-radio.webp` | 1200x675 WEBP | https://www.planetradio.de/fileadmin/_processed_/9/a/csm_planet_logo_16x9_7cb921ed76.png |
+| PHIL COLLINS RADIO | `harmony-fm.webp` | 1200x675 WEBP | https://www.harmonyfm.de/fileadmin/_processed_/8/4/csm_harmony_logo_2018_16x9_c178e77962.png |
+| GANORIUM Radio | `ganorium-radio.webp` | 3000x3000 PNG | https://www.ganorium.com/wp-content/uploads/2018/10/ganorium-radio-2018-favicon.png |
+| Radio BOB ACDC Collection | `radiobob.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| 80ER KULTNIGHT | `harmony-fm.webp` | 1200x675 WEBP | https://www.harmonyfm.de/fileadmin/_processed_/8/4/csm_harmony_logo_2018_16x9_c178e77962.png |
+| Es wird Morgen | `es-wird-morgen.webp` | 640x640 JPEG | https://assets.laut.fm/04b227c7425b3cb8974156895d6e001e?t=_120x120 |
+| Club 74 Discothek Esch | `club-74-discothek-esch.webp` | 826x800 JPEG | https://esch-taunus.de/wp-content/uploads/2016/08/Club-74.jpg?w=2048 |
+| hr1 192k AAC | `hr1-192k-aac.webp` | 2048x2048 PNG | https://api.ardmediathek.de/image-service/images/urn:ard:image:9afb82e0cabb6596?w=2048 |
+| The WOLF - Südhessen (aac+) | `the-wolf-sudhessen-aac.webp` | 596x596 PNG | https://www.the-wolf.de/fileadmin/footer-logos/Rockland-Radio_White_Glyphe_Kontur.svg |
+| Radio BOB! Death Metal (192kbps) | `radiobob.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| FFH Just White | `ffh-just-white.webp` | 256x256 PNG | https://www.ffh.de/favicon.ico |
+| Hasi from Hell | `hasi-from-hell.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| Radio Bob! chillout-unplugged | `radiobob.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| The WOLF - Nordhessen | `the-wolf-sudhessen-aac.webp` | 596x596 PNG | https://www.the-wolf.de/fileadmin/footer-logos/Rockland-Radio_White_Glyphe_Kontur.svg |
+| MAGIC CHRISTMAS | `magic-christmas.webp` | 500x500 PNG | https://assets.production.linktr.ee/profiles/_next/static/logo-assets/favicon.svg |
+| Radio Frankfurt | `radio-frankfurt.webp` | 512x512 PNG | https://radiofrankfurt.de/wp-content/uploads/2026/07/cropped-Favicon.png |
+| Freies Radio Kassel | `freies-radio-kassel.webp` | 200x192 JPEG (upscaled) | https://www.freies-radio-kassel.de/fileadmin/user_upload/LogoFRK200.jpg |
+| Musicradiostation | `musicradiostation.webp` | 113x100 PNG (upscaled) | https://www.musicradiostation.de/wp-content/uploads/2022/12/mrs-Logo_rgb_mit-pfad113x100.png |
+| CIA Radio | `cia-radio.webp` | 500x503 PNG | https://cia-radio.de/wp-content/uploads/2026/11/Radio-Rock-Logoschwarz-blau-gruen-vers-2.png |
+| antenne WIESBADEN | `antenne-wiesbaden.webp` | 2200x2200 JPEG | https://i.ibb.co/LDxCj60L/logo-up-2200.jpg |
+| HARMONY FEELINGS | `harmony-fm.webp` | 1200x675 WEBP | https://www.harmonyfm.de/fileadmin/_processed_/8/4/csm_harmony_logo_2018_16x9_c178e77962.png |
+| Radio GUDE | `radio-gude.webp` | 512x512 PNG | https://radio-gude.de/wp-content/uploads/2025/09/cropped-Radio_Gude_Logo_Varianten_Page_2-scaled-1.png |
+| Radio BOB! Metal (192kbps) | `radiobob.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| PET SHOP BOYS RADIO | `harmony-fm.webp` | 1200x675 WEBP | https://www.harmonyfm.de/fileadmin/_processed_/8/4/csm_harmony_logo_2018_16x9_c178e77962.png |
+| HIT RADIO FFH Rhein-Main | `hit-radio-ffh-weihnachtsradio.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e1/e0/29/e1e029e2-99e1-880b-94cf-8f35211403a9/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/1024x1024bb.jpg |
+| HIT RADIO FFH Wiesbaden | `hit-radio-ffh-weihnachtsradio.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e1/e0/29/e1e029e2-99e1-880b-94cf-8f35211403a9/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/1024x1024bb.jpg |
+| HIT RADIO FFH Südhessen | `hit-radio-ffh-weihnachtsradio.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e1/e0/29/e1e029e2-99e1-880b-94cf-8f35211403a9/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/1024x1024bb.jpg |
+| hr4 Osthessen | `hr4-mittelhessen.webp` | 512x512 PNG | https://www.hr4.de/favicon.min.svg?v=4.54.0 |
+| hr1 Rhein-Main | `hr1.webp` | 512x512 PNG | https://www.hr1.de/favicon.min.svg?v=4.54.0 |
+| The WOLF - Südhessen | `the-wolf-sudhessen-aac.webp` | 596x596 PNG | https://www.the-wolf.de/fileadmin/footer-logos/Rockland-Radio_White_Glyphe_Kontur.svg |
+| Baltic Radio | `baltic-radio.webp` | 512x512 PNG | https://baltic-radio.de/wp-content/uploads/2020/06/cropped-baltic-radio_box-1.png |
+| HARMONY SCHLAGER RADIO | `harmony-fm.webp` | 1200x675 WEBP | https://www.harmonyfm.de/fileadmin/_processed_/8/4/csm_harmony_logo_2018_16x9_c178e77962.png |
+| hr1 Osthessen | `hr1.webp` | 512x512 PNG | https://www.hr1.de/favicon.min.svg?v=4.54.0 |
+| 9090s Hessen | `9090s-hessen.webp` | 1024x576 WEBP | https://images.90s90s.de/files/2025-08/90s90s_90s90s-dab_16x9_2x.png?crop=3840%2C2160%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C3840%2C2160&fit=crop&crop=faces&w=700&h=394&dpr=1&width=1024&height=1024&fm=webp |
+| Radio Odenwald | `radio-odenwald.webp` | 1024x1024 PNG | https://radio-odenwald.de/brand/v1/favicon.svg |
+| HardJasp | `hardjasp.webp` | 1000x1000 JPEG | https://api.nobexradio.com/public/stations/hardjasp/logo?v=233f9c93e4c7 |
+| Radio Unerhört Marburg | `radio-unerhort-marburg.webp` | 1000x588 PNG | https://www.radio-rum.de/web/wp-content/uploads/2026/05/DABplus_Logo_Schwarz-Weiss_sRGB.png |
+| TINA TURNER RADIO | `harmony-fm.webp` | 1200x675 WEBP | https://www.harmonyfm.de/fileadmin/_processed_/8/4/csm_harmony_logo_2018_16x9_c178e77962.png |
+| Radio RFM (Rundfunk Meissner e.V.) | `radio-rfm-rundfunk-meissner-e-v.webp` | 512x512 JPEG | https://radiorfm.de/wp-content/uploads/2020/06/cropped-Logo_RFM_300dpi_20x20cm_CMYK_frei.jpg |
+| planet radio oldschool | `planet-radio.webp` | 1200x675 WEBP | https://www.planetradio.de/fileadmin/_processed_/9/a/csm_planet_logo_16x9_7cb921ed76.png |
+| RADIO BOB! DONOTS | `radiobob.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| Hit Radio FFH - Schlagerkult | `hit-radio-ffh-weihnachtsradio.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e1/e0/29/e1e029e2-99e1-880b-94cf-8f35211403a9/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/1024x1024bb.jpg |
+| Hit Radio FFH - Leider Geil | `hit-radio-ffh-weihnachtsradio.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e1/e0/29/e1e029e2-99e1-880b-94cf-8f35211403a9/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/1024x1024bb.jpg |
+| The WOLF – Nordhessen (aac+) | `the-wolf-sudhessen-aac.webp` | 596x596 PNG | https://www.the-wolf.de/fileadmin/footer-logos/Rockland-Radio_White_Glyphe_Kontur.svg |
+| QUEEN RADIO | `harmony-fm.webp` | 1200x675 WEBP | https://www.harmonyfm.de/fileadmin/_processed_/8/4/csm_harmony_logo_2018_16x9_c178e77962.png |
+| HR HD | `hr-hd.webp` | 512x512 PNG | https://www.hr-fernsehen.de/favicon.min.svg?v=4.54.0 |
+| FFH Country Radio | `ffh-country-radio.webp` | 600x600 WEBP | https://www.ffh.de/fileadmin/fm-dam/ffh.de/pages/musik/webradios/channels/ffh_countryRadio_600x600_nologo.jpg |
+| CreativeRadio Germany | `creativeradio-germany.webp` | 512x512 PNG | https://www.creative-radio.de/wp-content/uploads/2025/10/cropped-Sender-Radioapp-Logo.png |
+| STÖRSIGNAL | `storsignal.webp` | 512x512 PNG | https://monolith-transmissions.com/icon-512.png |
+| Radio Nele | `radio-nele.webp` | 1024x1024 WEBP | https://primary.jwwb.nl/public/u/p/o/temp-qvtrjyjhnqwpmjdsdfau/chatgpt-image-2-2026-19_58_33-high-6kiyrk.png?enable-io=true&enable=upscale&fit=bounds&width=1024 |
+| hr-fernsehen HD | `hr-hd.webp` | 512x512 PNG | https://www.hr-fernsehen.de/favicon.min.svg?v=4.54.0 |
+| Troostradio.nl | `magic-christmas.webp` | 500x500 PNG | https://assets.production.linktr.ee/profiles/_next/static/logo-assets/favicon.svg |
+| HIT RADIO FFH Osthessen | `hit-radio-ffh-weihnachtsradio.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e1/e0/29/e1e029e2-99e1-880b-94cf-8f35211403a9/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/1024x1024bb.jpg |
+| Connecting Beats | `connecting-beats.webp` | 1097x1015 PNG | https://connectingbeats.de/media/templates/site/cbradio/images/system/joomla-favicon.svg |
+| Radio BOB Gaming | `radiobob.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
