@@ -1794,3 +1794,4 @@ This folder grows in state batches. The app repository's `batches/` folder recor
 | akiwiwa.radio | `akiwiwa-radio.webp` | 600x600 JPEG | https://akiwiwa.radio/akiwiwa_logo.jpg |
 | Mein Lieblingsradio | `mein-lieblingsradio.webp` | 300x113 PNG (upscaled) | https://www.meinlieblingsradio.de/mlr-logo.png |
 | N90 4.. BEAT | `n90-4-beat.webp` | 512x512 PNG | https://www.n904beat.de/storage/thumbs/512x512/r:1728554662/3fq0seq93uy43.png |
+| Radio Leipzig - Wir lieben Leipzig | `radio-leipzig-wir-lieben-leipzig.webp` | 180x180 PNG | https://www.radioleipzig.de/favicon.ico |
