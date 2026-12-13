@@ -1803,3 +1803,4 @@ This folder grows in state batches. The app repository's `batches/` folder recor
 | RadioTV1 | `radiotv1.webp` | 512x512 PNG | https://www.radiotvmg.de/assets/logo-rtmg-icon.png |
 | Radio Nordseewelle 2 | `radio-nordseewelle-2.webp` | 700x320 PNG | https://nordseewelle2.de/nsw/images/nsw2_logo.png |
 | RPR1. Ed Sheeran | `rpr1-ed-sheeran.webp` | 1600x1600 WEBP | https://image.atsw.de/atsw/production/2023-04/RPR1_EdSheeran_600x600.jpg |
+| METAL ONLY - http://www.metal-only.de,METAL ONLY - http://www.metal-only.de - 24h Black Death Heavy Metal Rock und mehr! | `metal-only-http-www-metal-only-de.webp` | 512x512 PNG | https://jukebox.kreuzbergswiss.ch/logo.png |
