@@ -1356,6 +1356,13 @@
       "source": "https://i.ibb.co/m5jrHLWC/DJ-CLUB-CHARTS.png"
     },
     {
+      "id": "1dc211c4-1ad5-42ac-b1e6-62464537ce81",
+      "name": "#CLUB RADIO - DEIN DJ @ HOME - - DJ Remix & Charts, , Electronic Music, EDM, House, Deep House, Techno, Melodic House & Techno, Top40, Latin, Reggaeton, Urban, HipHop, Club & Party Radio",
+      "file": "de/club-radio-dein-dj-home-dj-remix.webp",
+      "original": "800x800 JPEG",
+      "source": "https://i.ibb.co/HXhMnpX/CLUBDJ-RADIO.jpg"
+    },
+    {
       "id": "4a891591-3ee3-4de9-8d30-b1e842792ffe",
       "name": "#RAVE RADIO - 100% PURE TECHNO, HYPERTECHNO & HARD HOUSE",
       "file": "de/rave-radio-100-pure-techno-hypertechno-hard.webp",
@@ -8349,11 +8356,25 @@
       "source": "https://primal.fm/icon/ms-icon-144x144.png"
     },
     {
+      "id": "5a63e83a-2baa-4a9e-8fc2-55c88dc864b3",
+      "name": "Progschuppen",
+      "file": "de/progschuppen.webp",
+      "original": "640x640 JPEG",
+      "source": "https://assets.laut.fm/e22bb31693ffc16e3fc53f15467f31eb?t=_120x120"
+    },
+    {
       "id": "f67640a5-622c-4147-ae70-222ed0f701bd",
       "name": "PSR Love-Songs",
       "file": "de/radio-psr.webp",
       "original": "1024x1024 JPEG",
       "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c9/01/13/c9011318-d742-5751-2929-7b000726abe5/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.jpg"
+    },
+    {
+      "id": "601740e4-7823-4c21-893f-72e5f6c310bf",
+      "name": "Pulloverdisko",
+      "file": "de/pulloverdisko.webp",
+      "original": "500x500 PNG",
+      "source": "https://assets.production.linktr.ee/profiles/_next/static/logo-assets/favicon.svg"
     },
     {
       "id": "c6e6cd45-169c-4106-895d-f75fdf2423c5",
@@ -9250,6 +9271,13 @@
       "file": "de/radio-bob-progressive-rock.webp",
       "original": "512x512 PNG",
       "source": "https://upload.radiobob.de/production/static/1796906073142/icons/icon_512.8WpccMNcjjc.png"
+    },
+    {
+      "id": "91ed21fd-a330-40e6-8a86-6f90dc8897f3",
+      "name": "RADIO BOB! Nordrhein-Westfalen (NRW)",
+      "file": "de/radio-bob-nordrhein-westfalen-nrw.webp",
+      "original": "1024x1024 WEBP",
+      "source": "https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024"
     },
     {
       "id": "f5df395e-8ff4-446c-89cb-41e04b9dca05",
@@ -11451,6 +11479,13 @@
     },
     {
       "id": "911b86d9-39a0-4e6a-8ad0-4847dd9eda23",
+      "name": "Radio Westfalica",
+      "file": "de/radio-herford.webp",
+      "original": "180x180 PNG (upscaled)",
+      "source": "https://www.radiowestfalica.de/icons/apple-icon-180.png"
+    },
+    {
+      "id": "2fec97b6-2e37-4e3d-ab9a-9bc79c54019f",
       "name": "Radio Westfalica",
       "file": "de/radio-herford.webp",
       "original": "180x180 PNG (upscaled)",

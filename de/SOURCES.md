@@ -1766,3 +1766,7 @@ This folder grows in state batches. The app repository's `batches/` folder recor
 | Radio BHeins | `radio-bheins.webp` | 1465x1500 PNG | https://bheins.de/wp-content/uploads/2022/12/pirschheide_medienpartner_logo.png |
 | Radio Słubfurt | `radio-slubfurt.webp` | 512x512 PNG | http://www.radio.slubfurt.net/wp-content/uploads/2020/11/cropped-RSF-Quadrat-Zweizeilig-Klein-MQ.png |
 | radioSKW | `radio-skw-mp3.webp` | 512x512 PNG | https://www.radioskw.de/wp-content/uploads/2023/02/cropped-favicon.png |
+| #CLUB RADIO - DEIN DJ @ HOME - - DJ Remix & Charts, , Electronic Music, EDM, House, Deep House, Techno, Melodic House & Techno, Top40, Latin, Reggaeton, Urban, HipHop, Club & Party Radio | `club-radio-dein-dj-home-dj-remix.webp` | 800x800 JPEG | https://i.ibb.co/HXhMnpX/CLUBDJ-RADIO.jpg |
+| RADIO BOB! Nordrhein-Westfalen (NRW) | `radio-bob-nordrhein-westfalen-nrw.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| Pulloverdisko | `pulloverdisko.webp` | 500x500 PNG | https://assets.production.linktr.ee/profiles/_next/static/logo-assets/favicon.svg |
+| Progschuppen | `progschuppen.webp` | 640x640 JPEG | https://assets.laut.fm/e22bb31693ffc16e3fc53f15467f31eb?t=_120x120 |
