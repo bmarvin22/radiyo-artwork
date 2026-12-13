@@ -7334,6 +7334,13 @@
       "source": "https://images.mdr.de/image/b9fe3a54-ad0c-4f20-8ac3-9dca0c95f705/AAABnXRUSRI/AAABnSSvrFg/16x9-big/logo-green-100.webp?width=1920"
     },
     {
+      "id": "261f8f3f-1195-4743-bd45-a5a70159a89b",
+      "name": "MDR KULTUR",
+      "file": "de/mdr-kultur.webp",
+      "original": "256x256 PNG",
+      "source": "https://www.mdr.de/resources/assets/resources/images/favicon/favicon.svg"
+    },
+    {
       "id": "bffb7ae7-a34c-4ad6-afcf-fc59b04e2e73",
       "name": "MDR Kultur (AAC, high)",
       "file": "de/mdr-kultur-aac-high.webp",
@@ -12267,6 +12274,13 @@
       "file": "de/rockcorner.webp",
       "original": "140x140 PNG (upscaled)",
       "source": "https://www.radiorockcorner.de/index-Dateien/image707.png"
+    },
+    {
+      "id": "a8e2ab4e-61e7-40df-848b-e4bc04a59364",
+      "name": "ROCKLAND 98.3 FM",
+      "file": "de/rockland-98-3-fm.webp",
+      "original": "192x192 PNG (upscaled)",
+      "source": "https://www.rockland.fm/android-icon-192x192.png"
     },
     {
       "id": "9608fe3e-8aaa-4efe-89ba-363a56a183e7",

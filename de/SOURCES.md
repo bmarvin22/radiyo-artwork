@@ -1788,3 +1788,5 @@ This folder grows in state batches. The app repository's `batches/` folder recor
 | Radio 21 Celle | `radio-21-celle.webp` | 6773x6773 PNG | https://www.radio21.de/fileadmin/footer-logos/The_WOLF_Reduktion_RGB_WH.svg |
 | OS-Radio | `os-radio.webp` | 690x622 PNG | https://osradio.de/wp-content/uploads/2026/02/Favicon_neu.png |
 | Funcrazy Radio | `funcrazy-radio.webp` | 256x256 PNG | https://www.funcrazy-radio.de/templates/favicon.ico |
+| MDR KULTUR | `mdr-kultur.webp` | 256x256 PNG | https://www.mdr.de/resources/assets/resources/images/favicon/favicon.svg |
+| ROCKLAND 98.3 FM | `rockland-98-3-fm.webp` | 192x192 PNG (upscaled) | https://www.rockland.fm/android-icon-192x192.png |
