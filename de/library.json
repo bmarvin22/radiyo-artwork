@@ -1258,6 +1258,13 @@
       "source": "https://i.ibb.co/Qj64JNTn/Technolovers-vorlage-2500px-2027.png"
     },
     {
+      "id": "80afd95c-3266-4907-9178-ebdd788d946c",
+      "name": "* TOP 100 CLUB CHARTS * | DJ TOP 100 | UP-TO-DATE | DJ CHARTS - CLUBBING HITS - - DEEP HOUSE - LOUNGE -  DANCE - TECHNO - RAVE - EDM - HOUSE - TECHHOUSE - REMIX - TRANCE - HARDSTYLE - MINIMAL - IBIZA - CHILLOUT - LOUNGE - URBAN - HIP HOP - RNB - SUMMER IBIZA HOUSE - HARDSTYLE & HARDCORE - REMIX & MIXTAPE | FESTIVAL RADIO",
+      "file": "de/top-100-club-charts-dj-top-100.webp",
+      "original": "1000x1000 PNG",
+      "source": "https://i.ibb.co/TM3dkqqQ/top-100-CLUB-CHARTS-26.png"
+    },
+    {
       "id": "35c59004-eb87-4a1f-aa0d-f884831a3b46",
       "name": "* VOLKSMUSIK || Traditionell, Alpenmusik, Heimatklang, Blasmusik, Volksfest, Stimmung, Schlagernah, Mitsingen, Gute Laune, Regional, Brauchtum, Tanzmusik, Gesellig, Klassisch, Kult",
       "file": "de/volksmusik-traditionell-alpenmusik-heimatklang-blasmus.webp",
@@ -1503,6 +1510,13 @@
       "source": "https://i.ibb.co/Tq7d6MMp/PIANO-only.png"
     },
     {
+      "id": "4f30d107-82f3-4e4e-99e4-44e05adcb2e9",
+      "name": "0R - PIANO JAZZ LOUNGE || Jazz, Piano, Lounge, Smooth, Chill, Relax, Soft, Acoustic, Instrumental, Evening, Romantic, Background, Coffee, Mellow, Elegant",
+      "file": "de/0r-piano-jazz-lounge-jazz-piano-lounge.webp",
+      "original": "2500x2500 PNG",
+      "source": "https://i.ibb.co/MkhwYrRM/Piano-Jazz-Lounge.png"
+    },
+    {
       "id": "43d3984d-fd02-454e-b7a3-4d7ea82cea11",
       "name": "0R - ROMANTIC PIANO || Piano, Romantic, Soft, Classical, Ballads, Love, Calm, Relaxing, Slow, Instrumental, Evening, Peaceful, Background, Melodic, Gentle",
       "file": "de/0r-romantic-piano-piano-romantic-soft-classical.webp",
@@ -1543,6 +1557,13 @@
       "file": "de/1000-techno.webp",
       "original": "3840x2160 JPEG",
       "source": "https://radiosummernight.ch/upload/2021/10/19381A2A-35C3-45AA-9FCB-E8C63F0C7072.jpeg"
+    },
+    {
+      "id": "e44a124c-34ec-45fb-8954-8f447e8e9735",
+      "name": "1000 Hamburg",
+      "file": "de/1000-hamburg.webp",
+      "original": "1000x1000 PNG",
+      "source": "https://1000.hamburg/wp-content/uploads/2026/03/1000HAMBURG_Logo2021-short-favicon.png"
     },
     {
       "id": "c66ba4a3-1f5c-11ea-a955-52543be04c81",
@@ -1718,6 +1739,20 @@
       "file": "de/90s90s-hip-hop.webp",
       "original": "1600x900 WEBP",
       "source": "https://images.90s90s.de/files/2019-03/90s90s_hiphoprap_1920x1080.png"
+    },
+    {
+      "id": "e36a33c7-4071-42b2-9a39-f20ac137ebe1",
+      "name": "917xfm",
+      "file": "de/917xfm.webp",
+      "original": "800x450 PNG",
+      "source": "https://www.917xfm.de/images/917XFM_Logo_RGB_450x800.png"
+    },
+    {
+      "id": "2ce2eea3-705e-496a-ad09-5766b4646acd",
+      "name": "917xfm",
+      "file": "de/917xfm.webp",
+      "original": "800x450 PNG",
+      "source": "https://www.917xfm.de/images/917XFM_Logo_RGB_450x800.png"
     },
     {
       "id": "960dca5d-0601-11e8-ae97-52543be04c81",
@@ -2476,11 +2511,32 @@
       "source": "https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png"
     },
     {
+      "id": "aaf8acd0-e32d-4c73-b729-16f2130aa02b",
+      "name": "AYMEVA Deep",
+      "file": "de/aymeva-deep.webp",
+      "original": "1500x1500 JPEG",
+      "source": "https://live.aymeva.com/api/station/aymeva/art/3c4cde50216c5ff3ea1c6d00"
+    },
+    {
       "id": "962e5ddc-0601-11e8-ae97-52543be04c81",
       "name": "B5 aktuell",
       "file": "de/b5-aktuell.webp",
       "original": "994x558 JPEG",
       "source": "https://www.br.de/radio/logos-br-inforadio100~_v-img__16__9__xl_-d31c35f8186ebeb80b0cd843a7c267a0e0c81647.jpg?version=f41bb"
+    },
+    {
+      "id": "3b590c1e-7422-455c-b1fe-c67bb4792da5",
+      "name": "Babaganousha Labs",
+      "file": "de/babaganousha-labs.webp",
+      "original": "600x600 PNG",
+      "source": "https://babaganousha.net/images/baba/baba-labs-art.png"
+    },
+    {
+      "id": "25992af3-a2cc-4487-b9f5-af75171c231a",
+      "name": "Babaganousha Radio",
+      "file": "de/babaganousha-radio.webp",
+      "original": "600x600 PNG",
+      "source": "https://babaganousha.net/images/baba/baba-radio-art.png"
     },
     {
       "id": "380a0773-6a92-4406-8312-10a286d55003",
@@ -3162,6 +3218,55 @@
       "source": "https://www.1aradio.com/logos/burnfm.jpg"
     },
     {
+      "id": "541a8df6-a9e2-4adc-9f69-a44c8b2ccade",
+      "name": "Byte FM",
+      "file": "de/bytefm-192k.webp",
+      "original": "640x512 PNG",
+      "source": "https://www.byte.fm/static/images/social/fa-brands-soundcloud.a64745584820.svg"
+    },
+    {
+      "id": "bb5b96e7-2311-4b60-849c-a700e8a4e3be",
+      "name": "Byte.fm",
+      "file": "de/bytefm-192k.webp",
+      "original": "640x512 PNG",
+      "source": "https://www.byte.fm/static/images/social/fa-brands-soundcloud.a64745584820.svg"
+    },
+    {
+      "id": "b5f5195a-e75f-44d9-98d5-613524a5a26e",
+      "name": "ByteFM",
+      "file": "de/bytefm-192k.webp",
+      "original": "640x512 PNG",
+      "source": "https://www.byte.fm/static/images/social/fa-brands-soundcloud.a64745584820.svg"
+    },
+    {
+      "id": "a7c77d8e-6591-4f08-a561-39749e6791d2",
+      "name": "ByteFM",
+      "file": "de/bytefm-192k.webp",
+      "original": "640x512 PNG",
+      "source": "https://www.byte.fm/static/images/social/fa-brands-soundcloud.a64745584820.svg"
+    },
+    {
+      "id": "efcd88c5-cd6f-11e8-a54a-52543be04c81",
+      "name": "ByteFM (192k)",
+      "file": "de/bytefm-192k.webp",
+      "original": "640x512 PNG",
+      "source": "https://www.byte.fm/static/images/social/fa-brands-soundcloud.a64745584820.svg"
+    },
+    {
+      "id": "28d9f79d-8d76-4e38-b9b9-d9b76b51e198",
+      "name": "ByteFM (320k)",
+      "file": "de/bytefm-192k.webp",
+      "original": "640x512 PNG",
+      "source": "https://www.byte.fm/static/images/social/fa-brands-soundcloud.a64745584820.svg"
+    },
+    {
+      "id": "c1939aeb-f7a5-475c-9b87-008fb2738312",
+      "name": "ByteFM | HH-UKW",
+      "file": "de/bytefm-192k.webp",
+      "original": "640x512 PNG",
+      "source": "https://www.byte.fm/static/images/social/fa-brands-soundcloud.a64745584820.svg"
+    },
+    {
       "id": "82f3494f-8749-4726-a4f4-30369c461545",
       "name": "Café 80s FM",
       "file": "de/cafe-80s-fm.webp",
@@ -3379,6 +3484,20 @@
       "source": "https://fility.com/wp-content/uploads/2020/07/defjay.png"
     },
     {
+      "id": "6d2a3de9-a45b-460b-9540-725a3795fb46",
+      "name": "delta radio - Deutsch [64 aac]",
+      "file": "de/delta-radio-deutsch-64-aac.webp",
+      "original": "1024x768 WEBP",
+      "source": "https://images.deltaradio.de/files/2025-05/app_und_web_header_15_1.png?crop=1333%2C1000%2Ccenter%2Cmiddle&h=&rect=center%2Cmiddle%2C1333%2C1000&w=800&width=1024"
+    },
+    {
+      "id": "e35cc9bb-18e7-411e-b4c0-4707cd2a701d",
+      "name": "delta radio DER BESTE ROCKPOP RELOADED",
+      "file": "de/delta-radio-der-beste-rockpop-reloaded.webp",
+      "original": "600x600 PNG",
+      "source": "https://agginfo.quantumcast.cloud/m/rc/branding/9dfa995e-74b4-4c7e-ad90-0ff06e936f54/delta_rockpop_600x600.png"
+    },
+    {
       "id": "bb84ec03-fb49-459b-aac0-7bdee6700fe6",
       "name": "Deutsche Welle TV",
       "file": "de/deutsche-welle-tv.webp",
@@ -3587,6 +3706,20 @@
       "file": "de/domradio.webp",
       "original": "1200x630 JPEG",
       "source": "https://www.domradio.de/themes/custom/w21_dmr_theme/build/images/logo_1200x630.jpg"
+    },
+    {
+      "id": "9626d76d-0601-11e8-ae97-52543be04c81",
+      "name": "Dreampop Radio",
+      "file": "de/dreampop-radio.webp",
+      "original": "194x194 PNG (upscaled)",
+      "source": "https://cdn.onlineradiobox.com/img/favicon-194x194.png"
+    },
+    {
+      "id": "9bf91181-8cad-4384-bc85-3dc59d760130",
+      "name": "DREAMPOP-RADIO (https)",
+      "file": "de/dreampop-radio-https.webp",
+      "original": "600x600 PNG",
+      "source": "https://assets.laut.fm/edf172a4c43423f76e381ac31d188342"
     },
     {
       "id": "2a2886b6-03aa-4943-ba52-334d153a06af",
@@ -4142,6 +4275,13 @@
       "source": "https://www.energy.de/themes/nrj_energy/assets/images/logo/ENERGY_Logo_OnDark.svg"
     },
     {
+      "id": "af1bc6cd-df23-4e2e-81f8-79058b56996a",
+      "name": "Energy 97.1",
+      "file": "de/energy-top-40.webp",
+      "original": "444x519 PNG",
+      "source": "https://www.energy.de/themes/nrj_energy/assets/images/logo/ENERGY_Logo_OnDark.svg"
+    },
+    {
       "id": "05b70af2-8de9-4d16-aacb-c5952aad0ea5",
       "name": "Energy Christmas Hits",
       "file": "de/energy-munchen.webp",
@@ -4159,6 +4299,13 @@
       "id": "1c7ff401-c7fe-4de8-aefb-e3ad5818e139",
       "name": "Energy NRW",
       "file": "de/radio-energy-nrw.webp",
+      "original": "444x519 PNG",
+      "source": "https://www.energy.de/themes/nrj_energy/assets/images/logo/ENERGY_Logo_OnDark.svg"
+    },
+    {
+      "id": "597d4cfc-93c4-11e9-a605-52543be04c81",
+      "name": "Energy Top 40",
+      "file": "de/energy-top-40.webp",
       "original": "444x519 PNG",
       "source": "https://www.energy.de/themes/nrj_energy/assets/images/logo/ENERGY_Logo_OnDark.svg"
     },
@@ -4350,6 +4497,13 @@
       "file": "de/chillen.webp",
       "original": "223x200 WEBP (upscaled)",
       "source": "https://www.ffn.de/fileadmin/_processed_/b/7/csm_Logo_ffn_34299fe991.webp"
+    },
+    {
+      "id": "c3e28bae-2a84-4a13-a364-3a14004d69d3",
+      "name": "FG Chic Germany",
+      "file": "de/fg-chic-germany.webp",
+      "original": "300x300 WEBP",
+      "source": "https://medias.lesindesradios.fr/t:app(web)/t:r(unknown)/fit-in/300x2000/filters:format(webp)/filters:quality(100)/radios/fgchic-de/images/logo_gItaqM8XZI.webp"
     },
     {
       "id": "cf8c356c-1baa-43a0-8e23-25f635690cee",
@@ -5080,6 +5234,27 @@
       "source": "https://www.freies-radio.de/themes/custom/frs/images/logo.png"
     },
     {
+      "id": "fd3d0da7-1832-45fd-a51f-8f95d6d91ee7",
+      "name": "Freies Sender Kombinat Hamburg",
+      "file": "de/freies-sender-kombinat-hamburg.webp",
+      "original": "130x130 PNG",
+      "source": "https://www.fsk-hh.org/favicon.ico"
+    },
+    {
+      "id": "d3ff43b1-642a-46ba-9e3c-b392040c8018",
+      "name": "Freies Sender Kombinat Hamburg",
+      "file": "de/freies-sender-kombinat-hamburg.webp",
+      "original": "130x130 PNG",
+      "source": "https://www.fsk-hh.org/favicon.ico"
+    },
+    {
+      "id": "ec8e2d25-8dd3-4ebc-ae97-630e491821ab",
+      "name": "Freies Senderkombinat Hamburg",
+      "file": "de/freies-sender-kombinat-hamburg.webp",
+      "original": "130x130 PNG",
+      "source": "https://www.fsk-hh.org/favicon.ico"
+    },
+    {
       "id": "c7b1f416-3725-4eb1-85a9-c39d936cb52d",
       "name": "Full Beans Radio",
       "file": "de/full-beans-radio.webp",
@@ -5155,6 +5330,13 @@
       "file": "de/gong-fm-workout.webp",
       "original": "1920x1920 PNG",
       "source": "https://gongfm.s3-cdn.welocal.cloud/sources/5fb569ee0335d.svg"
+    },
+    {
+      "id": "c9742247-5617-44a6-8f4c-ae632b57a16b",
+      "name": "Grossstadtradio",
+      "file": "de/grossstadtradio.webp",
+      "original": "250x250 WEBP (upscaled)",
+      "source": "https://myonlineradio.de/public/uploads/radio_img/grossstadtradio/play_250_250.webp"
     },
     {
       "id": "0f2e437a-fd43-48d0-ac26-4c84f83ef05b",
@@ -5260,6 +5442,13 @@
       "file": "de/hellweg-radio.webp",
       "original": "512x512 PNG",
       "source": "https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/01b4-22-28.png"
+    },
+    {
+      "id": "9226fcee-dcaa-42e6-a030-3bce71ca46fa",
+      "name": "Hirschmilch Radio - Organic-House",
+      "file": "de/hirschmilch-radio-organic-house.webp",
+      "original": "500x500 WEBP",
+      "source": "https://hirschmilch.de/images/channel-track-organic-house.webp"
     },
     {
       "id": "96056147-0601-11e8-ae97-52543be04c81",
@@ -5941,6 +6130,20 @@
       "source": "https://www.befreitemusik.de/wp-content/uploads/elementor/thumbs/bm_Logo_RadioFrau_klein_rund_1024x1024-pudrlsfgxjx5ohxvlycl2ujraorrhhkzd46dbvbsyg.png"
     },
     {
+      "id": "9614a654-0601-11e8-ae97-52543be04c81",
+      "name": "Laut.FM Kinderradio",
+      "file": "de/laut-fm-kinderradio.webp",
+      "original": "300x300 PNG",
+      "source": "https://lh3.ggpht.com/a4M_Oyz2Jek1bkcRe8I7v3A8clEOoOI8Y-NiYuuICuw0wOHwaZgMUit4rRgC18mGZMo_=w300"
+    },
+    {
+      "id": "962de24b-0601-11e8-ae97-52543be04c81",
+      "name": "Laut.FM Mojo",
+      "file": "de/laut-fm-kinderradio.webp",
+      "original": "300x300 PNG",
+      "source": "https://lh3.ggpht.com/a4M_Oyz2Jek1bkcRe8I7v3A8clEOoOI8Y-NiYuuICuw0wOHwaZgMUit4rRgC18mGZMo_=w300"
+    },
+    {
       "id": "0d3ee06f-f9e4-45a2-9e62-db16b5539e43",
       "name": "Leibniz.FM Bürgerradio Hannover",
       "file": "de/leibniz-fm-burgerradio-hannover.webp",
@@ -5981,6 +6184,27 @@
       "file": "de/lunico.webp",
       "original": "512x512 PNG",
       "source": "https://l-unico.uni-paderborn.de/wp-content/uploads/2016/05/cropped-LUniCo-icon.png"
+    },
+    {
+      "id": "7d2c7a06-0b26-4cc8-91f2-55e09ffabcad",
+      "name": "M'era Luna FM",
+      "file": "de/m-era-luna-fm.webp",
+      "original": "2546x2951 PNG",
+      "source": "https://meraluna.de/fileadmin/user_upload/Sponsoring-Partner/Hurricane/Unterstuetzt_von/GEMA-Logo_weiss_1.svg"
+    },
+    {
+      "id": "99349530-87ed-48a0-9c92-5ce42ccff0de",
+      "name": "MABU Beatz Radio - Minimal",
+      "file": "de/mabu-beatz-radio-minimal.webp",
+      "original": "512x512 WEBP",
+      "source": "https://mabu-beatz-radio.com/wp-content/uploads/2023/06/mabu-beatz-radio.jpg"
+    },
+    {
+      "id": "941ccfa4-798e-48ca-878d-c84e499fede1",
+      "name": "MABU Beatz Radio - Techno",
+      "file": "de/mabu-beatz-radio-minimal.webp",
+      "original": "512x512 WEBP",
+      "source": "https://mabu-beatz-radio.com/wp-content/uploads/2023/06/mabu-beatz-radio.jpg"
     },
     {
       "id": "975fc38f-cf2e-4516-b20f-6b245ef0c801",
@@ -6193,6 +6417,13 @@
       "source": "https://radio.move-it-online.net/images/move-it-logo-round.png"
     },
     {
+      "id": "9008a8e4-78a3-4f58-8683-2d1014f70fd5",
+      "name": "Moviedance",
+      "file": "de/moviedance.webp",
+      "original": "640x640 PNG",
+      "source": "https://assets.laut.fm/924196b9b3a8abfb760a4d145b12ee06"
+    },
+    {
       "id": "b6d3e1e1-4189-4fa7-9300-8426d603d854",
       "name": "Müggelseewelle",
       "file": "de/muggelseewelle.webp",
@@ -6368,11 +6599,53 @@
       "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/39/b1/a8/39b1a8f4-75f9-c356-b1e2-515a26f67b30/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/1024x1024bb.jpg"
     },
     {
+      "id": "9e3b0f8e-95d3-11e9-a605-52543be04c81",
+      "name": "NDR 2",
+      "file": "de/ndr-2.webp",
+      "original": "1024×1024 JPEG",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/39/b1/a8/39b1a8f4-75f9-c356-b1e2-515a26f67b30/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/1024x1024bb.jpg"
+    },
+    {
+      "id": "96496f03-0601-11e8-ae97-52543be04c81",
+      "name": "NDR 2 (Hamburg)",
+      "file": "de/ndr-2-hamburg.webp",
+      "original": "1024x1024 JPEG",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/39/b1/a8/39b1a8f4-75f9-c356-b1e2-515a26f67b30/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/1024x1024bb.jpg"
+    },
+    {
+      "id": "c0cb1e13-0eed-405d-ac34-fffbd8bb835b",
+      "name": "NDR 90,3",
+      "file": "de/ndr-90-3.webp",
+      "original": "256x256 PNG",
+      "source": "https://www.ndr.de/resources/assets/resources/images/favicon/favicon.svg"
+    },
+    {
+      "id": "09f7e455-2587-4b2d-99d6-74e49cb0f113",
+      "name": "NDR Fernsehen Hamburg",
+      "file": "de/ndr-90-3.webp",
+      "original": "256x256 PNG",
+      "source": "https://www.ndr.de/resources/assets/resources/images/favicon/favicon.svg"
+    },
+    {
       "id": "60f07a65-9dd0-4aaf-a4e1-0360312877a4",
       "name": "NDR Fernsehen Niedersachsen",
       "file": "de/ndr-1-niedersachsen-braunschweig.webp",
       "original": "256x256 PNG",
       "source": "https://www.ndr.de/resources/assets/resources/images/favicon/favicon.svg"
+    },
+    {
+      "id": "9648702b-0601-11e8-ae97-52543be04c81",
+      "name": "NDR Info (Hamburg)",
+      "file": "de/ndr-info-hamburg.webp",
+      "original": "1920x1080 WEBP",
+      "source": "https://images.ndr.de/image/e03539c6-eebc-482a-911f-4b4d115c1c7d/AAABnoyc4w4/AAABnSSvrFg/16x9-big/logoinfotv100.webp?width=1920"
+    },
+    {
+      "id": "15d90bb2-ba81-42a3-a8c4-5cccbad34a09",
+      "name": "NDR Info (Hamburg) ( MP3 HTTPS-deeplink)",
+      "file": "de/ndr-info-hamburg.webp",
+      "original": "1920x1080 WEBP",
+      "source": "https://images.ndr.de/image/e03539c6-eebc-482a-911f-4b4d115c1c7d/AAABnoyc4w4/AAABnSSvrFg/16x9-big/logoinfotv100.webp?width=1920"
     },
     {
       "id": "9639c07d-0601-11e8-ae97-52543be04c81",
@@ -6382,11 +6655,39 @@
       "source": "https://images.ndr.de/image/e03539c6-eebc-482a-911f-4b4d115c1c7d/AAABnoyc4w4/AAABnSSvrFg/16x9-big/logoinfotv100.webp?width=1920"
     },
     {
+      "id": "5fc60a0a-4457-4be5-ab41-9e744de95fb1",
+      "name": "NDR Info Hamburg",
+      "file": "de/ndr-info-hamburg.webp",
+      "original": "1920x1080 WEBP",
+      "source": "https://images.ndr.de/image/e03539c6-eebc-482a-911f-4b4d115c1c7d/AAABnoyc4w4/AAABnSSvrFg/16x9-big/logoinfotv100.webp?width=1920"
+    },
+    {
       "id": "960c897e-0601-11e8-ae97-52543be04c81",
       "name": "NDR Info Spezial",
       "file": "de/ndr-info-niedersachsen.webp",
       "original": "1920x1080 WEBP",
       "source": "https://images.ndr.de/image/e03539c6-eebc-482a-911f-4b4d115c1c7d/AAABnoyc4w4/AAABnSSvrFg/16x9-big/logoinfotv100.webp?width=1920"
+    },
+    {
+      "id": "59187563-aeca-11e8-aa67-52543be04c81",
+      "name": "NDR Kultur",
+      "file": "de/ndr-90-3.webp",
+      "original": "256x256 PNG",
+      "source": "https://www.ndr.de/resources/assets/resources/images/favicon/favicon.svg"
+    },
+    {
+      "id": "5996ba01-2e34-4e1e-bbd1-25b958c73856",
+      "name": "ndr kultur (aac 192)",
+      "file": "de/ndr-kultur-aac-192.webp",
+      "original": "1920x1080 JPEG",
+      "source": "https://images.ndr.de/image/5608f44f-c853-4b74-bdbf-b0c23eed39aa/AAABkXmMtDA/AAABnR8VW9w/original/audiothekndrkultur100.jpg"
+    },
+    {
+      "id": "59886778-a85d-4cbe-81e8-a0d0911d3ed6",
+      "name": "NDR Kultur (AAC 192)",
+      "file": "de/ndr-kultur-aac-192.webp",
+      "original": "1920x1080 JPEG",
+      "source": "https://images.ndr.de/image/5608f44f-c853-4b74-bdbf-b0c23eed39aa/AAABkXmMtDA/AAABnR8VW9w/original/audiothekndrkultur100.jpg"
     },
     {
       "id": "3e579a2a-a04b-458c-930e-15c0d439c5d4",
@@ -6492,6 +6793,13 @@
       "file": "de/noxx.webp",
       "original": "1000x501 PNG",
       "source": "https://www.noxx.de/wp-content/uploads/sites/3/2025/09/noxx_logo.png"
+    },
+    {
+      "id": "74b6d123-ff08-4d3b-a898-8e1d564d37d0",
+      "name": "NRJ Hamburg",
+      "file": "de/energy-top-40.webp",
+      "original": "444x519 PNG",
+      "source": "https://www.energy.de/themes/nrj_energy/assets/images/logo/ENERGY_Logo_OnDark.svg"
     },
     {
       "id": "bf503245-928f-499b-9f70-d5dee4a7c3f6",
@@ -6604,6 +6912,27 @@
       "file": "de/osradio-104-8.webp",
       "original": "690x622 PNG",
       "source": "https://osradio.de/wp-content/uploads/2026/02/Favicon_neu.png"
+    },
+    {
+      "id": "5c007628-9943-4849-a309-1d359c89f3e8",
+      "name": "Paradisehunter",
+      "file": "de/paradisehunter-hypnotic-house-trance.webp",
+      "original": "512x512 PNG",
+      "source": "https://paradisehunter.de/phunter07_512.png"
+    },
+    {
+      "id": "14a2e462-df89-4bd9-a267-035a8f61a64e",
+      "name": "Paradisehunter Hypnotic House & Trance",
+      "file": "de/paradisehunter-hypnotic-house-trance.webp",
+      "original": "512x512 PNG",
+      "source": "https://paradisehunter.de/wp-content/uploads/2026/06/phunter07_512.png"
+    },
+    {
+      "id": "a2bbbbb5-5b11-49fc-be47-170fed3401c4",
+      "name": "Paradisehunter Progressive House",
+      "file": "de/paradisehunter-hypnotic-house-trance.webp",
+      "original": "512x512 PNG",
+      "source": "https://paradisehunter.de/wp-content/uploads/2026/06/phunter07_512.png"
     },
     {
       "id": "10d43d1c-69c7-4877-b8ba-74728b656137",
@@ -6728,6 +7057,13 @@
       "id": "21886d2c-0169-454e-ac04-0c4eed36f484",
       "name": "Pure FM",
       "file": "de/pure-fm.webp",
+      "original": "512x512 JPEG",
+      "source": "https://pure-fm.de/wp-content/uploads/cropped-cover-logo-pu-106-8-scaled-1.jpg"
+    },
+    {
+      "id": "35f2addb-be76-4f1d-ab5e-11cfa908c7db",
+      "name": "pure fm - hamburgs electronic radio",
+      "file": "de/pure-fm-hamburgs-electronic-radio.webp",
       "original": "512x512 JPEG",
       "source": "https://pure-fm.de/wp-content/uploads/cropped-cover-logo-pu-106-8-scaled-1.jpg"
     },
@@ -7071,6 +7407,13 @@
       "id": "7ba27eee-26fd-48f1-adaa-64d4890fd202",
       "name": "RADIO 21 Göttingen",
       "file": "de/radio-21-braunschweig.webp",
+      "original": "6773x6773 PNG",
+      "source": "https://www.radio21.de/fileadmin/footer-logos/The_WOLF_Reduktion_RGB_WH.svg"
+    },
+    {
+      "id": "ca87ba74-c492-4710-891e-cd19af47871f",
+      "name": "Radio 21 Hamburg",
+      "file": "de/radio-21-hamburg.webp",
       "original": "6773x6773 PNG",
       "source": "https://www.radio21.de/fileadmin/footer-logos/The_WOLF_Reduktion_RGB_WH.svg"
     },
@@ -7474,6 +7817,13 @@
       "source": "https://radio-charivari.de/images/marketing/allguth-logo.png"
     },
     {
+      "id": "10e0e6ab-836e-455d-bc32-94699e97bd2f",
+      "name": "Radio ChessBase",
+      "file": "de/radio-chessbase.webp",
+      "original": "256x256 PNG",
+      "source": "https://radio.chessbase.com/favicon.ico"
+    },
+    {
       "id": "1c7dce34-506b-4410-bada-2d9d702ef60f",
       "name": "Radio Cult Play",
       "file": "de/radio-cult-play.webp",
@@ -7493,6 +7843,20 @@
       "file": "de/radio-dark-universe.webp",
       "original": "1000x1000 JPEG",
       "source": "https://www.the-dark-universe.de/images/logo_rdu.jpg"
+    },
+    {
+      "id": "02d47423-df7d-4c49-a9b9-f1f54ec3cbfe",
+      "name": "Radio Deck 1",
+      "file": "de/radio-deck-1.webp",
+      "original": "807x847 PNG",
+      "source": "https://radiodeck1.de/wp-content/uploads/2025/06/cropped-Radio-Deck-1-Logo-1-1.png"
+    },
+    {
+      "id": "c7255c64-5bb6-4f4e-9bf9-3cd0beebad64",
+      "name": "Radio Deck 1 Hamburg",
+      "file": "de/radio-deck-1.webp",
+      "original": "807x847 PNG",
+      "source": "https://rde1.de/player-live/assets/cropped-Radio-Deck-1-Logo-1-1.png"
     },
     {
       "id": "e8ae14e6-df57-41bf-8af5-20804ce43d76",
@@ -8389,6 +8753,20 @@
       "file": "de/radio-paralax-chiptune-videogame-remixes-ssl-stream.webp",
       "original": "512x512 PNG",
       "source": "https://www.radio-paralax.de/wp-content/uploads/2018/06/cropped-RP-Mobile.png"
+    },
+    {
+      "id": "3e416d41-3433-4f74-bb32-c224bda34016",
+      "name": "Radio Paranoid",
+      "file": "de/radio-paranoid.webp",
+      "original": "1920x1080 JPEG",
+      "source": "https://www.radio-paranoid.net/images/New_HP_Logo.jpg"
+    },
+    {
+      "id": "e5eb795e-08e2-414b-9b8f-567bd1af5acc",
+      "name": "Radio Paranoid",
+      "file": "de/radio-paranoid.webp",
+      "original": "1920x1080 JPEG",
+      "source": "https://www.radio-paranoid.net/images/New_HP_Logo.jpg"
     },
     {
       "id": "245f7e55-5f89-11e8-b15b-52543be04c81",
@@ -9483,9 +9861,23 @@
       "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/81/24/d381242e-12fa-4c1b-d06a-85084fad04ea/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.jpg"
     },
     {
+      "id": "acb5c97f-b572-4820-bf05-054b4f4ce413",
+      "name": "Rock Antenne Coversongs",
+      "file": "de/rock-antenne-hamburg-aac.webp",
+      "original": "1024x1024 JPEG",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/81/24/d381242e-12fa-4c1b-d06a-85084fad04ea/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.jpg"
+    },
+    {
       "id": "cf761c88-5fc8-445e-ad17-b0270077ff58",
       "name": "Rock Antenne Deutschrock",
       "file": "de/rock-antenne-bayern.webp",
+      "original": "1024x1024 JPEG",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/81/24/d381242e-12fa-4c1b-d06a-85084fad04ea/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.jpg"
+    },
+    {
+      "id": "5a3a93e0-ad75-42a1-8d0f-07266121c4fc",
+      "name": "Rock Antenne Hamburg (AAC)",
+      "file": "de/rock-antenne-hamburg-aac.webp",
       "original": "1024x1024 JPEG",
       "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/81/24/d381242e-12fa-4c1b-d06a-85084fad04ea/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.jpg"
     },
@@ -10400,6 +10792,13 @@
       "source": "https://raw.githubusercontent.com/teamblue65/LOGO/master/SONNENKLAR.png"
     },
     {
+      "id": "1ee4af5c-26c3-414a-9a35-9c87d053c541",
+      "name": "SOULBROTHA Radio",
+      "file": "de/soulbrotha-radio.webp",
+      "original": "512x512 JPEG",
+      "source": "https://soulbrotha.de/wp-content/uploads/2023/11/cropped-SoulBrothaSquare.jpg"
+    },
+    {
       "id": "fdddb1df-d792-4206-9268-25295da1f883",
       "name": "Soundstorm – Relax Radio",
       "file": "de/soundstorm-relax-radio.webp",
@@ -11023,6 +11422,13 @@
       "source": "https://www.thfradio.space/icon-512.png"
     },
     {
+      "id": "b57f1ce9-00ce-4f7e-95bf-c83c2e0a78f7",
+      "name": "TIDE.radio",
+      "file": "de/tide-radio.webp",
+      "original": "192x192 PNG (upscaled)",
+      "source": "https://www.tidenet.de/assets/icons/android-icon-192x192.png"
+    },
+    {
       "id": "4b3078ca-29bd-46c1-9bc9-20482ca2058f",
       "name": "TINA TURNER RADIO",
       "file": "de/harmony-fm.webp",
@@ -11091,6 +11497,13 @@
       "file": "de/volksmusikwelle.webp",
       "original": "180x180 PNG (upscaled)",
       "source": "https://buy.nameshift.com/apple-touch-icon.png"
+    },
+    {
+      "id": "e2c94cd0-c98a-4bc4-bf99-e829a1566b62",
+      "name": "VoltFM",
+      "file": "de/voltfm.webp",
+      "original": "1024x1024 PNG",
+      "source": "https://voltfm.xyz/logo/voltfm-play-icon-dunkel.png"
     },
     {
       "id": "58a8122c-0dfe-4722-ad40-540422c413b2",

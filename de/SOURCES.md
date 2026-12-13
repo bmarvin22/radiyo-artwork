@@ -1438,3 +1438,54 @@ This folder grows in state batches. The app repository's `batches/` folder recor
 | Sunday - Rockradio | `sunday-rockradio.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
 | The-Devils-Fun-Radio | `sunday-rockradio.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
 | Zwei | `sunday-rockradio.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| 0R - PIANO JAZZ LOUNGE \|\| Jazz, Piano, Lounge, Smooth, Chill, Relax, Soft, Acoustic, Instrumental, Evening, Romantic, Background, Coffee, Mellow, Elegant | `0r-piano-jazz-lounge-jazz-piano-lounge.webp` | 2500x2500 PNG | https://i.ibb.co/MkhwYrRM/Piano-Jazz-Lounge.png |
+| NDR Info (Hamburg) | `ndr-info-hamburg.webp` | 1920x1080 WEBP | https://images.ndr.de/image/e03539c6-eebc-482a-911f-4b4d115c1c7d/AAABnoyc4w4/AAABnSSvrFg/16x9-big/logoinfotv100.webp?width=1920 |
+| ByteFM (192k) | `bytefm-192k.webp` | 640x512 PNG | https://www.byte.fm/static/images/social/fa-brands-soundcloud.a64745584820.svg |
+| NDR 90,3 | `ndr-90-3.webp` | 256x256 PNG | https://www.ndr.de/resources/assets/resources/images/favicon/favicon.svg |
+| * TOP 100 CLUB CHARTS * \| DJ TOP 100 \| UP-TO-DATE \| DJ CHARTS - CLUBBING HITS - - DEEP HOUSE - LOUNGE -  DANCE - TECHNO - RAVE - EDM - HOUSE - TECHHOUSE - REMIX - TRANCE - HARDSTYLE - MINIMAL - IBIZA - CHILLOUT - LOUNGE - URBAN - HIP HOP - RNB - SUMMER IBIZA HOUSE - HARDSTYLE & HARDCORE - REMIX & MIXTAPE \| FESTIVAL RADIO | `top-100-club-charts-dj-top-100.webp` | 1000x1000 PNG | https://i.ibb.co/TM3dkqqQ/top-100-CLUB-CHARTS-26.png |
+| NDR 2 (Hamburg) | `ndr-2-hamburg.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/39/b1/a8/39b1a8f4-75f9-c356-b1e2-515a26f67b30/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/1024x1024bb.jpg |
+| NDR Kultur | `ndr-90-3.webp` | 256x256 PNG | https://www.ndr.de/resources/assets/resources/images/favicon/favicon.svg |
+| ByteFM \| HH-UKW | `bytefm-192k.webp` | 640x512 PNG | https://www.byte.fm/static/images/social/fa-brands-soundcloud.a64745584820.svg |
+| ByteFM | `bytefm-192k.webp` | 640x512 PNG | https://www.byte.fm/static/images/social/fa-brands-soundcloud.a64745584820.svg |
+| Rock Antenne Hamburg (AAC) | `rock-antenne-hamburg-aac.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/81/24/d381242e-12fa-4c1b-d06a-85084fad04ea/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.jpg |
+| Hirschmilch Radio - Organic-House | `hirschmilch-radio-organic-house.webp` | 500x500 WEBP | https://hirschmilch.de/images/channel-track-organic-house.webp |
+| MABU Beatz Radio - Minimal | `mabu-beatz-radio-minimal.webp` | 512x512 WEBP | https://mabu-beatz-radio.com/wp-content/uploads/2023/06/mabu-beatz-radio.jpg |
+| Freies Sender Kombinat Hamburg | `freies-sender-kombinat-hamburg.webp` | 130x130 PNG | https://www.fsk-hh.org/favicon.ico |
+| M'era Luna FM | `m-era-luna-fm.webp` | 2546x2951 PNG | https://meraluna.de/fileadmin/user_upload/Sponsoring-Partner/Hurricane/Unterstuetzt_von/GEMA-Logo_weiss_1.svg |
+| Energy Top 40 | `energy-top-40.webp` | 444x519 PNG | https://www.energy.de/themes/nrj_energy/assets/images/logo/ENERGY_Logo_OnDark.svg |
+| Energy 97.1 | `energy-top-40.webp` | 444x519 PNG | https://www.energy.de/themes/nrj_energy/assets/images/logo/ENERGY_Logo_OnDark.svg |
+| pure fm - hamburgs electronic radio | `pure-fm-hamburgs-electronic-radio.webp` | 512x512 JPEG | https://pure-fm.de/wp-content/uploads/cropped-cover-logo-pu-106-8-scaled-1.jpg |
+| Babaganousha Radio | `babaganousha-radio.webp` | 600x600 PNG | https://babaganousha.net/images/baba/baba-radio-art.png |
+| NDR Info (Hamburg) ( MP3 HTTPS-deeplink) | `ndr-info-hamburg.webp` | 1920x1080 WEBP | https://images.ndr.de/image/e03539c6-eebc-482a-911f-4b4d115c1c7d/AAABnoyc4w4/AAABnSSvrFg/16x9-big/logoinfotv100.webp?width=1920 |
+| ByteFM (320k) | `bytefm-192k.webp` | 640x512 PNG | https://www.byte.fm/static/images/social/fa-brands-soundcloud.a64745584820.svg |
+| AYMEVA Deep | `aymeva-deep.webp` | 1500x1500 JPEG | https://live.aymeva.com/api/station/aymeva/art/3c4cde50216c5ff3ea1c6d00 |
+| NDR Kultur (AAC 192) | `ndr-kultur-aac-192.webp` | 1920x1080 JPEG | https://images.ndr.de/image/5608f44f-c853-4b74-bdbf-b0c23eed39aa/AAABkXmMtDA/AAABnR8VW9w/original/audiothekndrkultur100.jpg |
+| Paradisehunter Hypnotic House & Trance | `paradisehunter-hypnotic-house-trance.webp` | 512x512 PNG | https://paradisehunter.de/wp-content/uploads/2026/06/phunter07_512.png |
+| Laut.FM Kinderradio | `laut-fm-kinderradio.webp` | 300x300 PNG | https://lh3.ggpht.com/a4M_Oyz2Jek1bkcRe8I7v3A8clEOoOI8Y-NiYuuICuw0wOHwaZgMUit4rRgC18mGZMo_=w300 |
+| NRJ Hamburg | `energy-top-40.webp` | 444x519 PNG | https://www.energy.de/themes/nrj_energy/assets/images/logo/ENERGY_Logo_OnDark.svg |
+| 1000 Hamburg | `1000-hamburg.webp` | 1000x1000 PNG | https://1000.hamburg/wp-content/uploads/2026/03/1000HAMBURG_Logo2021-short-favicon.png |
+| Radio ChessBase | `radio-chessbase.webp` | 256x256 PNG | https://radio.chessbase.com/favicon.ico |
+| Moviedance | `moviedance.webp` | 640x640 PNG | https://assets.laut.fm/924196b9b3a8abfb760a4d145b12ee06 |
+| Byte FM | `bytefm-192k.webp` | 640x512 PNG | https://www.byte.fm/static/images/social/fa-brands-soundcloud.a64745584820.svg |
+| Babaganousha Labs | `babaganousha-labs.webp` | 600x600 PNG | https://babaganousha.net/images/baba/baba-labs-art.png |
+| DREAMPOP-RADIO (https) | `dreampop-radio-https.webp` | 600x600 PNG | https://assets.laut.fm/edf172a4c43423f76e381ac31d188342 |
+| Dreampop Radio | `dreampop-radio.webp` | 194x194 PNG (upscaled) | https://cdn.onlineradiobox.com/img/favicon-194x194.png |
+| Paradisehunter Progressive House | `paradisehunter-hypnotic-house-trance.webp` | 512x512 PNG | https://paradisehunter.de/wp-content/uploads/2026/06/phunter07_512.png |
+| NDR Fernsehen Hamburg | `ndr-90-3.webp` | 256x256 PNG | https://www.ndr.de/resources/assets/resources/images/favicon/favicon.svg |
+| 917xfm | `917xfm.webp` | 800x450 PNG | https://www.917xfm.de/images/917XFM_Logo_RGB_450x800.png |
+| delta radio DER BESTE ROCKPOP RELOADED | `delta-radio-der-beste-rockpop-reloaded.webp` | 600x600 PNG | https://agginfo.quantumcast.cloud/m/rc/branding/9dfa995e-74b4-4c7e-ad90-0ff06e936f54/delta_rockpop_600x600.png |
+| SOULBROTHA Radio | `soulbrotha-radio.webp` | 512x512 JPEG | https://soulbrotha.de/wp-content/uploads/2023/11/cropped-SoulBrothaSquare.jpg |
+| Radio Paranoid | `radio-paranoid.webp` | 1920x1080 JPEG | https://www.radio-paranoid.net/images/New_HP_Logo.jpg |
+| Paradisehunter | `paradisehunter-hypnotic-house-trance.webp` | 512x512 PNG | https://paradisehunter.de/phunter07_512.png |
+| Radio Deck 1 | `radio-deck-1.webp` | 807x847 PNG | https://radiodeck1.de/wp-content/uploads/2025/06/cropped-Radio-Deck-1-Logo-1-1.png |
+| Radio Deck 1 Hamburg | `radio-deck-1.webp` | 807x847 PNG | https://rde1.de/player-live/assets/cropped-Radio-Deck-1-Logo-1-1.png |
+| MABU Beatz Radio - Techno | `mabu-beatz-radio-minimal.webp` | 512x512 WEBP | https://mabu-beatz-radio.com/wp-content/uploads/2023/06/mabu-beatz-radio.jpg |
+| Grossstadtradio | `grossstadtradio.webp` | 250x250 WEBP (upscaled) | https://myonlineradio.de/public/uploads/radio_img/grossstadtradio/play_250_250.webp |
+| TIDE.radio | `tide-radio.webp` | 192x192 PNG (upscaled) | https://www.tidenet.de/assets/icons/android-icon-192x192.png |
+| Freies Senderkombinat Hamburg | `freies-sender-kombinat-hamburg.webp` | 130x130 PNG | https://www.fsk-hh.org/favicon.ico |
+| Radio 21 Hamburg | `radio-21-hamburg.webp` | 6773x6773 PNG | https://www.radio21.de/fileadmin/footer-logos/The_WOLF_Reduktion_RGB_WH.svg |
+| FG Chic Germany | `fg-chic-germany.webp` | 300x300 WEBP | https://medias.lesindesradios.fr/t:app(web)/t:r(unknown)/fit-in/300x2000/filters:format(webp)/filters:quality(100)/radios/fgchic-de/images/logo_gItaqM8XZI.webp |
+| VoltFM | `voltfm.webp` | 1024x1024 PNG | https://voltfm.xyz/logo/voltfm-play-icon-dunkel.png |
+| delta radio - Deutsch [64 aac] | `delta-radio-deutsch-64-aac.webp` | 1024x768 WEBP | https://images.deltaradio.de/files/2025-05/app_und_web_header_15_1.png?crop=1333%2C1000%2Ccenter%2Cmiddle&h=&rect=center%2Cmiddle%2C1333%2C1000&w=800&width=1024 |
+| Laut.FM Mojo | `laut-fm-kinderradio.webp` | 300x300 PNG | https://lh3.ggpht.com/a4M_Oyz2Jek1bkcRe8I7v3A8clEOoOI8Y-NiYuuICuw0wOHwaZgMUit4rRgC18mGZMo_=w300 |
+| Rock Antenne Coversongs | `rock-antenne-hamburg-aac.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/81/24/d381242e-12fa-4c1b-d06a-85084fad04ea/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.jpg |
