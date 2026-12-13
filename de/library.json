@@ -1657,6 +1657,13 @@
       "source": "https://minemusic.eu/img/webp/logo_winter.png"
     },
     {
+      "id": "934827a6-857c-4eaf-ae4d-b70399b7136f",
+      "name": "80s80s NDS",
+      "file": "de/80s80s-nds.webp",
+      "original": "1024x768 WEBP",
+      "source": "https://images.80s80s.de/files/2020-04/80s80s_fallback.jpg?crop=1440%2C1080%2C292%2C0&h=&rect=292%2C0%2C1440%2C1080&w=800&width=1024"
+    },
+    {
       "id": "4a9263c0-bb3c-40d2-a4e3-8e57f3b5586b",
       "name": "90er Hits (by MineMusic)",
       "file": "de/2000er-hits-by-minemusic.webp",
@@ -1781,6 +1788,13 @@
       "file": "de/98-8-kiss-fm.webp",
       "original": "1024x768 WEBP",
       "source": "https://images.kissfm.de/files/2025-09/kissfm_programm-show_homeofhiphoprnb-1.png?crop=1440%2C1080%2C240%2C0&h=&rect=240%2C0%2C1440%2C1080&w=800&width=1024"
+    },
+    {
+      "id": "29b1a6f5-2b22-4985-bd1d-b6485c0916f5",
+      "name": "A Passing Feeling",
+      "file": "de/a-passing-feeling.webp",
+      "original": "192x192 PNG (upscaled)",
+      "source": "https://assets.tumblr.com/pop/manifest/apple-touch-icon-f8ea2554.png"
     },
     {
       "id": "b6bd806a-01ea-4867-a4d6-3b7ab2c82d5c",
@@ -2189,6 +2203,13 @@
       "source": "https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/0182-9-5.png"
     },
     {
+      "id": "78b4b114-452a-477b-a13d-ed825a89f8f8",
+      "name": "Antenne Niedersachsen 80er Party",
+      "file": "de/antenne-niedersachsen-80er-party.webp",
+      "original": "630x630 JPEG",
+      "source": "https://static.antenne.com/img/6280/882525/307000/o/1200/630/2023_stream-visual_80er_party_1400x1400px.jpg"
+    },
+    {
       "id": "c3279e8d-c7b6-4092-9384-209fd03bd8ec",
       "name": "Antenne NRW",
       "file": "de/antenne-nrw.webp",
@@ -2574,6 +2595,13 @@
       "source": "https://www.playbfx.live/assets/icons/favicon.svg"
     },
     {
+      "id": "0ca0278e-cfc7-4d12-84fa-db9a06dd746a",
+      "name": "Big FM (Lower Saxony)",
+      "file": "de/big-fm-lower-saxony.webp",
+      "original": "1024x768 WEBP",
+      "source": "https://image.atsw.de/atsw/production/2024-07/bigfm-nisa-web-clean-1600x1600.jpg?crop=1600%2C1200%2C0%2C19&h=&rect=0%2C19%2C1600%2C1200&w=800&width=1024"
+    },
+    {
       "id": "1ae13e15-be04-4cc1-9b81-c466e8f09a63",
       "name": "bigFM 2010er",
       "file": "de/bigfm-2010er.webp",
@@ -2714,6 +2742,20 @@
       "source": "https://image.atsw.de/atsw/production/2024-07/bigfm_mashup_600x600_px.jpg"
     },
     {
+      "id": "364a67a3-da17-4a67-939f-b5a8cc6399a1",
+      "name": "bigFM Niedersachsen",
+      "file": "de/bigfm-niedersachsen.webp",
+      "original": "600x600 WEBP",
+      "source": "https://image.atsw.de/atsw/production/2023-08/bigfm_niedersachsen_600x600.jpg"
+    },
+    {
+      "id": "7fb114b0-f1a1-471c-988f-5cb8e68c1218",
+      "name": "bigFM Niedersachsen",
+      "file": "de/bigfm-niedersachsen.webp",
+      "original": "600x600 WEBP",
+      "source": "https://image.atsw.de/atsw/production/2023-08/bigfm_niedersachsen_600x600.jpg"
+    },
+    {
       "id": "d1dfa1f7-5dd2-4013-91cc-5819afb80e05",
       "name": "bigFM Nordrhein-Westfalen",
       "file": "de/bigfm-nordrhein-westfalen.webp",
@@ -2824,6 +2866,13 @@
       "file": "de/radio-bob-rockt-nrw.webp",
       "original": "1024x1024 WEBP",
       "source": "https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024"
+    },
+    {
+      "id": "d65b576f-e2d4-46d2-aa17-800f2335e112",
+      "name": "Bomfisch Radio",
+      "file": "de/bomfisch-radio.webp",
+      "original": "180x180 PNG (upscaled)",
+      "source": "https://www.bomfisch.de/apple-touch-icon.png"
     },
     {
       "id": "5b215f1c-5d21-49fe-8458-f9e447784da2",
@@ -2992,6 +3041,27 @@
       "file": "de/charivari-regensburg.webp",
       "original": "1000x1000 PNG",
       "source": "https://www.charivari.com/storage/thumbs/1000x1000/r:1794242665/bdvapd50myczm.png"
+    },
+    {
+      "id": "cb72f281-e0c3-4e16-bc9a-3e2665da2008",
+      "name": "Chillen",
+      "file": "de/chillen.webp",
+      "original": "223x200 WEBP (upscaled)",
+      "source": "https://www.ffn.de/fileadmin/_processed_/b/7/csm_Logo_ffn_34299fe991.webp"
+    },
+    {
+      "id": "bcb03df5-23a0-44b9-bb0d-5bed4dfa72ec",
+      "name": "Chillen",
+      "file": "de/chillen.webp",
+      "original": "223x200 WEBP (upscaled)",
+      "source": "https://www.ffn.de/fileadmin/_processed_/b/7/csm_Logo_ffn_34299fe991.webp"
+    },
+    {
+      "id": "1b7b3136-6298-4763-ac07-ccbd148ab3e5",
+      "name": "Chillen",
+      "file": "de/chillen.webp",
+      "original": "223x200 WEBP (upscaled)",
+      "source": "https://www.ffn.de/fileadmin/_processed_/b/7/csm_Logo_ffn_34299fe991.webp"
     },
     {
       "id": "c6c669a7-6db3-42e2-a38d-02405e882699",
@@ -3307,6 +3377,13 @@
       "file": "de/dressfm-new-yorker-global.webp",
       "original": "512x512 PNG",
       "source": "https://wolke.radiocorax.de/index.php/apps/theming/icon?v=804940f2"
+    },
+    {
+      "id": "d7d73c13-8534-4cfe-9e9c-939e7295b4c1",
+      "name": "Drosselgassenfrequenz",
+      "file": "de/drosselgassenfrequenz.webp",
+      "original": "2000x2000 PNG",
+      "source": "https://www.drosselgassenfrequenz.de/wp-content/uploads/2022/01/logo_quadrat.png"
     },
     {
       "id": "87f94fc1-1149-4db9-97df-67a2f93a1ea2",
@@ -3813,6 +3890,13 @@
       "source": "https://www.ella-radio.de/uplink/Ella_Livestream.jpg"
     },
     {
+      "id": "c92add1e-ee8c-4ab7-b4ee-8f644c40684d",
+      "name": "Ems-Vechte-Welle",
+      "file": "de/ems-vechte-welle.webp",
+      "original": "320x240 JPEG (upscaled)",
+      "source": "https://www.emsvechtewelle.de/wp-content/uploads/2019/06/evw-Logo-320x200-1.jpg"
+    },
+    {
       "id": "732a36fd-3877-11e9-9b4e-52543be04c81",
       "name": "Energy (NRJ) Nürnberg",
       "file": "de/energy-munchen.webp",
@@ -3965,6 +4049,41 @@
       "file": "de/festival-radio.webp",
       "original": "600x600 WEBP",
       "source": "https://image.atsw.de/atsw/production/2025-04/festival-radio-600x600.jpg"
+    },
+    {
+      "id": "e57301ff-24b8-473e-a77f-da87db04f2eb",
+      "name": "ffn 2000er",
+      "file": "de/chillen.webp",
+      "original": "223x200 WEBP (upscaled)",
+      "source": "https://www.ffn.de/fileadmin/_processed_/b/7/csm_Logo_ffn_34299fe991.webp"
+    },
+    {
+      "id": "7b226f6d-a9ca-49cb-a8db-7d6288d28771",
+      "name": "ffn 607080",
+      "file": "de/radio-bollerwagen.webp",
+      "original": "180x180 PNG (upscaled)",
+      "source": "https://player.ffn.de/assets/favicon/apple-touch-icon.png"
+    },
+    {
+      "id": "7fd9ffbb-52d8-4f10-8d69-1642fcb156ef",
+      "name": "ffn 708090",
+      "file": "de/ffn-708090.webp",
+      "original": "1972x1771 PNG",
+      "source": "https://player.ffn.de/assets/channels/ffn708090.png"
+    },
+    {
+      "id": "6e3b295f-54be-4c3c-8300-798150ddd940",
+      "name": "FFN Comedy",
+      "file": "de/ffn-comedy.webp",
+      "original": "400x359 PNG",
+      "source": "https://player.ffn.de/assets/channels/ffn-fruehstyxradio.png"
+    },
+    {
+      "id": "3db12c0b-f97b-11e8-a97a-52543be04c81",
+      "name": "ffn Tannenbaum",
+      "file": "de/chillen.webp",
+      "original": "223x200 WEBP (upscaled)",
+      "source": "https://www.ffn.de/fileadmin/_processed_/b/7/csm_Logo_ffn_34299fe991.webp"
     },
     {
       "id": "cf8c356c-1baa-43a0-8e23-25f635690cee",
@@ -4653,6 +4772,13 @@
       "source": "https://fluxmusic.cdn.radiosphere.io/images/1976db8f-b33a-4818-89d3-56b18ed943d9_1705489207.webp.90?type=medium&blocking=false&labels=1:1"
     },
     {
+      "id": "18cdb820-727c-4e73-93cf-3b52e108f3d0",
+      "name": "FluxFM Sachsen",
+      "file": "de/fluxfm-sachsen.webp",
+      "original": "370x370 JPEG",
+      "source": "https://pbs.twimg.com/profile_images/469051279486906368/QLjkWvWr.jpeg"
+    },
+    {
       "id": "62e62313-3aa1-4312-8448-097d9c7d1769",
       "name": "FluxKompensator",
       "file": "de/fluxfm.webp",
@@ -4905,11 +5031,32 @@
       "source": "https://hitradiogermany.net/wp-content/uploads/2019/02/Logo-Germany-Icon-1.png"
     },
     {
+      "id": "0c0b20e9-c214-4062-8141-a321d56bdc4d",
+      "name": "HiveWeaver FM",
+      "file": "de/hiveweaver-fm.webp",
+      "original": "1280x1193 PNG",
+      "source": "https://hiveweaver.fm/images/hiveweaver-icon.png"
+    },
+    {
       "id": "96057d58-0601-11e8-ae97-52543be04c81",
       "name": "Hochschulradio Aachen",
       "file": "de/hochschulradio-aachen.webp",
       "original": "512x512 WEBP",
       "source": "https://hochschulradio-aachen.de/wp-content/uploads/2026/09/hora-site-icon-512.png"
+    },
+    {
+      "id": "852d7f52-83d3-4d96-a92e-b0d0ceb9ca55",
+      "name": "Hofnungswelle",
+      "file": "de/hofnungswelle.webp",
+      "original": "512x512 PNG",
+      "source": "https://hoffnungswelle.de/wp-content/uploads/2020/08/cropped-icon.png"
+    },
+    {
+      "id": "2b7309d9-8909-4f7f-b646-daa0f87496c9",
+      "name": "HR 4",
+      "file": "de/hr-4.webp",
+      "original": "512x512 PNG",
+      "source": "https://www.hr4.de/favicon.min.svg?v=4.54.0"
     },
     {
       "id": "829fe0ce-5357-4419-8611-3c9bfb444724",
@@ -5157,6 +5304,20 @@
       "source": "https://www.befreitemusik.de/wp-content/uploads/elementor/thumbs/bm_Logo_RadioFrau_klein_rund_1024x1024-pudrlsfgxjx5ohxvlycl2ujraorrhhkzd46dbvbsyg.png"
     },
     {
+      "id": "0d3ee06f-f9e4-45a2-9e62-db16b5539e43",
+      "name": "Leibniz.FM Bürgerradio Hannover",
+      "file": "de/leibniz-fm-burgerradio-hannover.webp",
+      "original": "1500x1500 PNG",
+      "source": "https://leibniz.fm/wp-content/uploads/2025/05/Design-ohne-Titel-3.png"
+    },
+    {
+      "id": "4e88f1da-4857-4349-8bb2-fced9c0f8591",
+      "name": "Leinewelle",
+      "file": "de/radio-leinewelle.webp",
+      "original": "512x512 WEBP",
+      "source": "https://radioleinewelle.de/wp-content/uploads/2024/11/cropped-Leinewelle_XT2_31072018.png"
+    },
+    {
       "id": "d2bb4bfe-386e-4797-920c-f25307cc5c63",
       "name": "Leipzig Beatzz",
       "file": "de/leipzig-beatzz.webp",
@@ -5339,6 +5500,13 @@
       "source": "https://minemusic.eu/img/webp/logo_winter.png"
     },
     {
+      "id": "51f163e3-d9ff-4186-a4c1-7dc10e8f2420",
+      "name": "Ministry of Soul",
+      "file": "de/ministry-of-soul.webp",
+      "original": "512x512 PNG",
+      "source": "https://www.ministryofsoul.de/wp-content/uploads/2026/11/cropped-Ministry-of-Soul-rund.png"
+    },
+    {
       "id": "5917f821-d360-4d2a-8238-d26ac3271458",
       "name": "Modul303 [MP3 160k]",
       "file": "de/modul303-mp3-160k.webp",
@@ -5358,6 +5526,13 @@
       "file": "de/muggelseewelle.webp",
       "original": "781x781 PNG",
       "source": "https://mueggelseewelle.de/assets/logo.png"
+    },
+    {
+      "id": "827240e5-6653-46cd-bd20-ca8d61ae3d7d",
+      "name": "MuhKi FM",
+      "file": "de/muhki-fm.webp",
+      "original": "192x192 PNG (upscaled)",
+      "source": "https://muhki-fm.de/assets/apple-touch-icon.png"
     },
     {
       "id": "f59d764b-4b3a-4783-99f1-5574b8906856",
@@ -5407,6 +5582,132 @@
       "file": "de/munih-radyo.webp",
       "original": "251x251 PNG (upscaled)",
       "source": "https://www.munihradio.com/public/default/images/upload/1552273831472687.png"
+    },
+    {
+      "id": "5cddf728-c055-462c-80ee-a66232041790",
+      "name": "MyHitMusic! Mr. GROOVE SOUL – FUNK RADIO",
+      "file": "de/myhitmusic-nashville-104-country-radio.webp",
+      "original": "512x512 PNG",
+      "source": "https://myhitmusic.de/wp-content/uploads/2017/01/cropped-Pro-Radio-FAVICON.png"
+    },
+    {
+      "id": "c08368c6-58c9-4693-9cdb-bb97e19d33d7",
+      "name": "MyHitMusic!-NASHVILLE 104 COUNTRY RADIO",
+      "file": "de/myhitmusic-nashville-104-country-radio.webp",
+      "original": "512x512 PNG",
+      "source": "https://myhitmusic.de/wp-content/uploads/2017/01/cropped-Pro-Radio-FAVICON.png"
+    },
+    {
+      "id": "c8a101cc-c981-42e5-889d-3cc351f6fa82",
+      "name": "Nachklang FM - Drei",
+      "file": "de/nachklang-fm-drei.webp",
+      "original": "1400x1400 JPEG",
+      "source": "https://nachklang.fm/storage/uploads/sender-drei-cover-mux5j7er.jpg"
+    },
+    {
+      "id": "3341d46f-64a5-42f8-a0e5-bb94a7a79e25",
+      "name": "Nachklang FM - Eins",
+      "file": "de/nachklang-fm-eins.webp",
+      "original": "1400x1400 JPEG",
+      "source": "https://nachklang.fm/storage/uploads/sender-eins-cover-mux5j7er.jpg"
+    },
+    {
+      "id": "129302a4-db27-451c-b9bf-6abd7644c88e",
+      "name": "Nachklang FM - Vier",
+      "file": "de/nachklang-fm-vier.webp",
+      "original": "1400x1400 JPEG",
+      "source": "https://nachklang.fm/storage/uploads/sender-vier-cover-muyn4mrr.jpg"
+    },
+    {
+      "id": "ad8c4d53-774d-482d-97c3-aa31c243748a",
+      "name": "Nachklang FM - Zwei",
+      "file": "de/nachklang-fm-zwei.webp",
+      "original": "1400x1400 JPEG",
+      "source": "https://nachklang.fm/storage/uploads/sender-zwei-cover-mux5j7er.jpg"
+    },
+    {
+      "id": "c60ee5c7-9b92-4029-a21c-31b6a4297101",
+      "name": "NDR 1 Niederesachsen (BS)",
+      "file": "de/ndr-1-niedersachsen.webp",
+      "original": "1920x1080 WEBP",
+      "source": "https://images.ndr.de/image/d015fe82-01c8-4907-96ee-155405611cc4/AAABkrlBebI/AAABnSSvrFg/16x9-big/logo276.webp?width=1920"
+    },
+    {
+      "id": "b6240170-f81f-4fc7-9183-5f9ebbe8b8d8",
+      "name": "NDR 1 Niedersachsen",
+      "file": "de/ndr-1-niedersachsen.webp",
+      "original": "1920x1080 WEBP",
+      "source": "https://images.ndr.de/image/d015fe82-01c8-4907-96ee-155405611cc4/AAABkrlBebI/AAABnSSvrFg/16x9-big/logo276.webp?width=1920"
+    },
+    {
+      "id": "98ff7177-c10d-4288-b1e3-9fbd4965c51e",
+      "name": "NDR 1 Niedersachsen",
+      "file": "de/ndr-1-niedersachsen.webp",
+      "original": "1920x1080 WEBP",
+      "source": "https://images.ndr.de/image/d015fe82-01c8-4907-96ee-155405611cc4/AAABkrlBebI/AAABnSSvrFg/16x9-big/logo276.webp?width=1920"
+    },
+    {
+      "id": "9c123508-2881-4c12-87eb-87f0b95dffe1",
+      "name": "NDR 1 Niedersachsen (Braunschweig)",
+      "file": "de/ndr-1-niedersachsen-braunschweig.webp",
+      "original": "256x256 PNG",
+      "source": "https://www.ndr.de/resources/assets/resources/images/favicon/favicon.svg"
+    },
+    {
+      "id": "cc9e116f-1f20-11e9-a80b-52543be04c81",
+      "name": "NDR 1 Niedersachsen (LG)",
+      "file": "de/ndr-1-niedersachsen-lg.webp",
+      "original": "1920x1080 WEBP",
+      "source": "https://images.ndr.de/image/19dbb61c-880c-4653-a9d6-ef6f9dadcbc9/AAABl4hb08I/AAABnSSvrFg/16x9-big/logo-visual-radio-fallback-100.webp?width=1920"
+    },
+    {
+      "id": "decf0c5d-aec6-11e9-88f4-52543be04c81",
+      "name": "NDR 1 Niedersachsen (OL)",
+      "file": "de/ndr-1-niedersachsen.webp",
+      "original": "1920x1080 WEBP",
+      "source": "https://images.ndr.de/image/d015fe82-01c8-4907-96ee-155405611cc4/AAABkrlBebI/AAABnSSvrFg/16x9-big/logo276.webp?width=1920"
+    },
+    {
+      "id": "af9510ac-9fb5-410e-872b-1349a3bafd34",
+      "name": "NDR 1 Niedersachsen (OL)",
+      "file": "de/ndr-1-niedersachsen.webp",
+      "original": "1920x1080 WEBP",
+      "source": "https://images.ndr.de/image/d015fe82-01c8-4907-96ee-155405611cc4/AAABkrlBebI/AAABnSSvrFg/16x9-big/logo276.webp?width=1920"
+    },
+    {
+      "id": "96366cbf-0601-11e8-ae97-52543be04c81",
+      "name": "NDR 1 Niedersachsen (OS)",
+      "file": "de/ndr-1-niedersachsen.webp",
+      "original": "1920x1080 WEBP",
+      "source": "https://images.ndr.de/image/d015fe82-01c8-4907-96ee-155405611cc4/AAABkrlBebI/AAABnSSvrFg/16x9-big/logo276.webp?width=1920"
+    },
+    {
+      "id": "f96f19f5-1497-4ad0-806c-dca643e55459",
+      "name": "NDR 2",
+      "file": "de/ndr-2.webp",
+      "original": "1024×1024 JPEG",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/39/b1/a8/39b1a8f4-75f9-c356-b1e2-515a26f67b30/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/1024x1024bb.jpg"
+    },
+    {
+      "id": "60f07a65-9dd0-4aaf-a4e1-0360312877a4",
+      "name": "NDR Fernsehen Niedersachsen",
+      "file": "de/ndr-1-niedersachsen-braunschweig.webp",
+      "original": "256x256 PNG",
+      "source": "https://www.ndr.de/resources/assets/resources/images/favicon/favicon.svg"
+    },
+    {
+      "id": "9639c07d-0601-11e8-ae97-52543be04c81",
+      "name": "NDR Info (Niedersachsen)",
+      "file": "de/ndr-info-niedersachsen.webp",
+      "original": "1920x1080 WEBP",
+      "source": "https://images.ndr.de/image/e03539c6-eebc-482a-911f-4b4d115c1c7d/AAABnoyc4w4/AAABnSSvrFg/16x9-big/logoinfotv100.webp?width=1920"
+    },
+    {
+      "id": "960c897e-0601-11e8-ae97-52543be04c81",
+      "name": "NDR Info Spezial",
+      "file": "de/ndr-info-niedersachsen.webp",
+      "original": "1920x1080 WEBP",
+      "source": "https://images.ndr.de/image/e03539c6-eebc-482a-911f-4b4d115c1c7d/AAABnoyc4w4/AAABnSSvrFg/16x9-big/logoinfotv100.webp?width=1920"
     },
     {
       "id": "3e579a2a-a04b-458c-930e-15c0d439c5d4",
@@ -5521,11 +5822,46 @@
       "source": "https://www.n-tv.de/logo.svg"
     },
     {
+      "id": "1e6f0d86-39ed-4d25-a3c2-dd27bf4f8a6c",
+      "name": "NurseFM",
+      "file": "de/nursefm.webp",
+      "original": "1000x1000 PNG",
+      "source": "https://nursefm.de/wp-content/uploads/2022/09/logo_w.png"
+    },
+    {
+      "id": "6e094c30-853d-41e6-872f-fb39cbc96914",
+      "name": "Obernkirchen Radio",
+      "file": "de/obernkirchen-radio.webp",
+      "original": "600x600 PNG",
+      "source": "https://assets.laut.fm/44003a6013b6fe6c5cc1da4cea2c52af?t=_120x120"
+    },
+    {
+      "id": "960ec04d-0601-11e8-ae97-52543be04c81",
+      "name": "oeins",
+      "file": "de/oldenburg-eins-oeins.webp",
+      "original": "512x512 PNG",
+      "source": "https://oeins.de/wp-content/uploads/2022/06/cropped-logo_oeins_transp.png"
+    },
+    {
       "id": "4b7a54c2-e4a2-4a2e-9e58-8d31fd1f3e70",
       "name": "Ohrka Radio - Gute Musik und Hörspiele von Ohrka.de",
       "file": "de/ohrka-radio-gute-musik-und-horspiele-von.webp",
       "original": "120x120 JPEG (upscaled)",
       "source": "https://assets.laut.fm/f0131b4118a6fa5af3d175ec4f30651f?t=_120x120"
+    },
+    {
+      "id": "39dd3c82-70d2-4b9a-9144-aaed634be515",
+      "name": "Okerwelle (104.6)",
+      "file": "de/okerwelle-104-6.webp",
+      "original": "1000x1000 PNG",
+      "source": "https://okerwelle.de/wp-content/uploads/2023/09/kroschke_ksi_logo.png"
+    },
+    {
+      "id": "09473080-3a2c-4c91-a16f-17334f838a97",
+      "name": "Oldenburg Eins (oeins)",
+      "file": "de/oldenburg-eins-oeins.webp",
+      "original": "512x512 PNG",
+      "source": "https://oeins.de/wp-content/uploads/2022/06/cropped-logo_oeins_transp.png"
     },
     {
       "id": "87906f1e-5f82-4b86-9865-69e8eab8a69a",
@@ -5568,6 +5904,13 @@
       "file": "de/onlyai-fm.webp",
       "original": "1024x367 WEBP",
       "source": "https://onlyai.fm/media/images/branding/logos/branding-sidebar-logo-1778513045127-1778513045128.webp"
+    },
+    {
+      "id": "ea450840-5829-4e24-81c5-710b59c84669",
+      "name": "Osradio 104,8",
+      "file": "de/osradio-104-8.webp",
+      "original": "690x622 PNG",
+      "source": "https://osradio.de/wp-content/uploads/2026/02/Favicon_neu.png"
     },
     {
       "id": "82a2da71-9025-421b-b9f2-3fa26eb30260",
@@ -5976,9 +6319,44 @@
       "source": "https://stream.radio14.gr/static/radio14-logo.png"
     },
     {
+      "id": "117b2db5-a145-411c-82af-951b14d8fd0f",
+      "name": "radio 17",
+      "file": "de/radio-17.webp",
+      "original": "1000x1000 PNG",
+      "source": "https://assets.laut.fm/de35efb21dce0b2faa5cdb09be67a682"
+    },
+    {
+      "id": "b121faee-7fb7-4517-be74-ecfb69053e6c",
+      "name": "RADIO 21 Braunschweig",
+      "file": "de/radio-21-braunschweig.webp",
+      "original": "6773x6773 PNG",
+      "source": "https://www.radio21.de/fileadmin/footer-logos/The_WOLF_Reduktion_RGB_WH.svg"
+    },
+    {
+      "id": "7ba27eee-26fd-48f1-adaa-64d4890fd202",
+      "name": "RADIO 21 Göttingen",
+      "file": "de/radio-21-braunschweig.webp",
+      "original": "6773x6773 PNG",
+      "source": "https://www.radio21.de/fileadmin/footer-logos/The_WOLF_Reduktion_RGB_WH.svg"
+    },
+    {
+      "id": "a47e481e-facc-4f1c-906d-77e28b4e73ca",
+      "name": "Radio 21 Hameln",
+      "file": "de/radio-21-braunschweig.webp",
+      "original": "6773x6773 PNG",
+      "source": "https://www.radio21.de/fileadmin/footer-logos/The_WOLF_Reduktion_RGB_WH.svg"
+    },
+    {
       "id": "79efaf16-83d2-4f26-a71d-afe38eccaf7b",
       "name": "RADIO 21 Nordrhein-Westfalen",
       "file": "de/radio-21-nordrhein-westfalen.webp",
+      "original": "6773x6773 PNG",
+      "source": "https://www.radio21.de/fileadmin/footer-logos/The_WOLF_Reduktion_RGB_WH.svg"
+    },
+    {
+      "id": "d99ad92c-ba72-44f8-b3cd-fffa56e4a3a9",
+      "name": "Radio 21 Oldenburg",
+      "file": "de/radio-21-braunschweig.webp",
       "original": "6773x6773 PNG",
       "source": "https://www.radio21.de/fileadmin/footer-logos/The_WOLF_Reduktion_RGB_WH.svg"
     },
@@ -6037,6 +6415,13 @@
       "file": "de/radio-aix-clusive.webp",
       "original": "1200x1200 PNG",
       "source": "https://radio-aix-clusive.eu/img/logo-aix-1200.png"
+    },
+    {
+      "id": "5efabc5c-79fa-4837-9abb-b2959ed582b9",
+      "name": "radio aktiv Hameln",
+      "file": "de/radio-aktiv-hameln.webp",
+      "original": "256x256 PNG",
+      "source": "https://www.radio-aktiv.de/wp-content/uploads/2022/08/favicon.ico"
     },
     {
       "id": "a8404d57-3803-4ab0-8053-cec963abb7ae",
@@ -6158,6 +6543,13 @@
       "source": "https://www.radio-bamberg.de/storage/thumbs/512x512/r:1724118202/3sn3dotpdjjgv.png"
     },
     {
+      "id": "7ceefceb-dd0d-425e-b11e-c6ba9a86aff3",
+      "name": "Radio Bergstadt",
+      "file": "de/radio-bergstadt.webp",
+      "original": "600x600 PNG",
+      "source": "https://assets.laut.fm/e4003a31f43e7de2a62229fa857439d2"
+    },
+    {
       "id": "960c1a4f-0601-11e8-ae97-52543be04c81",
       "name": "Radio Berlin 88,8",
       "file": "de/rbb-88-8-radio-berlin.webp",
@@ -6205,6 +6597,13 @@
       "file": "de/radio-bob-rockt-nrw.webp",
       "original": "1024x1024 WEBP",
       "source": "https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024"
+    },
+    {
+      "id": "a2353b31-3ace-11ea-8dd7-52543be04c81",
+      "name": "Radio Bollerwagen",
+      "file": "de/radio-bollerwagen.webp",
+      "original": "180x180 PNG (upscaled)",
+      "source": "https://player.ffn.de/assets/favicon/apple-touch-icon.png"
     },
     {
       "id": "960e1792-0601-11e8-ae97-52543be04c81",
@@ -6317,6 +6716,13 @@
       "file": "de/radio-eins-coburg.webp",
       "original": "708x398 PNG",
       "source": "https://www.radioeins.de/content/dam/rbb/rbb/rbb24/layout/Radiologos/radioeins_original.png.png/size=708x398.png"
+    },
+    {
+      "id": "f59a1f30-e026-4512-9151-56c692d86bfd",
+      "name": "Radio Emden",
+      "file": "de/radio-emden.webp",
+      "original": "180x180 PNG (upscaled)",
+      "source": "https://www.bplaced.net/apple-touch-icon.png"
     },
     {
       "id": "9630c66b-0601-11e8-ae97-52543be04c81",
@@ -6494,6 +6900,41 @@
       "source": "https://www.fantasy.de/storage/thumbs/512x512/r:1796981670/k34miaqlghhq8.png"
     },
     {
+      "id": "d047a6ef-43eb-4a99-8903-7ae1216a8c51",
+      "name": "radio ffn",
+      "file": "de/radio-ffn.webp",
+      "original": "310x278 PNG (upscaled)",
+      "source": "https://www.ffn.de/fileadmin/ffn.de/musik/streams/ffn.png"
+    },
+    {
+      "id": "960c9fc0-0601-11e8-ae97-52543be04c81",
+      "name": "Radio FFN",
+      "file": "de/radio-ffn.webp",
+      "original": "310x278 PNG (upscaled)",
+      "source": "https://www.ffn.de/fileadmin/ffn.de/musik/streams/ffn.png"
+    },
+    {
+      "id": "fb736b45-7ee6-4408-8d70-7b7e4cac56b3",
+      "name": "Radio FFN - 90er",
+      "file": "de/radio-ffn-90er.webp",
+      "original": "180x180 WEBP (upscaled)",
+      "source": "https://www.ffn.de/typo3temp/assets/_processed_/3/8/csm_apple-touch-icon_6907814e5a.webp"
+    },
+    {
+      "id": "8ffcc22a-ed2f-4396-a308-b8f2e12f19ba",
+      "name": "radio ffn - Radio Bollerwagen",
+      "file": "de/radio-ffn-radio-bollerwagen.webp",
+      "original": "310x278 PNG (upscaled)",
+      "source": "https://www.ffn.de/fileadmin/ffn.de/musik/streams/bollerwagen.png"
+    },
+    {
+      "id": "024e07c4-c2c5-4402-852a-bc0e14124562",
+      "name": "radio ffn - Radio Rotkäppchen",
+      "file": "de/radio-ffn-radio-rotkappchen.webp",
+      "original": "310x278 PNG (upscaled)",
+      "source": "https://www.ffn.de/fileadmin/ffn.de/musik/streams/radiorotkaeppchen.png"
+    },
+    {
       "id": "36b6e066-1eab-4517-b2fb-62875dad1aa7",
       "name": "Radio Fips [aac]",
       "file": "de/radio-fips-aac.webp",
@@ -6506,6 +6947,13 @@
       "file": "de/radio-fips-aac.webp",
       "original": "5950x4639 PNG",
       "source": "https://www.radiofips.de/wp-content/uploads/2024/03/Audiojournalismus-Logo-Farbwolke-png.png"
+    },
+    {
+      "id": "5c4b6346-6397-4852-bcb4-c3f1be286873",
+      "name": "radio flora",
+      "file": "de/radio-flora.webp",
+      "original": "1800x680 PNG",
+      "source": "https://radioflora.de/wp-content/uploads/2018/07/flora-logo-3.png"
     },
     {
       "id": "85838792-7185-463c-a709-2ce120c9b74e",
@@ -6641,6 +7089,13 @@
       "source": "https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/016c-10-28.png"
     },
     {
+      "id": "96071c08-0601-11e8-ae97-52543be04c81",
+      "name": "Radio Hannover 100.0",
+      "file": "de/radio-hannover-100-0.webp",
+      "original": "1772x1182 JPEG",
+      "source": "https://www.radio-hannover.de/images/logos/rgb/weisser_hintergrund/221124_radio_h_100_0_logo_weiss_RGB.jpg"
+    },
+    {
       "id": "7abc4c3f-2149-4032-94c8-0f46b91c24d5",
       "name": "Radio Haspe",
       "file": "de/radio-haspe.webp",
@@ -6695,6 +7150,13 @@
       "file": "de/radio-infinity.webp",
       "original": "485x459 PNG",
       "source": "https://sternenwanderer.org/wp-content/uploads/2022/03/SWLogo_Star-1.png"
+    },
+    {
+      "id": "a1d5e274-2ffb-4d50-afe2-308b81c91815",
+      "name": "Radio Jade",
+      "file": "de/radio-jade.webp",
+      "original": "400x299 PNG (upscaled)",
+      "source": "https://www.radio-jade.de/index.php?rex_media_type=logo&rex_media_file=rj-logo.png"
     },
     {
       "id": "812195ec-160a-4d2d-9f1d-49b32ffd7df0",
@@ -6760,6 +7222,13 @@
       "source": "https://www.radiolausitz.de/favicon.ico"
     },
     {
+      "id": "0477e47a-bf90-48a4-9ca1-31a6026e8f88",
+      "name": "Radio Leinewelle",
+      "file": "de/radio-leinewelle.webp",
+      "original": "512x512 WEBP",
+      "source": "https://radioleinewelle.de/wp-content/uploads/2024/11/cropped-Leinewelle_XT2_31072018.png"
+    },
+    {
       "id": "7c24b2c6-ad2c-11e9-88f4-52543be04c81",
       "name": "Radio Leipzig",
       "file": "de/radio-leipzig.webp",
@@ -6814,6 +7283,13 @@
       "file": "de/radio-lippe-welle-hamm-christmas.webp",
       "original": "512x512 PNG",
       "source": "https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/016f-10-28.png"
+    },
+    {
+      "id": "df2f6218-bb5a-4c38-af7a-22135d00acce",
+      "name": "Radio Loccum",
+      "file": "de/radio-loccum.webp",
+      "original": "192x192 PNG (upscaled)",
+      "source": "https://www.radioloccum.de/wp-content/uploads/go-x/android-chrome-192x192.png?v=1797148009832"
     },
     {
       "id": "726d604a-2a21-4bd8-81d1-f3c276950f83",
@@ -6886,6 +7362,27 @@
       "source": "https://radiomuenchen.net/media/system/images/joomla-favicon.svg"
     },
     {
+      "id": "8f31b95b-35e4-4ffc-894f-4a7e4f8f6a02",
+      "name": "Radio Nordseewelle",
+      "file": "de/radio-nordseewelle-ostfriesland.webp",
+      "original": "1920x1080 PNG",
+      "source": "https://radio-nordseewelle.de/nsw/images/xmas-logo.svg"
+    },
+    {
+      "id": "97d43565-b97d-11e9-acb2-52543be04c81",
+      "name": "Radio Nordseewelle (Friesland & Wilhelmshaven)",
+      "file": "de/radio-nordseewelle-ostfriesland.webp",
+      "original": "1920x1080 PNG",
+      "source": "https://radio-nordseewelle.de/nsw/images/xmas-logo.svg"
+    },
+    {
+      "id": "f757f4d3-b97c-11e9-acb2-52543be04c81",
+      "name": "Radio Nordseewelle (Ostfriesland)",
+      "file": "de/radio-nordseewelle-ostfriesland.webp",
+      "original": "1920x1080 PNG",
+      "source": "https://radio-nordseewelle.de/nsw/images/xmas-logo.svg"
+    },
+    {
       "id": "cd82268b-0ae1-4387-a871-159db8502b51",
       "name": "Radio Nowhere – The Bruce Springsteen Radio",
       "file": "de/radio-nowhere-the-bruce-springsteen-radio.webp",
@@ -6914,6 +7411,13 @@
       "source": "https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/01c7-2-28.png"
     },
     {
+      "id": "2edd895c-2256-4336-a51c-0a5825d8cf43",
+      "name": "Radio Oberhausen",
+      "file": "de/radio-oberhausen.webp",
+      "original": "800x800 PNG",
+      "source": "https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/01c7-2-28.png"
+    },
+    {
       "id": "5f34a8e2-f98f-47bf-ae55-05b9f25bfeb6",
       "name": "Radio Ón Berlin",
       "file": "de/radio-on-berlin.webp",
@@ -6926,6 +7430,20 @@
       "file": "de/radio-onimai.webp",
       "original": "600x600 PNG",
       "source": "https://radio.onimai.eu/assets/radio/radio-onimai-600.png"
+    },
+    {
+      "id": "fe42f7a9-2e86-4c11-9c29-f7786fbdedd4",
+      "name": "Radio Osnabrück",
+      "file": "de/radio-osnabruck.webp",
+      "original": "270x270 PNG (upscaled)",
+      "source": "https://radioplattform.eu/storage/brand/radio-osnabrueck-icon.png"
+    },
+    {
+      "id": "50a46385-33e9-458b-ba47-770d6af6670a",
+      "name": "Radio Ostfriesland",
+      "file": "de/radio-ostfriesland.webp",
+      "original": "2288x963 PNG",
+      "source": "https://ww2.radio-ostfriesland.de/wp-content/uploads/2019/08/Logo_radio_ostfriesland-1.png"
     },
     {
       "id": "96352604-0601-11e8-ae97-52543be04c81",
@@ -7106,6 +7624,13 @@
       "id": "d8932575-da32-48a3-9185-e973c361ee09",
       "name": "RADIO PSR Hits fuer kleine Kids",
       "file": "de/radio-psr.webp",
+      "original": "1024x1024 JPEG",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c9/01/13/c9011318-d742-5751-2929-7b000726abe5/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.jpg"
+    },
+    {
+      "id": "4f6dbed6-48f8-4d54-81f3-75f0c64ede09",
+      "name": "Radio PSR LEIPZIG",
+      "file": "de/radio-psr-leipzig.webp",
       "original": "1024x1024 JPEG",
       "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c9/01/13/c9011318-d742-5751-2929-7b000726abe5/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.jpg"
     },
@@ -7600,6 +8125,13 @@
       "source": "https://www.radioton.de/storage/thumbs/1000x1000/r:1693564697/95010.png"
     },
     {
+      "id": "f3807393-c391-4b2f-9acc-87cf9cb8f1a9",
+      "name": "Radio Tonkuhle",
+      "file": "de/radio-tonkuhle.webp",
+      "original": "512x512 PNG",
+      "source": "https://www.tonkuhle.de/templates/tonkuhle/android-chrome-512x512.png"
+    },
+    {
       "id": "b9e0b4ea-def1-4819-a633-6938c06cb8e5",
       "name": "Radio UNiCC - einzig, nicht artig ...  - www.radio-unicc.de",
       "file": "de/radio-unicc-einzig-nicht-artig-www-radio.webp",
@@ -7668,6 +8200,13 @@
       "file": "de/radio-wmw.webp",
       "original": "512x512 PNG",
       "source": "https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/0146-10-28.png"
+    },
+    {
+      "id": "72073844-fbc6-4d20-bf8f-b0a76a92b035",
+      "name": "Radio WNK",
+      "file": "de/radio-wnk.webp",
+      "original": "512x512 PNG",
+      "source": "https://radio-wnk.de/wp-content/uploads/2025/04/cropped-Logo-radio-wnk-1900-1.png"
     },
     {
       "id": "6c03b096-8e0b-4ae9-8f14-499cec8ea777",
@@ -7747,6 +8286,41 @@
       "source": "https://radioxes.de/favicon.ico?v=20261105-red-x-icons"
     },
     {
+      "id": "1052f95b-a2c7-4d1d-b01b-fe9400157d7a",
+      "name": "Radio21",
+      "file": "de/radio-21-braunschweig.webp",
+      "original": "6773x6773 PNG",
+      "source": "https://www.radio21.de/fileadmin/footer-logos/The_WOLF_Reduktion_RGB_WH.svg"
+    },
+    {
+      "id": "21a278b7-7bba-4391-bcff-08431d0c8086",
+      "name": "Radio21 Lüneburg",
+      "file": "de/radio-21-braunschweig.webp",
+      "original": "6773x6773 PNG",
+      "source": "https://www.radio21.de/fileadmin/footer-logos/The_WOLF_Reduktion_RGB_WH.svg"
+    },
+    {
+      "id": "d32feff9-f8dd-40d8-a4c1-6785ff3b25fc",
+      "name": "Radio21 Stade",
+      "file": "de/radio-21-braunschweig.webp",
+      "original": "6773x6773 PNG",
+      "source": "https://www.radio21.de/fileadmin/footer-logos/The_WOLF_Reduktion_RGB_WH.svg"
+    },
+    {
+      "id": "0aa8da4f-33cf-40b2-8d91-f479a535b13e",
+      "name": "Radio21 Wilhelmshaven",
+      "file": "de/radio-21-braunschweig.webp",
+      "original": "6773x6773 PNG",
+      "source": "https://www.radio21.de/fileadmin/footer-logos/The_WOLF_Reduktion_RGB_WH.svg"
+    },
+    {
+      "id": "96434d5c-0601-11e8-ae97-52543be04c81",
+      "name": "Radio38 Braunschweig",
+      "file": "de/radio38-braunschweig.webp",
+      "original": "512x512 PNG",
+      "source": "https://www.radio38.de/wp-content/uploads/2026/11/radio38-senderlogo-512-20261124.png"
+    },
+    {
       "id": "3f1578d5-cac4-4823-af96-24ea6d7aa07e",
       "name": "RadioApex",
       "file": "de/laut-fm-lofi.webp",
@@ -7789,6 +8363,34 @@
       "source": "https://heukelbach.org/wp-content/uploads/2025/05/cropped-heukelbach-bildmarke-favicon-1.png"
     },
     {
+      "id": "963db44c-0601-11e8-ae97-52543be04c81",
+      "name": "RadioMonster.FM - Schlager Kanal",
+      "file": "de/radiomonster-fm-schlager-kanal.webp",
+      "original": "512x512 WEBP",
+      "source": "https://www.radiomonster.fm/wp-content/uploads/2024/07/cropped-webradio_radiomonster_logo_transparent.webp"
+    },
+    {
+      "id": "9ae5104f-6fe2-4ea3-9514-1db4a33b1da9",
+      "name": "radiosr24",
+      "file": "de/radiosr24-twoje-radio-internetowe.webp",
+      "original": "512x512 PNG",
+      "source": "https://radiosr24.de/wp-content/uploads/2024/05/cropped-ms-icon-310x310-1.png"
+    },
+    {
+      "id": "ba3499b8-c01c-479d-907e-35667cd18a89",
+      "name": "radiosr24 - Twoje Radio Internetowe",
+      "file": "de/radiosr24-twoje-radio-internetowe.webp",
+      "original": "512x512 PNG",
+      "source": "https://radiosr24.de/wp-content/uploads/2024/05/cropped-ms-icon-310x310-1.png"
+    },
+    {
+      "id": "a93c246d-5810-4c56-80d2-3edbb7a2999c",
+      "name": "radiosr24 - Twoje Radio Internetowe",
+      "file": "de/radiosr24-twoje-radio-internetowe.webp",
+      "original": "512x512 PNG",
+      "source": "https://radiosr24.de/wp-content/uploads/2024/05/cropped-ms-icon-310x310-1.png"
+    },
+    {
       "id": "f1cb04eb-9d17-4196-acdf-3a36682f672e",
       "name": "Radius 92.1 - Das Campusradio für Siegen",
       "file": "de/radius-92-1-das-campusradio-fur-siegen.webp",
@@ -7801,6 +8403,13 @@
       "file": "de/kiepenkerl-songwriter.webp",
       "original": "512x512 JPEG",
       "source": "https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/0149-10-28.png"
+    },
+    {
+      "id": "75789932-8503-41da-9c2d-50aeb9ceef89",
+      "name": "RapRadio24",
+      "file": "de/schlagerpop24.webp",
+      "original": "512x512 PNG",
+      "source": "https://meinradio.com/wp-content/uploads/2026/10/meinradio-favicon.png"
     },
     {
       "id": "4548080b-3497-46dc-a72b-55c136b16f06",
@@ -7899,6 +8508,13 @@
       "file": "de/rhb1.webp",
       "original": "512x512 PNG",
       "source": "https://rhb1.de/wp-content/uploads/2026/06/cropped-cropped-1760038714339-bearbeitet-bearbeitet.png"
+    },
+    {
+      "id": "cc1f96f8-db53-4614-b47c-266a868241d3",
+      "name": "RicoReWi",
+      "file": "de/ricorewi.webp",
+      "original": "960x960 JPEG",
+      "source": "https://assets.laut.fm/71768277b2a97ac6dd25a0180a73b0b3?t=_120x120"
     },
     {
       "id": "96489314-0601-11e8-ae97-52543be04c81",
@@ -8244,6 +8860,13 @@
       "source": "https://www.sachsen-fernsehen.de/storage/thumbs/512x512/r:1660670391/1068454.png"
     },
     {
+      "id": "776119fc-5fbb-475b-b7a3-728d5df04ddd",
+      "name": "SchlagerPop24",
+      "file": "de/schlagerpop24.webp",
+      "original": "512x512 PNG",
+      "source": "https://meinradio.com/wp-content/uploads/2026/10/meinradio-favicon.png"
+    },
+    {
       "id": "960ebf79-0601-11e8-ae97-52543be04c81",
       "name": "SchlagerRadio.FM",
       "file": "de/schlagerradio-fm.webp",
@@ -8312,6 +8935,20 @@
       "file": "de/seventies-berlin.webp",
       "original": "512x512 PNG",
       "source": "https://seventiesberlin.de/wp-content/uploads/2026/04/cropped-Peace_symbol.svg_.png"
+    },
+    {
+      "id": "9637b73d-0601-11e8-ae97-52543be04c81",
+      "name": "Shout-FM Mainstream",
+      "file": "de/shout-fm-nightclub-stream.webp",
+      "original": "256x256 PNG",
+      "source": "https://www.shout-fm.de/favicon.ico"
+    },
+    {
+      "id": "9637b894-0601-11e8-ae97-52543be04c81",
+      "name": "Shout-FM Nightclub Stream",
+      "file": "de/shout-fm-nightclub-stream.webp",
+      "original": "256x256 PNG",
+      "source": "https://www.shout-fm.de/favicon.ico"
     },
     {
       "id": "16fffb5e-8c4d-4f01-bec6-4ef692184a9f",
@@ -8809,6 +9446,13 @@
       "file": "de/technothorium.webp",
       "original": "120x120 PNG (upscaled)",
       "source": "https://assets.laut.fm/9658828545e209b495a0f7594937e470?t=_120x120"
+    },
+    {
+      "id": "5c8c2cdd-1037-4895-b400-9df7ac04461d",
+      "name": "The WOLF - New Country and the Legends",
+      "file": "de/the-wolf-new-country-and-the-legends.webp",
+      "original": "596x596 PNG",
+      "source": "https://www.the-wolf.de/fileadmin/footer-logos/Rockland-Radio_White_Glyphe_Kontur.svg"
     },
     {
       "id": "f1772e64-82a6-4c64-9b80-d1b7883726f0",

@@ -1160,3 +1160,86 @@ This folder grows in state batches. The app repository's `batches/` folder recor
 | Radio Regenbogen Rock | `radio-regenbogen-rock.webp` | 600x600 WEBP | https://image.atsw.de/atsw/production/2024-12/rr_rock_600x600.jpg |
 | ROCK FM MODERN ROCK | `rock-fm-modern-rock.webp` | 600x600 WEBP | https://image.atsw.de/atsw/production/2024-05/rockfm_modern_rock_600x600.jpg |
 | ROCK FM 90ER ROCK | `rock-fm-90er-rock.webp` | 600x600 WEBP | https://image.atsw.de/atsw/production/2024-05/rockfm_90er_600x600.jpg |
+| NDR Info (Niedersachsen) | `ndr-info-niedersachsen.webp` | 1920x1080 WEBP | https://images.ndr.de/image/e03539c6-eebc-482a-911f-4b4d115c1c7d/AAABnoyc4w4/AAABnSSvrFg/16x9-big/logoinfotv100.webp?width=1920 |
+| radio ffn | `radio-ffn.webp` | 310x278 PNG (upscaled) | https://www.ffn.de/fileadmin/ffn.de/musik/streams/ffn.png |
+| NDR 1 Niedersachsen | `ndr-1-niedersachsen.webp` | 1920x1080 WEBP | https://images.ndr.de/image/d015fe82-01c8-4907-96ee-155405611cc4/AAABkrlBebI/AAABnSSvrFg/16x9-big/logo276.webp?width=1920 |
+| radio ffn - Radio Bollerwagen | `radio-ffn-radio-bollerwagen.webp` | 310x278 PNG (upscaled) | https://www.ffn.de/fileadmin/ffn.de/musik/streams/bollerwagen.png |
+| NDR 1 Niedersachsen (OL) | `ndr-1-niedersachsen.webp` | 1920x1080 WEBP | https://images.ndr.de/image/d015fe82-01c8-4907-96ee-155405611cc4/AAABkrlBebI/AAABnSSvrFg/16x9-big/logo276.webp?width=1920 |
+| Radio Bollerwagen | `radio-bollerwagen.webp` | 180x180 PNG (upscaled) | https://player.ffn.de/assets/favicon/apple-touch-icon.png |
+| NDR 1 Niedersachsen (Braunschweig) | `ndr-1-niedersachsen-braunschweig.webp` | 256x256 PNG | https://www.ndr.de/resources/assets/resources/images/favicon/favicon.svg |
+| RADIO 21 Braunschweig | `radio-21-braunschweig.webp` | 6773x6773 PNG | https://www.radio21.de/fileadmin/footer-logos/The_WOLF_Reduktion_RGB_WH.svg |
+| Radio Nordseewelle (Ostfriesland) | `radio-nordseewelle-ostfriesland.webp` | 1920x1080 PNG | https://radio-nordseewelle.de/nsw/images/xmas-logo.svg |
+| Radio Hannover 100.0 | `radio-hannover-100-0.webp` | 1772x1182 JPEG | https://www.radio-hannover.de/images/logos/rgb/weisser_hintergrund/221124_radio_h_100_0_logo_weiss_RGB.jpg |
+| Radio21 | `radio-21-braunschweig.webp` | 6773x6773 PNG | https://www.radio21.de/fileadmin/footer-logos/The_WOLF_Reduktion_RGB_WH.svg |
+| ffn 708090 | `ffn-708090.webp` | 1972x1771 PNG | https://player.ffn.de/assets/channels/ffn708090.png |
+| NDR 1 Niedersachsen (OS) | `ndr-1-niedersachsen.webp` | 1920x1080 WEBP | https://images.ndr.de/image/d015fe82-01c8-4907-96ee-155405611cc4/AAABkrlBebI/AAABnSSvrFg/16x9-big/logo276.webp?width=1920 |
+| FFN Comedy | `ffn-comedy.webp` | 400x359 PNG | https://player.ffn.de/assets/channels/ffn-fruehstyxradio.png |
+| Radio 21 Oldenburg | `radio-21-braunschweig.webp` | 6773x6773 PNG | https://www.radio21.de/fileadmin/footer-logos/The_WOLF_Reduktion_RGB_WH.svg |
+| Radio38 Braunschweig | `radio38-braunschweig.webp` | 512x512 PNG | https://www.radio38.de/wp-content/uploads/2026/11/radio38-senderlogo-512-20261124.png |
+| Leibniz.FM Bürgerradio Hannover | `leibniz-fm-burgerradio-hannover.webp` | 1500x1500 PNG | https://leibniz.fm/wp-content/uploads/2025/05/Design-ohne-Titel-3.png |
+| radio aktiv Hameln | `radio-aktiv-hameln.webp` | 256x256 PNG | https://www.radio-aktiv.de/wp-content/uploads/2022/08/favicon.ico |
+| Radio Osnabrück | `radio-osnabruck.webp` | 270x270 PNG (upscaled) | https://radioplattform.eu/storage/brand/radio-osnabrueck-icon.png |
+| NDR Info Spezial | `ndr-info-niedersachsen.webp` | 1920x1080 WEBP | https://images.ndr.de/image/e03539c6-eebc-482a-911f-4b4d115c1c7d/AAABnoyc4w4/AAABnSSvrFg/16x9-big/logoinfotv100.webp?width=1920 |
+| The WOLF - New Country and the Legends | `the-wolf-new-country-and-the-legends.webp` | 596x596 PNG | https://www.the-wolf.de/fileadmin/footer-logos/Rockland-Radio_White_Glyphe_Kontur.svg |
+| HR 4 | `hr-4.webp` | 512x512 PNG | https://www.hr4.de/favicon.min.svg?v=4.54.0 |
+| NDR 1 Niederesachsen (BS) | `ndr-1-niedersachsen.webp` | 1920x1080 WEBP | https://images.ndr.de/image/d015fe82-01c8-4907-96ee-155405611cc4/AAABkrlBebI/AAABnSSvrFg/16x9-big/logo276.webp?width=1920 |
+| Big FM (Lower Saxony) | `big-fm-lower-saxony.webp` | 1024x768 WEBP | https://image.atsw.de/atsw/production/2024-07/bigfm-nisa-web-clean-1600x1600.jpg?crop=1600%2C1200%2C0%2C19&h=&rect=0%2C19%2C1600%2C1200&w=800&width=1024 |
+| Okerwelle (104.6) | `okerwelle-104-6.webp` | 1000x1000 PNG | https://okerwelle.de/wp-content/uploads/2023/09/kroschke_ksi_logo.png |
+| MyHitMusic!-NASHVILLE 104 COUNTRY RADIO | `myhitmusic-nashville-104-country-radio.webp` | 512x512 PNG | https://myhitmusic.de/wp-content/uploads/2017/01/cropped-Pro-Radio-FAVICON.png |
+| Oldenburg Eins (oeins) | `oldenburg-eins-oeins.webp` | 512x512 PNG | https://oeins.de/wp-content/uploads/2022/06/cropped-logo_oeins_transp.png |
+| RADIO 21 Göttingen | `radio-21-braunschweig.webp` | 6773x6773 PNG | https://www.radio21.de/fileadmin/footer-logos/The_WOLF_Reduktion_RGB_WH.svg |
+| 80s80s NDS | `80s80s-nds.webp` | 1024x768 WEBP | https://images.80s80s.de/files/2020-04/80s80s_fallback.jpg?crop=1440%2C1080%2C292%2C0&h=&rect=292%2C0%2C1440%2C1080&w=800&width=1024 |
+| Ministry of Soul | `ministry-of-soul.webp` | 512x512 PNG | https://www.ministryofsoul.de/wp-content/uploads/2026/11/cropped-Ministry-of-Soul-rund.png |
+| Radio Ostfriesland | `radio-ostfriesland.webp` | 2288x963 PNG | https://ww2.radio-ostfriesland.de/wp-content/uploads/2019/08/Logo_radio_ostfriesland-1.png |
+| A Passing Feeling | `a-passing-feeling.webp` | 192x192 PNG (upscaled) | https://assets.tumblr.com/pop/manifest/apple-touch-icon-f8ea2554.png |
+| ffn 607080 | `radio-bollerwagen.webp` | 180x180 PNG (upscaled) | https://player.ffn.de/assets/favicon/apple-touch-icon.png |
+| bigFM Niedersachsen | `bigfm-niedersachsen.webp` | 600x600 WEBP | https://image.atsw.de/atsw/production/2023-08/bigfm_niedersachsen_600x600.jpg |
+| Radio Nordseewelle (Friesland & Wilhelmshaven) | `radio-nordseewelle-ostfriesland.webp` | 1920x1080 PNG | https://radio-nordseewelle.de/nsw/images/xmas-logo.svg |
+| Radio PSR LEIPZIG | `radio-psr-leipzig.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c9/01/13/c9011318-d742-5751-2929-7b000726abe5/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.jpg |
+| MyHitMusic! Mr. GROOVE SOUL – FUNK RADIO | `myhitmusic-nashville-104-country-radio.webp` | 512x512 PNG | https://myhitmusic.de/wp-content/uploads/2017/01/cropped-Pro-Radio-FAVICON.png |
+| HiveWeaver FM | `hiveweaver-fm.webp` | 1280x1193 PNG | https://hiveweaver.fm/images/hiveweaver-icon.png |
+| Ems-Vechte-Welle | `ems-vechte-welle.webp` | 320x240 JPEG (upscaled) | https://www.emsvechtewelle.de/wp-content/uploads/2019/06/evw-Logo-320x200-1.jpg |
+| Radio 21 Hameln | `radio-21-braunschweig.webp` | 6773x6773 PNG | https://www.radio21.de/fileadmin/footer-logos/The_WOLF_Reduktion_RGB_WH.svg |
+| Chillen | `chillen.webp` | 223x200 WEBP (upscaled) | https://www.ffn.de/fileadmin/_processed_/b/7/csm_Logo_ffn_34299fe991.webp |
+| Radio WNK | `radio-wnk.webp` | 512x512 PNG | https://radio-wnk.de/wp-content/uploads/2025/04/cropped-Logo-radio-wnk-1900-1.png |
+| ffn 2000er | `chillen.webp` | 223x200 WEBP (upscaled) | https://www.ffn.de/fileadmin/_processed_/b/7/csm_Logo_ffn_34299fe991.webp |
+| radio flora | `radio-flora.webp` | 1800x680 PNG | https://radioflora.de/wp-content/uploads/2018/07/flora-logo-3.png |
+| radio 17 | `radio-17.webp` | 1000x1000 PNG | https://assets.laut.fm/de35efb21dce0b2faa5cdb09be67a682 |
+| Radio FFN - 90er | `radio-ffn-90er.webp` | 180x180 WEBP (upscaled) | https://www.ffn.de/typo3temp/assets/_processed_/3/8/csm_apple-touch-icon_6907814e5a.webp |
+| Antenne Niedersachsen 80er Party | `antenne-niedersachsen-80er-party.webp` | 630x630 JPEG | https://static.antenne.com/img/6280/882525/307000/o/1200/630/2023_stream-visual_80er_party_1400x1400px.jpg |
+| NDR 1 Niedersachsen (LG) | `ndr-1-niedersachsen-lg.webp` | 1920x1080 WEBP | https://images.ndr.de/image/19dbb61c-880c-4653-a9d6-ef6f9dadcbc9/AAABl4hb08I/AAABnSSvrFg/16x9-big/logo-visual-radio-fallback-100.webp?width=1920 |
+| ffn Tannenbaum | `chillen.webp` | 223x200 WEBP (upscaled) | https://www.ffn.de/fileadmin/_processed_/b/7/csm_Logo_ffn_34299fe991.webp |
+| FluxFM Sachsen | `fluxfm-sachsen.webp` | 370x370 JPEG | https://pbs.twimg.com/profile_images/469051279486906368/QLjkWvWr.jpeg |
+| Shout-FM Nightclub Stream | `shout-fm-nightclub-stream.webp` | 256x256 PNG | https://www.shout-fm.de/favicon.ico |
+| Obernkirchen Radio | `obernkirchen-radio.webp` | 600x600 PNG | https://assets.laut.fm/44003a6013b6fe6c5cc1da4cea2c52af?t=_120x120 |
+| Radio Tonkuhle | `radio-tonkuhle.webp` | 512x512 PNG | https://www.tonkuhle.de/templates/tonkuhle/android-chrome-512x512.png |
+| Radio Jade | `radio-jade.webp` | 400x299 PNG (upscaled) | https://www.radio-jade.de/index.php?rex_media_type=logo&rex_media_file=rj-logo.png |
+| SchlagerPop24 | `schlagerpop24.webp` | 512x512 PNG | https://meinradio.com/wp-content/uploads/2026/10/meinradio-favicon.png |
+| Radio Leinewelle | `radio-leinewelle.webp` | 512x512 WEBP | https://radioleinewelle.de/wp-content/uploads/2024/11/cropped-Leinewelle_XT2_31072018.png |
+| radiosr24 - Twoje Radio Internetowe | `radiosr24-twoje-radio-internetowe.webp` | 512x512 PNG | https://radiosr24.de/wp-content/uploads/2024/05/cropped-ms-icon-310x310-1.png |
+| RadioMonster.FM - Schlager Kanal | `radiomonster-fm-schlager-kanal.webp` | 512x512 WEBP | https://www.radiomonster.fm/wp-content/uploads/2024/07/cropped-webradio_radiomonster_logo_transparent.webp |
+| Hofnungswelle | `hofnungswelle.webp` | 512x512 PNG | https://hoffnungswelle.de/wp-content/uploads/2020/08/cropped-icon.png |
+| Radio Nordseewelle | `radio-nordseewelle-ostfriesland.webp` | 1920x1080 PNG | https://radio-nordseewelle.de/nsw/images/xmas-logo.svg |
+| Shout-FM Mainstream | `shout-fm-nightclub-stream.webp` | 256x256 PNG | https://www.shout-fm.de/favicon.ico |
+| Drosselgassenfrequenz | `drosselgassenfrequenz.webp` | 2000x2000 PNG | https://www.drosselgassenfrequenz.de/wp-content/uploads/2022/01/logo_quadrat.png |
+| Nachklang FM - Zwei | `nachklang-fm-zwei.webp` | 1400x1400 JPEG | https://nachklang.fm/storage/uploads/sender-zwei-cover-mux5j7er.jpg |
+| Radio21 Wilhelmshaven | `radio-21-braunschweig.webp` | 6773x6773 PNG | https://www.radio21.de/fileadmin/footer-logos/The_WOLF_Reduktion_RGB_WH.svg |
+| Radio21 Lüneburg | `radio-21-braunschweig.webp` | 6773x6773 PNG | https://www.radio21.de/fileadmin/footer-logos/The_WOLF_Reduktion_RGB_WH.svg |
+| Bomfisch Radio | `bomfisch-radio.webp` | 180x180 PNG (upscaled) | https://www.bomfisch.de/apple-touch-icon.png |
+| Radio21 Stade | `radio-21-braunschweig.webp` | 6773x6773 PNG | https://www.radio21.de/fileadmin/footer-logos/The_WOLF_Reduktion_RGB_WH.svg |
+| Radio Loccum | `radio-loccum.webp` | 192x192 PNG (upscaled) | https://www.radioloccum.de/wp-content/uploads/go-x/android-chrome-192x192.png?v=1797148009832 |
+| RapRadio24 | `schlagerpop24.webp` | 512x512 PNG | https://meinradio.com/wp-content/uploads/2026/10/meinradio-favicon.png |
+| RicoReWi | `ricorewi.webp` | 960x960 JPEG | https://assets.laut.fm/71768277b2a97ac6dd25a0180a73b0b3?t=_120x120 |
+| NDR Fernsehen Niedersachsen | `ndr-1-niedersachsen-braunschweig.webp` | 256x256 PNG | https://www.ndr.de/resources/assets/resources/images/favicon/favicon.svg |
+| Osradio 104,8 | `osradio-104-8.webp` | 690x622 PNG | https://osradio.de/wp-content/uploads/2026/02/Favicon_neu.png |
+| radio ffn - Radio Rotkäppchen | `radio-ffn-radio-rotkappchen.webp` | 310x278 PNG (upscaled) | https://www.ffn.de/fileadmin/ffn.de/musik/streams/radiorotkaeppchen.png |
+| radiosr24 | `radiosr24-twoje-radio-internetowe.webp` | 512x512 PNG | https://radiosr24.de/wp-content/uploads/2024/05/cropped-ms-icon-310x310-1.png |
+| Leinewelle | `radio-leinewelle.webp` | 512x512 WEBP | https://radioleinewelle.de/wp-content/uploads/2024/11/cropped-Leinewelle_XT2_31072018.png |
+| NurseFM | `nursefm.webp` | 1000x1000 PNG | https://nursefm.de/wp-content/uploads/2022/09/logo_w.png |
+| Radio Emden | `radio-emden.webp` | 180x180 PNG (upscaled) | https://www.bplaced.net/apple-touch-icon.png |
+| Nachklang FM - Eins | `nachklang-fm-eins.webp` | 1400x1400 JPEG | https://nachklang.fm/storage/uploads/sender-eins-cover-mux5j7er.jpg |
+| Nachklang FM - Vier | `nachklang-fm-vier.webp` | 1400x1400 JPEG | https://nachklang.fm/storage/uploads/sender-vier-cover-muyn4mrr.jpg |
+| Nachklang FM - Drei | `nachklang-fm-drei.webp` | 1400x1400 JPEG | https://nachklang.fm/storage/uploads/sender-drei-cover-mux5j7er.jpg |
+| oeins | `oldenburg-eins-oeins.webp` | 512x512 PNG | https://oeins.de/wp-content/uploads/2022/06/cropped-logo_oeins_transp.png |
+| Radio Bergstadt | `radio-bergstadt.webp` | 600x600 PNG | https://assets.laut.fm/e4003a31f43e7de2a62229fa857439d2 |
+| MuhKi FM | `muhki-fm.webp` | 192x192 PNG (upscaled) | https://muhki-fm.de/assets/apple-touch-icon.png |
