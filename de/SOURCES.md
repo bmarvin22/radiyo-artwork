@@ -973,3 +973,190 @@ This folder grows in state batches. The app repository's `batches/` folder recor
 | Radio Kartina | `radio-kartina.webp` | 1008x408 WEBP | https://radiokartina.online/wp-content/uploads/2024/09/radio_kartina_logoblack_orange.webp |
 | FluxFM - Ferienprogramm | `fluxfm.webp` | 192x192 PNG (upscaled) | https://www.fluxfm.de/assets/favicons/apple-icon.png |
 | radio B2 - MAXX FM | `radio-b2-maxx-fm.webp` | 512x512 PNG | https://www.ella-radio.de/favicon.png |
+| bigFM Deutschland | `bigfm-deutschland.webp` | 600x600 WEBP | https://image.atsw.de/atsw/production/2024-12/600x600_px.jpg |
+| Sunshine Live - Die 90er | `sunshine-live-die-90er.webp` | 1024x768 WEBP | https://images.sunshine-live.de/files/2022-01/ssl-fallback-webseite.png?crop=1440%2C1080%2C223%2C0&h=&rect=223%2C0%2C1440%2C1080&w=800&width=1024 |
+| Radio Regenbogen Christmas Hits | `radio-regenbogen-christmas-hits.webp` | 1024x768 WEBP | https://image.atsw.de/atsw/production/2022-04/jonathan-velasquez-c1ZN57GfDB0-unsplash.jpeg?crop=3769%2C2827%2Ccenter%2Cmiddle&h=&rect=center%2Cmiddle%2C3769%2C2827&w=800&width=1024 |
+| Schwarzwaldradio | `schwarzwaldradio.webp` | 512x512 PNG | https://www.schwarzwaldradio.com/storage/thumbs/512x512/r:1737717688/8co3znykd88qg.png |
+| SWR4 BW [48 aac] | `swr4-bw-48-aac.webp` | 1440x1440 WEBP | https://images.swr.de/image/bebb2fd2-4c9d-4b57-ba7d-551a5d4bfd14/AAABjualY-8/AAABknAu9es/1x1-L/logo-220.jpg |
+| bigFM Tomorrowland One World Radio | `bigfm-tomorrowland-one-world-radio.webp` | 600x600 WEBP | https://image.atsw.de/atsw/production/2024-09/tml_cover_600x600_px.jpg |
+| Sunshine Live - Classics | `sunshine-live-die-90er.webp` | 1024x768 WEBP | https://images.sunshine-live.de/files/2022-01/ssl-fallback-webseite.png?crop=1440%2C1080%2C223%2C0&h=&rect=223%2C0%2C1440%2C1080&w=800&width=1024 |
+| SWR3 \| 48k aac | `swr3-48k-aac.webp` | 1440x1440 WEBP | https://images.swr.de/image/8f21c4d5-ef68-4290-bab9-0e10c51962b6/AAABkDoW3-Q/AAABknAu9es/1x1-L/logo-232.jpg |
+| bigFM House Beats | `bigfm-house-beats.webp` | 600x600 WEBP | https://image.atsw.de/atsw/production/2024-12/600x600_pxbigfm_houseb.jpg |
+| Radio Seefunk | `radio-seefunk.webp` | 512x512 PNG | https://radio-seefunk.imsueden.de/storage/thumbs/512x512/r:1754063560/ny6llcxxrxn5f.png |
+| Sunshine Live - Chillout | `sunshine-live-die-90er.webp` | 1024x768 WEBP | https://images.sunshine-live.de/files/2022-01/ssl-fallback-webseite.png?crop=1440%2C1080%2C223%2C0&h=&rect=223%2C0%2C1440%2C1080&w=800&width=1024 |
+| Sunshine Live - Lounge | `sunshine-live-die-90er.webp` | 1024x768 WEBP | https://images.sunshine-live.de/files/2022-01/ssl-fallback-webseite.png?crop=1440%2C1080%2C223%2C0&h=&rect=223%2C0%2C1440%2C1080&w=800&width=1024 |
+| bigFM Dance Radio | `bigfm-dance-radio.webp` | 600x600 WEBP | https://image.atsw.de/atsw/production/2024-07/bigfm_danceradio_600x600_px.jpg |
+| Hitradio antenne 1 | `hitradio-antenne-1.webp` | 1024x1024 PNG | https://www.antenne1.de/images/logo.png |
+| Sunshine Live - Festival | `sunshine-live-die-90er.webp` | 1024x768 WEBP | https://images.sunshine-live.de/files/2022-01/ssl-fallback-webseite.png?crop=1440%2C1080%2C223%2C0&h=&rect=223%2C0%2C1440%2C1080&w=800&width=1024 |
+| Sunshine Live - Drum 'N' Bass | `sunshine-live-die-90er.webp` | 1024x768 WEBP | https://images.sunshine-live.de/files/2022-01/ssl-fallback-webseite.png?crop=1440%2C1080%2C223%2C0&h=&rect=223%2C0%2C1440%2C1080&w=800&width=1024 |
+| Sunshine Live - EDM | `sunshine-live-die-90er.webp` | 1024x768 WEBP | https://images.sunshine-live.de/files/2022-01/ssl-fallback-webseite.png?crop=1440%2C1080%2C223%2C0&h=&rect=223%2C0%2C1440%2C1080&w=800&width=1024 |
+| Sunshine Live - House | `sunshine-live-die-90er.webp` | 1024x768 WEBP | https://images.sunshine-live.de/files/2022-01/ssl-fallback-webseite.png?crop=1440%2C1080%2C223%2C0&h=&rect=223%2C0%2C1440%2C1080&w=800&width=1024 |
+| baden.fm | `baden-fm.webp` | 512x512 PNG | https://www.baden.fm/storage/thumbs/512x512/r:1708940888/1851810.png |
+| ROCK FM Germany | `rock-fm-germany.webp` | 600x600 WEBP | https://image.atsw.de/atsw/production/2024-05/rockfm_600x600.jpg |
+| bigFM Baden-Württemberg | `bigfm-baden-wurttemberg.webp` | 600x600 WEBP | https://image.atsw.de/atsw/production/2024-07/bigfm_baden-wurttemberg_600x600_px.jpg |
+| bigFM Afrobeats | `bigfm-afrobeats.webp` | 1200x1200 WEBP | https://image.atsw.de/atsw/production/2024-12/bigfm-ab-web-logo-1200x1200.jpg |
+| bigFM Latin Beats | `bigfm-latin-beats.webp` | 600x600 WEBP | https://image.atsw.de/atsw/production/2024-07/bigfm_latinbeats_600x600_px.jpg |
+| Sunshine Live - Tech House | `sunshine-live-die-90er.webp` | 1024x768 WEBP | https://images.sunshine-live.de/files/2022-01/ssl-fallback-webseite.png?crop=1440%2C1080%2C223%2C0&h=&rect=223%2C0%2C1440%2C1080&w=800&width=1024 |
+| SWR 1 BW | `swr-1-bw.webp` | 1440x1440 WEBP | https://images.swr.de/image/fc2c5323-9e9e-4c73-a6e1-ae981b628d18/AAABjsIHG3A/AAABknAu9es/1x1-L/swr1-logo-schwarz-auf-gelb-100.jpg |
+| SWR4 Freiburg | `swr4-bw-48-aac.webp` | 1440x1440 WEBP | https://images.swr.de/image/bebb2fd2-4c9d-4b57-ba7d-551a5d4bfd14/AAABjualY-8/AAABknAu9es/1x1-L/logo-220.jpg |
+| bigFM Rihanna | `bigfm-rihanna.webp` | 1600x1600 WEBP | https://image.atsw.de/atsw/production/2023-04/bigFM_Rihanna_600x600.jpg |
+| bigFM Deutschrap rasiert | `bigfm-deutschrap-rasiert.webp` | 600x600 WEBP | https://image.atsw.de/atsw/production/2024-07/bigfm_deutschrap_rasiert_600x600.jpg |
+| Radio Regenbogen Baden-Württemberg | `radio-regenbogen-baden-wurttemberg.webp` | 600x600 WEBP | https://image.atsw.de/atsw/production/2023-02/RR_StreamTiles_600x600pxl.jpg |
+| Die neue Welle | `die-neue-welle.webp` | 1000x1000 PNG | https://www.die-neue-welle.de/storage/thumbs/1000x1000/r:1688770582/163605.png |
+| Sunshine Live Hardstyle | `sunshine-live-hardstyle.webp` | 1024x1024 WEBP | https://images.sunshine-live.de/files/2023-05/hardstyle.jpg?width=1024&height=1024 |
+| bigFM Snoop Dogg | `bigfm-snoop-dogg.webp` | 1600x1600 WEBP | https://image.atsw.de/atsw/production/2023-04/bigFM_SnoopDogg_600x600.jpg |
+| bigFM 2010er | `bigfm-2010er.webp` | 600x600 WEBP | https://image.atsw.de/atsw/production/2024-06/bigfm-2010er-web-600x600.jpg |
+| ROCK FM CHRISTMAS ROCK | `rock-fm-christmas-rock.webp` | 600x600 WEBP | https://image.atsw.de/atsw/production/2024-05/rockfm_christmasrock_600x600.jpg |
+| bigfm Just Music | `bigfm-just-music.webp` | 600x600 WEBP | https://image.atsw.de/atsw/production/2024-06/bigfm-jm-web-600x600.jpg |
+| bigFM TikTok Charts | `bigfm-tiktok-charts.webp` | 1600x1600 WEBP | https://image.atsw.de/atsw/production/2022-12/TikTok_1600x1600Px.jpg |
+| bigGPT | `biggpt.webp` | 1024x768 WEBP | https://image.atsw.de/atsw/production/2024-07/bigfm-gpt-web-clean-1600x1600.jpg?crop=1600%2C1200%2C0%2C0&h=&rect=0%2C0%2C1600%2C1200&w=800&width=1024 |
+| bigFM Xmas | `bigfm-xmas.webp` | 1200x1200 WEBP | https://image.atsw.de/atsw/production/2026-07/bigfm_bayern_ohnelogo_1200x1200.jpg |
+| SUNSHINE LIVE - Simulcast | `sunshine-live-die-90er.webp` | 1024x768 WEBP | https://images.sunshine-live.de/files/2022-01/ssl-fallback-webseite.png?crop=1440%2C1080%2C223%2C0&h=&rect=223%2C0%2C1440%2C1080&w=800&width=1024 |
+| SWR 4 Studio Friedrichshafen | `swr-4-studio-friedrichshafen.webp` | 1440x1440 WEBP | https://images.swr.de/image/fe623c21-934c-4693-8556-d353447eb855/AAABjvAjyjo/AAABknAu9es/1x1-L/logo-swr-aktuell-104.jpg |
+| SWR3 Visual Radio | `swr3-48k-aac.webp` | 1440x1440 WEBP | https://images.swr.de/image/8f21c4d5-ef68-4290-bab9-0e10c51962b6/AAABkDoW3-Q/AAABknAu9es/1x1-L/logo-232.jpg |
+| ROCK FM ROLLING STONES | `rock-fm-rolling-stones.webp` | 600x600 WEBP | https://image.atsw.de/atsw/production/2024-05/rockfm_rolling_stones_600x600.jpg |
+| Radio Ton - Baden Wurttemburg | `radio-ton-baden-wurttemburg.webp` | 1000x1000 PNG | https://www.radioton.de/storage/thumbs/1000x1000/r:1693564697/95010.png |
+| bigFM Apache 207 | `bigfm-apache-207.webp` | 1600x1600 WEBP | https://image.atsw.de/atsw/production/2023-04/bigFM%20Apache207_600x600.jpg |
+| Freies Radio Freudenstadt | `freies-radio-freudenstadt.webp` | 512x512 PNG | https://www.radio-fds.de/wp-content/uploads/2022/05/cropped-2022_FRF-Logo_Blau-transparent.png |
+| SWR Aktuell \| 48k aac | `swr-4-studio-friedrichshafen.webp` | 1440x1440 WEBP | https://images.swr.de/image/fe623c21-934c-4693-8556-d353447eb855/AAABjvAjyjo/AAABknAu9es/1x1-L/logo-swr-aktuell-104.jpg |
+| SWR Aktuell | `swr-aktuell.webp` | 1440x1440 WEBP | https://images.swr.de/image/a3604b34-321b-4deb-876e-c8d25096208f/AAABjuyC4K0/AAABknAu9es/1x1-L/swr-logo-100.jpg |
+| Sunshine Live - Nature One | `sunshine-live-die-90er.webp` | 1024x768 WEBP | https://images.sunshine-live.de/files/2022-01/ssl-fallback-webseite.png?crop=1440%2C1080%2C223%2C0&h=&rect=223%2C0%2C1440%2C1080&w=800&width=1024 |
+| bigFM Hamburg | `bigfm-hamburg.webp` | 600x600 WEBP | https://image.atsw.de/atsw/production/2024-07/bigfm_hamburg_600x600_px.jpg |
+| Sunshine Live - Afterhour | `sunshine-live-die-90er.webp` | 1024x768 WEBP | https://images.sunshine-live.de/files/2022-01/ssl-fallback-webseite.png?crop=1440%2C1080%2C223%2C0&h=&rect=223%2C0%2C1440%2C1080&w=800&width=1024 |
+| Sunshine Live - Clubsound Berlin | `sunshine-live-die-90er.webp` | 1024x768 WEBP | https://images.sunshine-live.de/files/2022-01/ssl-fallback-webseite.png?crop=1440%2C1080%2C223%2C0&h=&rect=223%2C0%2C1440%2C1080&w=800&width=1024 |
+| Sunshine Live - Hard | `sunshine-live-die-90er.webp` | 1024x768 WEBP | https://images.sunshine-live.de/files/2022-01/ssl-fallback-webseite.png?crop=1440%2C1080%2C223%2C0&h=&rect=223%2C0%2C1440%2C1080&w=800&width=1024 |
+| Sunshine Live - Bunker | `sunshine-live-die-90er.webp` | 1024x768 WEBP | https://images.sunshine-live.de/files/2022-01/ssl-fallback-webseite.png?crop=1440%2C1080%2C223%2C0&h=&rect=223%2C0%2C1440%2C1080&w=800&width=1024 |
+| bigFM Mashup | `bigfm-mashup.webp` | 600x600 WEBP | https://image.atsw.de/atsw/production/2024-07/bigfm_mashup_600x600_px.jpg |
+| Hitradio Germany | `hitradio-germany.webp` | 1140x1140 PNG | https://hitradiogermany.net/wp-content/uploads/2019/02/Logo-Germany-Icon-1.png |
+| Sunshine Live - 90s Anthems | `sunshine-live-die-90er.webp` | 1024x768 WEBP | https://images.sunshine-live.de/files/2022-01/ssl-fallback-webseite.png?crop=1440%2C1080%2C223%2C0&h=&rect=223%2C0%2C1440%2C1080&w=800&width=1024 |
+| Eurodance /laut.fm/ | `eurodance-laut-fm.webp` | 250x250 JPEG (upscaled) | https://media.pcradio.app/media/logos/180/32410/logo_1TKPglPcbP.jpg?v=20260529-media-restore |
+| antenne1 | `hitradio-antenne-1.webp` | 1024x1024 PNG | https://www.antenne1.de/images/logo.png |
+| 1000 Techno | `1000-techno.webp` | 3840x2160 JPEG | https://radiosummernight.ch/upload/2021/10/19381A2A-35C3-45AA-9FCB-E8C63F0C7072.jpeg |
+| Sunshine Live - Calm Flow by Karmaloft | `sunshine-live-die-90er.webp` | 1024x768 WEBP | https://images.sunshine-live.de/files/2022-01/ssl-fallback-webseite.png?crop=1440%2C1080%2C223%2C0&h=&rect=223%2C0%2C1440%2C1080&w=800&width=1024 |
+| SWR 4 Heilbronn | `swr4-bw-48-aac.webp` | 1440x1440 WEBP | https://images.swr.de/image/bebb2fd2-4c9d-4b57-ba7d-551a5d4bfd14/AAABjualY-8/AAABknAu9es/1x1-L/logo-220.jpg |
+| ROCK FM INDIE ROCK | `rock-fm-indie-rock.webp` | 600x600 WEBP | https://image.atsw.de/atsw/production/2024-05/rockfm_indie_rock_600x600.jpg |
+| egoFM BW [HQ] | `egofm-bw-hq.webp` | 17128x5707 PNG | https://www.egofm.de/images/site/logo_white.svg |
+| 1000 Hiphop | `1000-techno.webp` | 3840x2160 JPEG | https://radiosummernight.ch/upload/2021/10/19381A2A-35C3-45AA-9FCB-E8C63F0C7072.jpeg |
+| Sunshine Live - Mix Mission | `sunshine-live-die-90er.webp` | 1024x768 WEBP | https://images.sunshine-live.de/files/2022-01/ssl-fallback-webseite.png?crop=1440%2C1080%2C223%2C0&h=&rect=223%2C0%2C1440%2C1080&w=800&width=1024 |
+| bigFM Slow Jamz | `bigfm-xmas.webp` | 1200x1200 WEBP | https://image.atsw.de/atsw/production/2026-07/bigfm_bayern_ohnelogo_1200x1200.jpg |
+| ET-Radio | `et-radio.webp` | 600x600 WEBP | https://image.atsw.de/atsw/production/2025-09/600x600_et_radio.jpg |
+| Radio Regenbogen Deutsch Pop | `radio-regenbogen-christmas-hits.webp` | 1024x768 WEBP | https://image.atsw.de/atsw/production/2022-04/jonathan-velasquez-c1ZN57GfDB0-unsplash.jpeg?crop=3769%2C2827%2Ccenter%2Cmiddle&h=&rect=center%2Cmiddle%2C3769%2C2827&w=800&width=1024 |
+| Radio Regenbogen - 80er Pop-Rock | `radio-regenbogen-80er-pop-rock.webp` | 1600x1600 WEBP | https://image.atsw.de/atsw/production/2023-04/RR_80erPopRock_600x600.jpg |
+| Sunshine Live - Summer Beats | `sunshine-live-die-90er.webp` | 1024x768 WEBP | https://images.sunshine-live.de/files/2022-01/ssl-fallback-webseite.png?crop=1440%2C1080%2C223%2C0&h=&rect=223%2C0%2C1440%2C1080&w=800&width=1024 |
+| Radio 7 | `radio-7.webp` | 1024x768 WEBP | https://images.radio7.de/files/media/image/file/radio7_0.jpg?crop=1440%2C1080%2Ccenter%2Cmiddle&h=&rect=center%2Cmiddle%2C1440%2C1080&w=800&width=1024 |
+| ROCK FM METAL | `rock-fm-metal.webp` | 600x600 WEBP | https://image.atsw.de/atsw/production/2024-05/rockfm_metal_600x600.jpg |
+| Sunshine Live - Remix | `sunshine-live-die-90er.webp` | 1024x768 WEBP | https://images.sunshine-live.de/files/2022-01/ssl-fallback-webseite.png?crop=1440%2C1080%2C223%2C0&h=&rect=223%2C0%2C1440%2C1080&w=800&width=1024 |
+| Sunshine Live - MayDay | `sunshine-live-die-90er.webp` | 1024x768 WEBP | https://images.sunshine-live.de/files/2022-01/ssl-fallback-webseite.png?crop=1440%2C1080%2C223%2C0&h=&rect=223%2C0%2C1440%2C1080&w=800&width=1024 |
+| ROCK FM METALLICA | `rock-fm-metallica.webp` | 600x600 WEBP | https://image.atsw.de/atsw/production/2024-05/rockfm_metallica_600x600.jpg |
+| BFX – CLUB MEETS INDIE | `bfx-club-meets-indie.webp` | 600x600 PNG | https://www.playbfx.live/assets/icons/favicon.svg |
+| Hitradio Ohr | `hitradio-ohr.webp` | 512x512 PNG | https://www.hitradio-ohr.de/storage/thumbs/512x512/r:1746031234/zsmh9eck0bxp0.png |
+| bigFM Hip-Hop Radio | `bigfm-hip-hop-radio.webp` | 1200x1200 WEBP | https://image.atsw.de/atsw/production/2025-01/bigfm-hiphopradio-app-1200x1200.jpg |
+| Radio Regenbogen Tanzbar in the Mix | `radio-regenbogen-tanzbar-in-the-mix.webp` | 600x600 WEBP | https://image.atsw.de/atsw/production/2023-11/tanzbarmix600x600.jpg |
+| Radio Dreyeckland | `radio-dreyeckland.webp` | 4151x4151 PNG | https://rdl.de/sites/default/files/images/2022/09/rdl-logo-new-complete-circle.png |
+| bigFM Trashpop | `bigfm-trashpop.webp` | 1600x1600 WEBP | https://image.atsw.de/atsw/production/2022-12/Trashpop_1600x1600Px.jpg |
+| Radio Regenbogen Soft & Lazy | `radio-regenbogen-christmas-hits.webp` | 1024x768 WEBP | https://image.atsw.de/atsw/production/2022-04/jonathan-velasquez-c1ZN57GfDB0-unsplash.jpeg?crop=3769%2C2827%2Ccenter%2Cmiddle&h=&rect=center%2Cmiddle%2C3769%2C2827&w=800&width=1024 |
+| ROCK FM BADEN-WÜRTTEMBERG | `rock-fm-baden-wurttemberg.webp` | 600x600 WEBP | https://image.atsw.de/atsw/production/2024-05/rockfm_bw_600x600.jpg |
+| Hitradio Antenne 1 Göppingen .mp3 (128 kbit/s) | `hitradio-antenne-1.webp` | 1024x1024 PNG | https://www.antenne1.de/images/logo.png |
+| Sunshine Live - German Techno | `sunshine-live-die-90er.webp` | 1024x768 WEBP | https://images.sunshine-live.de/files/2022-01/ssl-fallback-webseite.png?crop=1440%2C1080%2C223%2C0&h=&rect=223%2C0%2C1440%2C1080&w=800&width=1024 |
+| ROCK FM DEUTSCHROCK | `rock-fm-deutschrock.webp` | 600x600 WEBP | https://image.atsw.de/atsw/production/2024-05/rockfm_deutschrock_600x600.jpg |
+| bigFM Confidence | `bigfm-confidence.webp` | 1600x1600 WEBP | https://image.atsw.de/atsw/production/2023-04/bigFM_Confidence_600x600.jpg |
+| 1000 Dance | `1000-techno.webp` | 3840x2160 JPEG | https://radiosummernight.ch/upload/2021/10/19381A2A-35C3-45AA-9FCB-E8C63F0C7072.jpeg |
+| Baden fm nur deutsch | `baden-fm.webp` | 512x512 PNG | https://www.baden.fm/storage/thumbs/512x512/r:1708940888/1851810.png |
+| REGENBOGEN 2 – DEUTSCHROCK | `regenbogen-2-deutschrock.webp` | 1024x768 WEBP | https://image.atsw.de/atsw/production/2022-10/Rock%20Audience%20%28picture-alliance%20Peter%20Johnson%29_0.jpg?crop=1390%2C1043%2C104%2C0&h=&rect=104%2C0%2C1390%2C1043&w=800&width=1024 |
+| Radio Regenbogen Kuschelrock | `radio-regenbogen-kuschelrock.webp` | 1600x1600 WEBP | https://image.atsw.de/atsw/production/2022-12/1600x1600_3.jpg |
+| bigFM Berlin | `bigfm-berlin.webp` | 600x600 WEBP | https://image.atsw.de/atsw/production/2024-07/bigfm_berlin_600x600.jpg |
+| Freies Radio für Stuttgart | `freies-radio-fur-stuttgart.webp` | 245x96 PNG (upscaled) | https://www.freies-radio.de/themes/custom/frs/images/logo.png |
+| Sunshinelive x-mas beats | `sunshinelive-x-mas-beats.webp` | 1080x1080 WEBP | https://images.sunshine-live.de/files/2024-11/xmas_1x1_ologo.png |
+| Radio Regenbogen Nur die Musik | `radio-regenbogen-nur-die-musik.webp` | 600x600 WEBP | https://image.atsw.de/atsw/production/2024-06/rr_ndm_600x600.jpg |
+| Café 80s FM | `cafe-80s-fm.webp` | 750x783 PNG | https://cafe80s.de/favicon.ico |
+| Radio Regenbogen - Modern Pop | `radio-regenbogen-modern-pop.webp` | 1600x1600 WEBP | https://image.atsw.de/atsw/production/2023-04/RR_ModernPop_600x600.jpg |
+| Sunshine Live - Charts | `sunshine-live-die-90er.webp` | 1024x768 WEBP | https://images.sunshine-live.de/files/2022-01/ssl-fallback-webseite.png?crop=1440%2C1080%2C223%2C0&h=&rect=223%2C0%2C1440%2C1080&w=800&width=1024 |
+| bigFM Rheinland-Pfalz | `bigfm-rheinland-pfalz.webp` | 600x600 WEBP | https://image.atsw.de/atsw/production/2024-07/bigfm_rheinland-pfalz_600x600_px.jpg |
+| bigFM bigBalkan | `bigfm-bigbalkan.webp` | 600x600 WEBP | https://image.atsw.de/atsw/production/2024-07/bigfm_balkan_600x600_px.jpg |
+| Hitradio Ohr 90er | `hitradio-ohr.webp` | 512x512 PNG | https://www.hitradio-ohr.de/storage/thumbs/512x512/r:1746031234/zsmh9eck0bxp0.png |
+| Radio Regenbogen Sommerhits | `radio-regenbogen-sommerhits.webp` | 600x600 WEBP | https://image.atsw.de/atsw/production/2024-06/rrsommerhits_600x600.jpg |
+| Radio Regenbogen Baden & die Pfalz | `radio-regenbogen-christmas-hits.webp` | 1024x768 WEBP | https://image.atsw.de/atsw/production/2022-04/jonathan-velasquez-c1ZN57GfDB0-unsplash.jpeg?crop=3769%2C2827%2Ccenter%2Cmiddle&h=&rect=center%2Cmiddle%2C3769%2C2827&w=800&width=1024 |
+| Radio Regenbogen - Ed Sheeran | `radio-regenbogen-ed-sheeran.webp` | 1600x1600 WEBP | https://image.atsw.de/atsw/production/2023-04/RR_EdSheeran_600x600.jpg |
+| Sunshine Live - Best of 20 years | `sunshine-live-die-90er.webp` | 1024x768 WEBP | https://images.sunshine-live.de/files/2022-01/ssl-fallback-webseite.png?crop=1440%2C1080%2C223%2C0&h=&rect=223%2C0%2C1440%2C1080&w=800&width=1024 |
+| ROCK FM ROCKLEGENDEN* | `regenbogen-2-deutschrock.webp` | 1024x768 WEBP | https://image.atsw.de/atsw/production/2022-10/Rock%20Audience%20%28picture-alliance%20Peter%20Johnson%29_0.jpg?crop=1390%2C1043%2C104%2C0&h=&rect=104%2C0%2C1390%2C1043&w=800&width=1024 |
+| Radio Regenbogen Oldies | `radio-regenbogen-christmas-hits.webp` | 1024x768 WEBP | https://image.atsw.de/atsw/production/2022-04/jonathan-velasquez-c1ZN57GfDB0-unsplash.jpeg?crop=3769%2C2827%2Ccenter%2Cmiddle&h=&rect=center%2Cmiddle%2C3769%2C2827&w=800&width=1024 |
+| Bermudafunk Mannheim | `bermudafunk-mannheim.webp` | 192x192 PNG (upscaled) | https://bermudafunk.org/typo3conf/ext/rsm_base/Resources/Public/Favicons/android-icon-192x192.png |
+| Radio Regenbogen - Flashback | `radio-regenbogen-flashback.webp` | 600x600 WEBP | https://image.atsw.de/atsw/production/2024-03/600x600px.jpg |
+| sunshine live (AAC+) | `sunshine-live-die-90er.webp` | 1024x768 WEBP | https://images.sunshine-live.de/files/2022-01/ssl-fallback-webseite.png?crop=1440%2C1080%2C223%2C0&h=&rect=223%2C0%2C1440%2C1080&w=800&width=1024 |
+| Sunshine Live - Die 80er | `sunshine-live-die-90er.webp` | 1024x768 WEBP | https://images.sunshine-live.de/files/2022-01/ssl-fallback-webseite.png?crop=1440%2C1080%2C223%2C0&h=&rect=223%2C0%2C1440%2C1080&w=800&width=1024 |
+| Antenne 1 Neckarburg | `antenne-1-neckarburg.webp` | 180x180 PNG (upscaled) | https://www.antenne1-neckarburg.de/assets/template/icons/apple-touch-icon.png |
+| FAF Records 979 | `faf-records-979.webp` | 500x500 PNG | https://sites.google.com/sitesv-images-rt/APXyLQeLlReeHF5xuoLvBTy8yYDw2VtKcmQGVfyru5B0qfL1fLzfqwXI2QTs0OKWY8R3x1tU0dNhHCEmes5_Z5NgibGVqFYnmUDC7Ze911HnyL2CsmE1O1izXMIi9-tO2PP0DD7XpLUs4NbFVthRdRqLIUbkflOU8JQ7OCD5lCQPAkyWFLGUtfv0PnCCqt3gV4SkLNL-Xr4gsIMQ-uBJ_DSJuNY |
+| REGENBOGEN 2 – BEATLES | `regenbogen-2-beatles.webp` | 1600x1600 WEBP | https://image.atsw.de/atsw/production/2022-12/Beatles_Cover_1600x1600jpg.jpg |
+| Radio Regenbogen 2000er | `radio-regenbogen-christmas-hits.webp` | 1024x768 WEBP | https://image.atsw.de/atsw/production/2022-04/jonathan-velasquez-c1ZN57GfDB0-unsplash.jpeg?crop=3769%2C2827%2Ccenter%2Cmiddle&h=&rect=center%2Cmiddle%2C3769%2C2827&w=800&width=1024 |
+| Radio Fips [aac] | `radio-fips-aac.webp` | 5950x4639 PNG | https://www.radiofips.de/wp-content/uploads/2024/03/Audiojournalismus-Logo-Farbwolke-png.png |
+| Sunshine Live Charts AAC 64 | `sunshine-live-die-90er.webp` | 1024x768 WEBP | https://images.sunshine-live.de/files/2022-01/ssl-fallback-webseite.png?crop=1440%2C1080%2C223%2C0&h=&rect=223%2C0%2C1440%2C1080&w=800&width=1024 |
+| Radio 14 (Η 14η Περιφέρεια) | `radio-14-14.webp` | 1024x1024 PNG | https://stream.radio14.gr/static/radio14-logo.png |
+| Boomer Radio | `radio-ton-baden-wurttemburg.webp` | 1000x1000 PNG | https://www.radioton.de/storage/thumbs/1000x1000/r:1693564697/95010.png |
+| bigFM Groove Night | `bigfm-groove-night.webp` | 600x600 WEBP | https://image.atsw.de/atsw/production/2024-07/bigfm_groovenight_600x600.jpg |
+| bigFM Throwback | `bigfm-throwback.webp` | 600x600 WEBP | https://image.atsw.de/atsw/production/2024-03/bigfm-tb-stream-cover-tl-600x600.jpg |
+| Radio Regenbogen 80er | `radio-regenbogen-christmas-hits.webp` | 1024x768 WEBP | https://image.atsw.de/atsw/production/2022-04/jonathan-velasquez-c1ZN57GfDB0-unsplash.jpeg?crop=3769%2C2827%2Ccenter%2Cmiddle&h=&rect=center%2Cmiddle%2C3769%2C2827&w=800&width=1024 |
+| Radio Fips [mp3] | `radio-fips-aac.webp` | 5950x4639 PNG | https://www.radiofips.de/wp-content/uploads/2024/03/Audiojournalismus-Logo-Farbwolke-png.png |
+| Radio StHörfunk | `radio-sthorfunk.webp` | 400x285 PNG (upscaled) | https://www.sthoerfunk.de/perch/addons/feathers/startblock/img/sf-logo-01.png |
+| Radio Regenbogen Schlager | `radio-regenbogen-christmas-hits.webp` | 1024x768 WEBP | https://image.atsw.de/atsw/production/2022-04/jonathan-velasquez-c1ZN57GfDB0-unsplash.jpeg?crop=3769%2C2827%2Ccenter%2Cmiddle&h=&rect=center%2Cmiddle%2C3769%2C2827&w=800&width=1024 |
+| Radio AI | `radio-ai.webp` | 1254x1254 PNG | https://zingu.ai/site/zingu-logo.png |
+| bigFM Rap Feature | `bigfm-xmas.webp` | 1200x1200 WEBP | https://image.atsw.de/atsw/production/2026-07/bigfm_bayern_ohnelogo_1200x1200.jpg |
+| livezwei | `livezwei.webp` | 512x512 PNG | https://radio.livezwei.de/wp-content/uploads/2026/12/cropped-Logo-Livezwei-512x512-1.png |
+| ROCK FM RHEIN-NECKAR | `rock-fm-rhein-neckar.webp` | 600x600 WEBP | https://image.atsw.de/atsw/production/2024-05/rockfm_rhein_neckar_600x600_1.jpg |
+| Sunshine Live - Hands Up | `sunshine-live-die-90er.webp` | 1024x768 WEBP | https://images.sunshine-live.de/files/2022-01/ssl-fallback-webseite.png?crop=1440%2C1080%2C223%2C0&h=&rect=223%2C0%2C1440%2C1080&w=800&width=1024 |
+| Radio Regenbogen Südbaden | `radio-regenbogen-sudbaden.webp` | 600x600 WEBP | https://image.atsw.de/atsw/production/2023-02/RR_StreamTiles_600x600pxl_0.jpg |
+| Radio Regenbogen 90er Dance | `radio-regenbogen-christmas-hits.webp` | 1024x768 WEBP | https://image.atsw.de/atsw/production/2022-04/jonathan-velasquez-c1ZN57GfDB0-unsplash.jpeg?crop=3769%2C2827%2Ccenter%2Cmiddle&h=&rect=center%2Cmiddle%2C3769%2C2827&w=800&width=1024 |
+| Radio Seefunk 80er pur | `radio-seefunk.webp` | 512x512 PNG | https://radio-seefunk.imsueden.de/storage/thumbs/512x512/r:1754063560/ny6llcxxrxn5f.png |
+| Radio Regenbogen - Von Morgens bis Abends | `radio-regenbogen-von-morgens-bis-abends.webp` | 600x600 WEBP | https://image.atsw.de/atsw/production/2025-09/600x600_vonmorgensbisabends.jpg |
+| ROCK FM 70ER ROCK | `rock-fm-70er-rock.webp` | 600x600 WEBP | https://image.atsw.de/atsw/production/2024-05/rockfm_70er_600x600.jpg |
+| Easylounge | `easylounge.webp` | 640x640 JPEG | https://assets.laut.fm/2a8654e09a35b5701be18971eac48111?t=_120x120 |
+| Halbtrocken Radio | `halbtrocken-radio.webp` | 512x512 PNG | https://hitradiogermany.net/wp-content/uploads/2019/02/cropped-Logo-Germany-Icon.png |
+| bigFM Charts | `bigfm-charts.webp` | 600x600 WEBP | https://image.atsw.de/atsw/production/2024-07/bigfm_charts_600x600_px.jpg |
+| cfr | `cfr.webp` | 1200x204 PNG (upscaled) | https://www.charly3000.de/images/php-fusion-logo.png |
+| Radio Seefunk Disco | `radio-seefunk.webp` | 512x512 PNG | https://radio-seefunk.imsueden.de/storage/thumbs/512x512/r:1754063560/ny6llcxxrxn5f.png |
+| Radio Regenbogen 2010er | `radio-regenbogen-2010er.webp` | 1600x1600 WEBP | https://image.atsw.de/atsw/production/2022-12/1600x1600.jpg |
+| ROCK FM CLASSIC ROCK | `rock-fm-classic-rock.webp` | 600x600 WEBP | https://image.atsw.de/atsw/production/2024-05/rockfm_classic_rock_600x600.jpg |
+| ROCK FM LIEDERMACHER | `rock-fm-liedermacher.webp` | 600x600 WEBP | https://image.atsw.de/atsw/production/2024-05/rockfm_liedermacher_600x600.jpg |
+| REGENBOGEN 2 – COUNTRY | `regenbogen-2-country.webp` | 1600x1600 WEBP | https://image.atsw.de/atsw/production/2022-12/1600x1600_1.jpg |
+| ROCK FM BEATLES | `rock-fm-beatles.webp` | 600x600 WEBP | https://image.atsw.de/atsw/production/2024-05/rockfm_beatles_600x600.jpg |
+| SWR 4 Freiburg | `swr-aktuell.webp` | 1440x1440 WEBP | https://images.swr.de/image/a3604b34-321b-4deb-876e-c8d25096208f/AAABjuyC4K0/AAABknAu9es/1x1-L/swr-logo-100.jpg |
+| ROCK FM 80ER ROCK | `rock-fm-80er-rock.webp` | 600x600 WEBP | https://image.atsw.de/atsw/production/2024-05/rockfm_80er_600x600.jpg |
+| ROCK FM NUR MUSK | `rock-fm-nur-musk.webp` | 600x600 WEBP | https://image.atsw.de/atsw/production/2024-07/rock_fm_nm_600x600.jpg |
+| Radio Dreisam | `radio-dreisam.webp` | 235x235 PNG | https://duyn491kcolsw.cloudfront.net/files/03/03l/03lww0.svg?ph=09aa277197 |
+| Kulturalkanal-Laut.fm | `kulturalkanal-laut-fm.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| 100Rock | `hitradio-germany.webp` | 1140x1140 PNG | https://hitradiogermany.net/wp-content/uploads/2019/02/Logo-Germany-Icon-1.png |
+| Sunshine Live - Gaming | `sunshine-live-die-90er.webp` | 1024x768 WEBP | https://images.sunshine-live.de/files/2022-01/ssl-fallback-webseite.png?crop=1440%2C1080%2C223%2C0&h=&rect=223%2C0%2C1440%2C1080&w=800&width=1024 |
+| ROCK FM COUNTRY | `rock-fm-country.webp` | 600x600 WEBP | https://image.atsw.de/atsw/production/2024-05/rockfm_country_600x600.jpg |
+| Radio Regenbogen 90er | `radio-regenbogen-christmas-hits.webp` | 1024x768 WEBP | https://image.atsw.de/atsw/production/2022-04/jonathan-velasquez-c1ZN57GfDB0-unsplash.jpeg?crop=3769%2C2827%2Ccenter%2Cmiddle&h=&rect=center%2Cmiddle%2C3769%2C2827&w=800&width=1024 |
+| AFN 360 Stuttgart | `afn-360-stuttgart.webp` | 734x216 PNG (upscaled) | https://www.afn.mil/Portals/156/AFN%204Pub%20BY.png?ver=Wl8ep_ARMAfjqjTTj64zfg%3d%3d |
+| REGENBOGEN 2 – 90ER ROCK | `regenbogen-2-deutschrock.webp` | 1024x768 WEBP | https://image.atsw.de/atsw/production/2022-10/Rock%20Audience%20%28picture-alliance%20Peter%20Johnson%29_0.jpg?crop=1390%2C1043%2C104%2C0&h=&rect=104%2C0%2C1390%2C1043&w=800&width=1024 |
+| ROCK FM GUNS 'N' ROSES | `rock-fm-guns-n-roses.webp` | 600x600 WEBP | https://image.atsw.de/atsw/production/2024-05/rockfm_guns_n_roses_600x600.jpg |
+| ROCK FM | `regenbogen-2-deutschrock.webp` | 1024x768 WEBP | https://image.atsw.de/atsw/production/2022-10/Rock%20Audience%20%28picture-alliance%20Peter%20Johnson%29_0.jpg?crop=1390%2C1043%2C104%2C0&h=&rect=104%2C0%2C1390%2C1043&w=800&width=1024 |
+| LIKE FM | `like-fm.webp` | 1140x1140 PNG | https://www.hitradiogermany.net/wp-content/uploads/2019/02/Logo-LIKE-FM-Icon.png |
+| Waste Water Music | `waste-water-music.webp` | 120x120 JPEG (upscaled) | https://assets.laut.fm/4f002ea7d902e5e084e798c2901fbb9f?t=_120x120 |
+| Radio Seefunk 90er pur | `radio-seefunk.webp` | 512x512 PNG | https://radio-seefunk.imsueden.de/storage/thumbs/512x512/r:1754063560/ny6llcxxrxn5f.png |
+| Sunshine Live - Time Warp | `sunshine-live-die-90er.webp` | 1024x768 WEBP | https://images.sunshine-live.de/files/2022-01/ssl-fallback-webseite.png?crop=1440%2C1080%2C223%2C0&h=&rect=223%2C0%2C1440%2C1080&w=800&width=1024 |
+| 007FM | `007fm.webp` | 152x152 PNG (upscaled) | https://wtheme.webme.com/img/main/ios_icons/apple-touch-icon-152x152.png |
+| radiofips | `radio-fips-aac.webp` | 5950x4639 PNG | https://www.radiofips.de/wp-content/uploads/2024/03/Audiojournalismus-Logo-Farbwolke-png.png |
+| Mehr neue Musik | `hitradio-germany.webp` | 1140x1140 PNG | https://hitradiogermany.net/wp-content/uploads/2019/02/Logo-Germany-Icon-1.png |
+| ROCK FM ALTERNATIVE | `rock-fm-alternative.webp` | 600x600 WEBP | https://image.atsw.de/atsw/production/2024-12/rockfm_alternative_600x600_1.jpg |
+| Radio Seefunk Rock | `radio-seefunk.webp` | 512x512 PNG | https://radio-seefunk.imsueden.de/storage/thumbs/512x512/r:1754063560/ny6llcxxrxn5f.png |
+| Hitradio Schlager | `hitradio-germany.webp` | 1140x1140 PNG | https://hitradiogermany.net/wp-content/uploads/2019/02/Logo-Germany-Icon-1.png |
+| REGENBOGEN 2 - METAL | `regenbogen-2-metal.webp` | 1024x768 WEBP | https://image.atsw.de/atsw/production/2025-08/1600x900_metal.jpg?crop=1200%2C900%2Ccenter%2Cmiddle&h=&rect=center%2Cmiddle%2C1200%2C900&w=800&width=1024 |
+| Keepitsucuk | `keepitsucuk.webp` | 600x345 PNG | https://assets.laut.fm/789479ee9c5b979c5dde70e2883bb4ff?t=_120x120 |
+| Full Beans Radio | `full-beans-radio.webp` | 180x180 PNG (upscaled) | https://www.fullbeansradio.com/assets/graphics/favicon/apple-touch-icon.png?v=20261110 |
+| 100Indie | `hitradio-germany.webp` | 1140x1140 PNG | https://hitradiogermany.net/wp-content/uploads/2019/02/Logo-Germany-Icon-1.png |
+| Radio Regenbogen Adler Mannheim | `radio-regenbogen-christmas-hits.webp` | 1024x768 WEBP | https://image.atsw.de/atsw/production/2022-04/jonathan-velasquez-c1ZN57GfDB0-unsplash.jpeg?crop=3769%2C2827%2Ccenter%2Cmiddle&h=&rect=center%2Cmiddle%2C3769%2C2827&w=800&width=1024 |
+| UniFM 88,4 | `unifm-88-4.webp` | 190x174 PNG (upscaled) | https://876a6132.delivery.rocketcdn.me/wp-content/uploads/2020/05/uniCROSS-logo_190px_retina.png |
+| Radio Seefunk Lovesongs | `radio-seefunk.webp` | 512x512 PNG | https://radio-seefunk.imsueden.de/storage/thumbs/512x512/r:1754063560/ny6llcxxrxn5f.png |
+| Freies Radio Stuttgart | `freies-radio-fur-stuttgart.webp` | 245x96 PNG (upscaled) | https://www.freies-radio.de/themes/custom/frs/images/logo.png |
+| egoFM (BW) | `egofm-bw-hq.webp` | 17128x5707 PNG | https://www.egofm.de/images/site/logo_white.svg |
+| illerlive | `illerlive.webp` | 3125x3125 PNG | https://illerlive.de/wp-content/uploads/2025/03/illerlive_logo_2025_be_original.png |
+| Radio Seefunk 70er pur | `radio-seefunk.webp` | 512x512 PNG | https://radio-seefunk.imsueden.de/storage/thumbs/512x512/r:1754063560/ny6llcxxrxn5f.png |
+| Radio Regenbogen - Konfetti-Party | `radio-regenbogen-christmas-hits.webp` | 1024x768 WEBP | https://image.atsw.de/atsw/production/2022-04/jonathan-velasquez-c1ZN57GfDB0-unsplash.jpeg?crop=3769%2C2827%2Ccenter%2Cmiddle&h=&rect=center%2Cmiddle%2C3769%2C2827&w=800&width=1024 |
+| Radio Regenbogen - Just Black | `radio-regenbogen-christmas-hits.webp` | 1024x768 WEBP | https://image.atsw.de/atsw/production/2022-04/jonathan-velasquez-c1ZN57GfDB0-unsplash.jpeg?crop=3769%2C2827%2Ccenter%2Cmiddle&h=&rect=center%2Cmiddle%2C3769%2C2827&w=800&width=1024 |
+| Radio-Partyhölle | `radio-partyholle.webp` | 312x335 PNG | https://www.xn--radio-partyhlle-ktb.de/themes/stanard_style/boxen/new_logo_r_ph.png |
+| Radio Victoria 100,4 | `radio-victoria-100-4.webp` | 1389x1389 PNG | https://radio-victoria.com/wp-content/uploads/2025/03/logo-sq-noframe.png |
+| REGENBOGEN 2 – LIEDERMACHER | `regenbogen-2-liedermacher.webp` | 1600x900 WEBP | https://image.atsw.de/atsw/production/2022-12/1600x900_2.jpg |
+| Radio Regenbogen Rock | `radio-regenbogen-rock.webp` | 600x600 WEBP | https://image.atsw.de/atsw/production/2024-12/rr_rock_600x600.jpg |
+| ROCK FM MODERN ROCK | `rock-fm-modern-rock.webp` | 600x600 WEBP | https://image.atsw.de/atsw/production/2024-05/rockfm_modern_rock_600x600.jpg |
+| ROCK FM 90ER ROCK | `rock-fm-90er-rock.webp` | 600x600 WEBP | https://image.atsw.de/atsw/production/2024-05/rockfm_90er_600x600.jpg |
