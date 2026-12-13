@@ -13578,6 +13578,13 @@
       "source": "https://images.swr.de/image/fc2c5323-9e9e-4c73-a6e1-ae981b628d18/AAABjsIHG3A/AAABknAu9es/1x1-L/swr1-logo-schwarz-auf-gelb-100.jpg"
     },
     {
+      "id": "e7f87ab1-e131-46d1-8b30-e3cbabd3c3ad",
+      "name": "SWR 4 BW",
+      "file": "de/swr-4-bw.webp",
+      "original": "2048x2048 PNG",
+      "source": "https://api.ardmediathek.de/image-service/images/urn:ard:image:f607d39888879ec7?w=2048"
+    },
+    {
       "id": "c21cd1dd-5d0c-4d27-9820-0ca33182d7ed",
       "name": "SWR 4 Freiburg",
       "file": "de/swr-aktuell.webp",
