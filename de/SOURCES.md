@@ -151,7 +151,7 @@ This folder grows in state batches. The app repository's `batches/` folder recor
 | R.SA Schlager | `r-sa-weihnachtsradio.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0b/a9/70/0ba97041-2ad9-98f4-a578-b89f2c53062d/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.jpg |
 | SACHSENeins 1080p | `sachseneins-dresden-1080p.webp` | 512x512 PNG | https://www.sachsen-fernsehen.de/storage/thumbs/512x512/r:1660670391/1068454.png |
 | SACHSENeins Leipzig 1080p | `sachseneins-dresden-1080p.webp` | 512x512 PNG | https://www.sachsen-fernsehen.de/storage/thumbs/512x512/r:1660670391/1068454.png |
-| RADIO PSR Hits fuer kleine Kids | `radio-psr.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c9/01/13/c9011318-d742-5751-2929-7b000726abe5/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.jpg |
+| RADIO PSR Hits fuer kleine Kids | `radio-psr-grosse-kids.webp` | 1400x1400 JPEG | https://images.radiopsr.de/files/streams/stream-tile-grosse-kids.jpg |
 | R.SA Oldieclub | `r-sa-weihnachtsradio.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0b/a9/70/0ba97041-2ad9-98f4-a578-b89f2c53062d/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.jpg |
 | R.SA - Das Beatles Radio | `r-sa-weihnachtsradio.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0b/a9/70/0ba97041-2ad9-98f4-a578-b89f2c53062d/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.jpg |
 | RADIO PSR Pop Dance | `radio-psr-pop-dance.webp` | 512x512 JPEG | https://images.radiopsr.de/files/streams/stream-tile-pop-dance.jpg |
