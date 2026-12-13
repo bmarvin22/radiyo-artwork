@@ -1791,3 +1791,4 @@ This folder grows in state batches. The app repository's `batches/` folder recor
 | MDR KULTUR | `mdr-kultur.webp` | 256x256 PNG | https://www.mdr.de/resources/assets/resources/images/favicon/favicon.svg |
 | ROCKLAND 98.3 FM | `rockland-98-3-fm.webp` | 192x192 PNG (upscaled) | https://www.rockland.fm/android-icon-192x192.png |
 | SWR 4 BW | `swr-4-bw.webp` | 2048x2048 PNG | https://api.ardmediathek.de/image-service/images/urn:ard:image:f607d39888879ec7?w=2048 |
+| akiwiwa.radio | `akiwiwa-radio.webp` | 600x600 JPEG | https://akiwiwa.radio/akiwiwa_logo.jpg |
