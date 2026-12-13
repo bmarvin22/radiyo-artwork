@@ -1617,3 +1617,41 @@ This folder grows in state batches. The app repository's `batches/` folder recor
 | R.SH Fresh | `rsh-sylt.webp` | 1024x768 WEBP | https://images.rsh.de/files/2019-06/rsh_fallback.jpg?crop=1120%2C840%2C370%2C0&h=&rect=370%2C0%2C1120%2C840&w=800&width=1024 |
 | R.SH Deutsch | `rsh-sylt.webp` | 1024x768 WEBP | https://images.rsh.de/files/2019-06/rsh_fallback.jpg?crop=1120%2C840%2C370%2C0&h=&rect=370%2C0%2C1120%2C840&w=800&width=1024 |
 | I love radio | `i-love-radio.webp` | 96x96 PNG (upscaled) | https://ilovemusic.de/favicon.png |
+| MDR Thüringen | `mdr-thuringen.webp` | 256x256 PNG | https://www.mdr.de/resources/assets/resources/images/favicon/favicon.svg |
+| Christmasradio24 | `christmasradio24.webp` | 640x640 PNG | https://meinradio.com/?mr_logo=christmasradio24 |
+| MDR THÜRINGEN – Das Radio | `mdr-thuringen.webp` | 256x256 PNG | https://www.mdr.de/resources/assets/resources/images/favicon/favicon.svg |
+| Landeswelle Thüringen | `landeswelle-thuringen.webp` | 1042x1042 PNG | https://www.landeswelle.de/images/favicon.png |
+| Deep House Sounds | `deep-house-sounds.webp` | 300x300 JPEG | https://www.radio.net/300/lautfm-deep-house-sounds.jpeg |
+| Special-Radio | `special-radio.webp` | 600x600 PNG | https://assets.laut.fm/a32f99500d9bc3864c7b619152c8e6e9?t=_120x120 |
+| MDR THÜRINGEN Ostthüringen | `mdr-thuringen.webp` | 256x256 PNG | https://www.mdr.de/resources/assets/resources/images/favicon/favicon.svg |
+| MDR THÜRINGEN Südthüringen | `mdr-thuringen.webp` | 256x256 PNG | https://www.mdr.de/resources/assets/resources/images/favicon/favicon.svg |
+| antenne Thüringen Weihnachtshits | `antenne-thuringen-weihnachtshits.webp` | 100x100 WEBP (upscaled) | https://www.antennethueringen.de/img/Logo-Thueringer-HC_1599.jpg |
+| antenne Thüringen  "live on air" | `antenne-thuringen-weihnachtshits.webp` | 100x100 WEBP (upscaled) | https://www.antennethueringen.de/img/Logo-Thueringer-HC_1599.jpg |
+| Radio Top40 | `radio-top40.webp` | 100x100 JPEG (upscaled) | https://www.radiotop40.de/img/Logo-Basektball-Loewen_20250813-100159_759.jpg |
+| antenne Thüringen 80er | `antenne-thuringen-weihnachtshits.webp` | 100x100 WEBP (upscaled) | https://www.antennethueringen.de/img/Logo-Thueringer-HC_1599.jpg |
+| HTD Radio - Hit the Dark | `htd-radio-hit-the-dark.webp` | 1200x1200 PNG | https://www.htd-radio.de/assets/htd-radio-cover.png |
+| antenne Thüringen Deutsch Pop | `antenne-thuringen-weihnachtshits.webp` | 100x100 WEBP (upscaled) | https://www.antennethueringen.de/img/Logo-Thueringer-HC_1599.jpg |
+| Radio HSF | `radio-hsf.webp` | 256x256 PNG | https://radio-hsf.de/favicon.ico |
+| Flashbass.fm | `flashbass-fm.webp` | 600x600 JPEG | https://flashbass.fm/wp-content/uploads/2026/02/Logo_600x600_a.jpg |
+| LandesWelle WeihnachtsWelle | `landeswelle-thuringen.webp` | 1042x1042 PNG | https://www.landeswelle.de/images/favicon.png |
+| Antenne Thüringen (fm) (Mitte) (mp3 128k) | `antenne-thuringen-weihnachtshits.webp` | 100x100 WEBP (upscaled) | https://www.antennethueringen.de/img/Logo-Thueringer-HC_1599.jpg |
+| Radio F.R.E.I. Erfurt | `radio-f-r-e-i-erfurt.webp` | 192x192 PNG (upscaled) | https://www.radio-frei.de/android-icon-192x192.png |
+| LandesWelle Deutsch | `landeswelle-thuringen.webp` | 1042x1042 PNG | https://www.landeswelle.de/images/favicon.png |
+| bauhaus.fm | `bauhaus-fm.webp` | 512x512 WEBP | https://i0.wp.com/www.uni-weimar.de/projekte/bauhaus-fm/wp-content/uploads/2018/11/cropped-3667_4_bauhaus-fm-logo_1024.jpg?fit=512%2C512&ssl=1 |
+| MDR THÜRINGEN Nordthüringen | `mdr-thuringen.webp` | 256x256 PNG | https://www.mdr.de/resources/assets/resources/images/favicon/favicon.svg |
+| Antenne Thüringen (fm) (Mitte) (mp3 192k) | `antenne-thuringen-weihnachtshits.webp` | 100x100 WEBP (upscaled) | https://www.antennethueringen.de/img/Logo-Thueringer-HC_1599.jpg |
+| Rockradio24 | `christmasradio24.webp` | 640x640 PNG | https://meinradio.com/?mr_logo=christmasradio24 |
+| Clubradio24 | `christmasradio24.webp` | 640x640 PNG | https://meinradio.com/?mr_logo=christmasradio24 |
+| Radio F.R.E.I. - Freier Rundfunk Erfurt International | `radio-f-r-e-i-erfurt.webp` | 192x192 PNG (upscaled) | https://www.radio-frei.de/android-icon-192x192.png |
+| Antenne Thüringen (fm) (Mitte) (aac) | `antenne-thuringen-weihnachtshits.webp` | 100x100 WEBP (upscaled) | https://www.antennethueringen.de/img/Logo-Thueringer-HC_1599.jpg |
+| antenne Thüringen 90er | `antenne-thuringen-weihnachtshits.webp` | 100x100 WEBP (upscaled) | https://www.antennethueringen.de/img/Logo-Thueringer-HC_1599.jpg |
+| RFF106.0 Radiofreeform | `rff106-0-radiofreeform.webp` | 800x800 JPEG | http://t-n-m.info/Sendungen/logo-rff106.0.png |
+| Radio OKJ | `radio-okj.webp` | 640x640 PNG | https://radio-okj.de/media/filer_public/b3/57/b357d060-95fd-481d-917d-8a1ef54cfddd/netzkolchose_flamingo_logos.svg |
+| antenne Thüringen Charts | `antenne-thuringen-weihnachtshits.webp` | 100x100 WEBP (upscaled) | https://www.antennethueringen.de/img/Logo-Thueringer-HC_1599.jpg |
+| LandesWelle RockWelle | `landeswelle-thuringen.webp` | 1042x1042 PNG | https://www.landeswelle.de/images/favicon.png |
+| Eichsfeld-welle | `eichsfeld-welle.webp` | 512x512 PNG | https://eichsfeld-welle.de/wp-content/uploads/2026/03/cropped-icon2026blau.png |
+| Antenne Thüringen - Yesterhits | `antenne-thuringen-weihnachtshits.webp` | 100x100 WEBP (upscaled) | https://www.antennethueringen.de/img/Logo-Thueringer-HC_1599.jpg |
+| MDR THÜRINGEN Mittel- und Westthüringen | `mdr-thuringen.webp` | 256x256 PNG | https://www.mdr.de/resources/assets/resources/images/favicon/favicon.svg |
+| antenne OSTALGIE | `antenne-ostalgie.webp` | 377x192 PNG | https://www.antenneostalgie.de/_fileadmin/img/ostalgie.svg?m=1753368562 |
+| Double Bass FM – Viel mehr als nur Mainstream! | `double-bass-fm-viel-mehr-als-nur.webp` | 512x512 JPEG | https://doublebass.fm/wp-content/uploads/2018/09/cropped-logo_A.jpg |
+| LandesWelle GrillWelle | `landeswelle-thuringen.webp` | 1042x1042 PNG | https://www.landeswelle.de/images/favicon.png |

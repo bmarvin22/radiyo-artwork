@@ -2560,6 +2560,13 @@
       "source": "https://antenne.nrw/wp-content/uploads/2025/07/cropped-ANRW-Favicon.png"
     },
     {
+      "id": "3957c76c-0512-4e2f-8492-d409620196fa",
+      "name": "antenne OSTALGIE",
+      "file": "de/antenne-ostalgie.webp",
+      "original": "377x192 PNG",
+      "source": "https://www.antenneostalgie.de/_fileadmin/img/ostalgie.svg?m=1753368562"
+    },
+    {
       "id": "710cc533-e52d-45dc-a70f-080860cae175",
       "name": "Antenne Pfalz",
       "file": "de/antenne-pfalz.webp",
@@ -2586,6 +2593,76 @@
       "file": "de/antenne-sauerland.webp",
       "original": "512x512 JPEG",
       "source": "https://antenne-sauerland.de/wp-content/uploads/2024/03/cropped-AN-Logo-Webseite-20012023-512-512.jpg"
+    },
+    {
+      "id": "960d03f9-0601-11e8-ae97-52543be04c81",
+      "name": "antenne Thüringen  \"live on air\"",
+      "file": "de/antenne-thuringen-weihnachtshits.webp",
+      "original": "100x100 WEBP (upscaled)",
+      "source": "https://www.antennethueringen.de/img/Logo-Thueringer-HC_1599.jpg"
+    },
+    {
+      "id": "960d04bf-0601-11e8-ae97-52543be04c81",
+      "name": "Antenne Thüringen - Yesterhits",
+      "file": "de/antenne-thuringen-weihnachtshits.webp",
+      "original": "100x100 WEBP (upscaled)",
+      "source": "https://www.antennethueringen.de/img/Logo-Thueringer-HC_1599.jpg"
+    },
+    {
+      "id": "9910ce92-b827-11e9-acb2-52543be04c81",
+      "name": "Antenne Thüringen (fm) (Mitte) (aac)",
+      "file": "de/antenne-thuringen-weihnachtshits.webp",
+      "original": "100x100 WEBP (upscaled)",
+      "source": "https://www.antennethueringen.de/img/Logo-Thueringer-HC_1599.jpg"
+    },
+    {
+      "id": "2d50ce68-b829-11e9-acb2-52543be04c81",
+      "name": "Antenne Thüringen (fm) (Mitte) (mp3 128k)",
+      "file": "de/antenne-thuringen-weihnachtshits.webp",
+      "original": "100x100 WEBP (upscaled)",
+      "source": "https://www.antennethueringen.de/img/Logo-Thueringer-HC_1599.jpg"
+    },
+    {
+      "id": "d9ec16b3-b828-11e9-acb2-52543be04c81",
+      "name": "Antenne Thüringen (fm) (Mitte) (mp3 192k)",
+      "file": "de/antenne-thuringen-weihnachtshits.webp",
+      "original": "100x100 WEBP (upscaled)",
+      "source": "https://www.antennethueringen.de/img/Logo-Thueringer-HC_1599.jpg"
+    },
+    {
+      "id": "ff65c0e2-0e74-11e8-ae97-52543be04c81",
+      "name": "antenne Thüringen 80er",
+      "file": "de/antenne-thuringen-weihnachtshits.webp",
+      "original": "100x100 WEBP (upscaled)",
+      "source": "https://www.antennethueringen.de/img/Logo-Thueringer-HC_1599.jpg"
+    },
+    {
+      "id": "6dcc6718-0e75-11e8-ae97-52543be04c81",
+      "name": "antenne Thüringen 90er",
+      "file": "de/antenne-thuringen-weihnachtshits.webp",
+      "original": "100x100 WEBP (upscaled)",
+      "source": "https://www.antennethueringen.de/img/Logo-Thueringer-HC_1599.jpg"
+    },
+    {
+      "id": "96463f9c-0601-11e8-ae97-52543be04c81",
+      "name": "antenne Thüringen Charts",
+      "file": "de/antenne-thuringen-weihnachtshits.webp",
+      "original": "100x100 WEBP (upscaled)",
+      "source": "https://www.antennethueringen.de/img/Logo-Thueringer-HC_1599.jpg"
+    },
+    {
+      "id": "3f409063-0e75-11e8-ae97-52543be04c81",
+      "name": "antenne Thüringen Deutsch Pop",
+      "file": "de/antenne-thuringen-weihnachtshits.webp",
+      "original": "100x100 WEBP (upscaled)",
+      "source": "https://www.antennethueringen.de/img/Logo-Thueringer-HC_1599.jpg"
+    },
+    {
+      "id": "aeb71f1f-0e78-11e8-ae97-52543be04c81",
+      "name": "antenne Thüringen Weihnachtshits",
+      "file": "de/antenne-thuringen-weihnachtshits.webp",
+      "original": "100x100 WEBP (upscaled)",
+      "source": "https://www.antennethueringen.de/img/Logo-Thueringer-HC_1599.jpg"
     },
     {
       "id": "3aa3210c-ab9f-4acd-8412-36d17bb2764e",
@@ -2754,6 +2831,13 @@
       "file": "de/baltic-radio.webp",
       "original": "512x512 PNG",
       "source": "https://baltic-radio.de/wp-content/uploads/2020/06/cropped-baltic-radio_box-1.png"
+    },
+    {
+      "id": "4b7c6a57-75d3-11e9-8b97-52543be04c81",
+      "name": "bauhaus.fm",
+      "file": "de/bauhaus-fm.webp",
+      "original": "512x512 WEBP",
+      "source": "https://i0.wp.com/www.uni-weimar.de/projekte/bauhaus-fm/wp-content/uploads/2018/11/cropped-3667_4_bauhaus-fm-logo_1024.jpg?fit=512%2C512&ssl=1"
     },
     {
       "id": "3a0985e9-788d-11e8-83fa-52543be04c81",
@@ -3554,6 +3638,13 @@
       "source": "https://christlichesradio.de/storage/thumbs/512x512/r:1729866404/791lo3107c01q.png"
     },
     {
+      "id": "c43a1850-1176-4426-88d7-4d3f6984f18b",
+      "name": "Christmasradio24",
+      "file": "de/christmasradio24.webp",
+      "original": "640x640 PNG",
+      "source": "https://meinradio.com/?mr_logo=christmasradio24"
+    },
+    {
       "id": "e1af7a1b-197a-11e9-a80b-52543be04c81",
       "name": "CIA Radio",
       "file": "de/cia-radio.webp",
@@ -3587,6 +3678,13 @@
       "file": "de/2000er-hits-by-minemusic.webp",
       "original": "1445x1089 PNG",
       "source": "https://club-minemusic.eu/img/webp/logo_winter.png"
+    },
+    {
+      "id": "66d29155-b69e-466c-9273-010024acecd1",
+      "name": "Clubradio24",
+      "file": "de/christmasradio24.webp",
+      "original": "640x640 PNG",
+      "source": "https://meinradio.com/?mr_logo=christmasradio24"
     },
     {
       "id": "2598227e-9e00-45e8-989a-e08ad1440cb1",
@@ -3664,6 +3762,13 @@
       "file": "de/remix-mashup-radio.webp",
       "original": "800x800 PNG",
       "source": "https://i.ibb.co/jbJkcvt/BREAKZ-FM-LOGO.png"
+    },
+    {
+      "id": "1ecb70fa-43b0-4eca-9462-31e94f7ace1d",
+      "name": "Deep House Sounds",
+      "file": "de/deep-house-sounds.webp",
+      "original": "300x300 JPEG",
+      "source": "https://www.radio.net/300/lautfm-deep-house-sounds.jpeg"
     },
     {
       "id": "ff2ba961-4c95-4530-bf7f-cee7001d98e3",
@@ -3981,6 +4086,13 @@
       "source": "https://www.domradio.de/themes/custom/w21_dmr_theme/build/images/logo_1200x630.jpg"
     },
     {
+      "id": "91e5f068-8011-4103-a28a-f1028c7e0aed",
+      "name": "Double Bass FM – Viel mehr als nur Mainstream!",
+      "file": "de/double-bass-fm-viel-mehr-als-nur.webp",
+      "original": "512x512 JPEG",
+      "source": "https://doublebass.fm/wp-content/uploads/2018/09/cropped-logo_A.jpg"
+    },
+    {
       "id": "9626d76d-0601-11e8-ae97-52543be04c81",
       "name": "Dreampop Radio",
       "file": "de/dreampop-radio.webp",
@@ -4168,6 +4280,13 @@
       "file": "de/egofm.webp",
       "original": "17128x5707 PNG",
       "source": "https://www.egofm.de/images/site/logo_white.svg"
+    },
+    {
+      "id": "83dd8961-3c26-4edf-87ed-3cf8e907cf3a",
+      "name": "Eichsfeld-welle",
+      "file": "de/eichsfeld-welle.webp",
+      "original": "512x512 PNG",
+      "source": "https://eichsfeld-welle.de/wp-content/uploads/2026/03/cropped-icon2026blau.png"
     },
     {
       "id": "0a9e232d-f9e3-4f9f-bd65-832f18882524",
@@ -4784,6 +4903,20 @@
       "file": "de/fire-radio.webp",
       "original": "180x180 PNG (upscaled)",
       "source": "https://www.fireradio.fm/apple-touch-icon.png"
+    },
+    {
+      "id": "7c1638b7-1452-4690-b0b9-cba97fc78d08",
+      "name": "Flashbass.fm",
+      "file": "de/flashbass-fm.webp",
+      "original": "600x600 JPEG",
+      "source": "https://flashbass.fm/wp-content/uploads/2026/02/Logo_600x600_a.jpg"
+    },
+    {
+      "id": "2ab50118-6c8a-4576-bc05-bfb74d065031",
+      "name": "Flashbass.fm",
+      "file": "de/flashbass-fm.webp",
+      "original": "600x600 JPEG",
+      "source": "https://flashbass.fm/wp-content/uploads/2026/02/Logo_600x600_a.jpg"
     },
     {
       "id": "816823a0-15be-47b1-a477-7cdba64e4d72",
@@ -6193,6 +6326,13 @@
       "source": "https://www.hr4.de/favicon.min.svg?v=4.54.0"
     },
     {
+      "id": "9d1c6172-13d1-407a-98b0-e7b2c19ff161",
+      "name": "HTD Radio - Hit the Dark",
+      "file": "de/htd-radio-hit-the-dark.webp",
+      "original": "1200x1200 PNG",
+      "source": "https://www.htd-radio.de/assets/htd-radio-cover.png"
+    },
+    {
       "id": "829fe0ce-5357-4419-8611-3c9bfb444724",
       "name": "I love music – I love radio",
       "file": "de/i-love-music-i-love-radio.webp",
@@ -6464,6 +6604,48 @@
       "file": "de/kulturradio.webp",
       "original": "1920x1080 JPEG",
       "source": "https://www.radiodrei.de/content/dam/rbb/rbb/rbb24/2026/2026_10/rbb-reporter/gen-z-protest-brandenburger-tor-berlin.jpg.jpg/img.jpg"
+    },
+    {
+      "id": "964449aa-0601-11e8-ae97-52543be04c81",
+      "name": "LandesWelle Deutsch",
+      "file": "de/landeswelle-thuringen.webp",
+      "original": "1042x1042 PNG",
+      "source": "https://www.landeswelle.de/images/favicon.png"
+    },
+    {
+      "id": "96475b24-0601-11e8-ae97-52543be04c81",
+      "name": "LandesWelle GrillWelle",
+      "file": "de/landeswelle-thuringen.webp",
+      "original": "1042x1042 PNG",
+      "source": "https://www.landeswelle.de/images/favicon.png"
+    },
+    {
+      "id": "8821ea61-85c4-11e8-aa66-52543be04c81",
+      "name": "LandesWelle RockWelle",
+      "file": "de/landeswelle-thuringen.webp",
+      "original": "1042x1042 PNG",
+      "source": "https://www.landeswelle.de/images/favicon.png"
+    },
+    {
+      "id": "960d7d4d-0601-11e8-ae97-52543be04c81",
+      "name": "Landeswelle Thüringen",
+      "file": "de/landeswelle-thuringen.webp",
+      "original": "1042x1042 PNG",
+      "source": "https://www.landeswelle.de/images/favicon.png"
+    },
+    {
+      "id": "3c543190-2ed3-11e9-8f31-52543be04c81",
+      "name": "Landeswelle Thüringen",
+      "file": "de/landeswelle-thuringen.webp",
+      "original": "1042x1042 PNG",
+      "source": "https://www.landeswelle.de/images/favicon.png"
+    },
+    {
+      "id": "a4a89c56-f21e-11e8-a471-52543be04c81",
+      "name": "LandesWelle WeihnachtsWelle",
+      "file": "de/landeswelle-thuringen.webp",
+      "original": "1042x1042 PNG",
+      "source": "https://www.landeswelle.de/images/favicon.png"
     },
     {
       "id": "9c634ba6-a5f2-47e5-858b-d4deff8071b8",
@@ -6793,6 +6975,76 @@
       "file": "de/mdr-sputnik.webp",
       "original": "1920x1080 WEBP",
       "source": "https://images.mdr.de/image/55bd42e8-d7b7-4716-b7ba-1640ca5229f3/AAABnSIDigg/AAABnSSvrFg/16x9-big/sputnik-logo-tuerkis-100.webp?width=1920"
+    },
+    {
+      "id": "961266af-0601-11e8-ae97-52543be04c81",
+      "name": "MDR Thüringen",
+      "file": "de/mdr-thuringen.webp",
+      "original": "256x256 PNG",
+      "source": "https://www.mdr.de/resources/assets/resources/images/favicon/favicon.svg"
+    },
+    {
+      "id": "963a31ed-0601-11e8-ae97-52543be04c81",
+      "name": "MDR Thüringen",
+      "file": "de/mdr-thuringen.webp",
+      "original": "256x256 PNG",
+      "source": "https://www.mdr.de/resources/assets/resources/images/favicon/favicon.svg"
+    },
+    {
+      "id": "96399dce-0601-11e8-ae97-52543be04c81",
+      "name": "MDR Thüringen",
+      "file": "de/mdr-thuringen.webp",
+      "original": "256x256 PNG",
+      "source": "https://www.mdr.de/resources/assets/resources/images/favicon/favicon.svg"
+    },
+    {
+      "id": "b3c68a42-4903-4b5d-8abc-7b75b975cc3f",
+      "name": "MDR Thüringen",
+      "file": "de/mdr-thuringen.webp",
+      "original": "256x256 PNG",
+      "source": "https://www.mdr.de/resources/assets/resources/images/favicon/favicon.svg"
+    },
+    {
+      "id": "942895ce-2065-4bbd-9979-1df43b7dc757",
+      "name": "MDR THÜRINGEN – Das Radio",
+      "file": "de/mdr-thuringen.webp",
+      "original": "256x256 PNG",
+      "source": "https://www.mdr.de/resources/assets/resources/images/favicon/favicon.svg"
+    },
+    {
+      "id": "fdb9d3f9-fbdd-45d4-9f4c-2cac87b88f72",
+      "name": "MDR THÜRINGEN Mittel- und Westthüringen",
+      "file": "de/mdr-thuringen.webp",
+      "original": "256x256 PNG",
+      "source": "https://www.mdr.de/resources/assets/resources/images/favicon/favicon.svg"
+    },
+    {
+      "id": "57d7db15-7192-4f5b-9838-a0ef7ee327f9",
+      "name": "MDR THÜRINGEN Nordthüringen",
+      "file": "de/mdr-thuringen.webp",
+      "original": "256x256 PNG",
+      "source": "https://www.mdr.de/resources/assets/resources/images/favicon/favicon.svg"
+    },
+    {
+      "id": "d20ec933-50c3-492b-973f-64eb8a43fe04",
+      "name": "MDR THÜRINGEN Ostthüringen",
+      "file": "de/mdr-thuringen.webp",
+      "original": "256x256 PNG",
+      "source": "https://www.mdr.de/resources/assets/resources/images/favicon/favicon.svg"
+    },
+    {
+      "id": "3d238b11-3695-450a-8429-99ff36476194",
+      "name": "MDR THÜRINGEN Südthüringen",
+      "file": "de/mdr-thuringen.webp",
+      "original": "256x256 PNG",
+      "source": "https://www.mdr.de/resources/assets/resources/images/favicon/favicon.svg"
+    },
+    {
+      "id": "0dc4e66c-0cd7-11e9-a80b-52543be04c81",
+      "name": "MDR tweens",
+      "file": "de/mdr-kultur-192-aac.webp",
+      "original": "256x256 PNG",
+      "source": "https://www.mdr.de/resources/assets/resources/images/favicon/favicon.svg"
     },
     {
       "id": "61f46b7e-4d05-4a43-b410-0d14598a0e05",
@@ -8846,6 +9098,20 @@
       "source": "https://assets.radioplayer.org/276/2761464/600/600/kyej10fo.png"
     },
     {
+      "id": "964690dc-0601-11e8-ae97-52543be04c81",
+      "name": "Radio F.R.E.I. - Freier Rundfunk Erfurt International",
+      "file": "de/radio-f-r-e-i-erfurt.webp",
+      "original": "192x192 PNG (upscaled)",
+      "source": "https://www.radio-frei.de/android-icon-192x192.png"
+    },
+    {
+      "id": "d7a1d414-858c-45e2-80ab-95ca5955cb7d",
+      "name": "Radio F.R.E.I. Erfurt",
+      "file": "de/radio-f-r-e-i-erfurt.webp",
+      "original": "192x192 PNG (upscaled)",
+      "source": "https://www.radio-frei.de/android-icon-192x192.png"
+    },
+    {
       "id": "5cce80aa-ebe1-44c8-9724-d1471d9aaf4d",
       "name": "Radio Fantasy Augsburg",
       "file": "de/radio-fantasy-augsburg.webp",
@@ -9103,6 +9369,13 @@
       "file": "de/radio-home-of-rock.webp",
       "original": "512x512 PNG",
       "source": "https://home-of-rock.de/wp-content/uploads/2018/03/cropped-Home-of-Rock.png"
+    },
+    {
+      "id": "c844afdd-bde7-4b12-9e62-a6b3db9cf2ed",
+      "name": "Radio HSF",
+      "file": "de/radio-hsf.webp",
+      "original": "256x256 PNG",
+      "source": "https://radio-hsf.de/favicon.ico"
     },
     {
       "id": "d5757ce8-2465-4349-b5fb-23fdd9014a20",
@@ -9439,6 +9712,13 @@
       "file": "de/radio-odenwald.webp",
       "original": "1024x1024 PNG",
       "source": "https://radio-odenwald.de/brand/v1/favicon.svg"
+    },
+    {
+      "id": "958656d8-be82-42f4-8bd2-3101eef153e5",
+      "name": "Radio OKJ",
+      "file": "de/radio-okj.webp",
+      "original": "640x640 PNG",
+      "source": "https://radio-okj.de/media/filer_public/b3/57/b357d060-95fd-481d-917d-8a1ef54cfddd/netzkolchose_flamingo_logos.svg"
     },
     {
       "id": "5f34a8e2-f98f-47bf-ae55-05b9f25bfeb6",
@@ -10407,6 +10687,13 @@
       "source": "https://www.tonkuhle.de/templates/tonkuhle/android-chrome-512x512.png"
     },
     {
+      "id": "1028d7ff-d673-11e9-a861-52543be04c81",
+      "name": "Radio Top40",
+      "file": "de/radio-top40.webp",
+      "original": "100x100 JPEG (upscaled)",
+      "source": "https://www.radiotop40.de/img/Logo-Basektball-Loewen_20250813-100159_759.jpg"
+    },
+    {
       "id": "96055064-0601-11e8-ae97-52543be04c81",
       "name": "Radio Unerhört Marburg",
       "file": "de/radio-unerhort-marburg.webp",
@@ -10813,6 +11100,13 @@
       "source": "https://www.retrowelle.com/wp-content/uploads/2023/12/Logo-mit-Slogan.png"
     },
     {
+      "id": "1cd8e0ba-c5b8-446b-af69-08674a1a536d",
+      "name": "RFF106.0 Radiofreeform",
+      "file": "de/rff106-0-radiofreeform.webp",
+      "original": "800x800 JPEG",
+      "source": "http://t-n-m.info/Sendungen/logo-rff106.0.png"
+    },
+    {
       "id": "42bb1251-30f3-4aa7-81b3-c40623e386b6",
       "name": "RFH HD - Regionalfernsehen Harz",
       "file": "de/rfh-hd-regionalfernsehen-harz.webp",
@@ -11112,6 +11406,13 @@
       "file": "de/rockradio-de.webp",
       "original": "150x150 JPEG (upscaled)",
       "source": "https://rockradio.de/images/muggelogo.jpg"
+    },
+    {
+      "id": "added3aa-1db4-44cf-835b-13ae3c291354",
+      "name": "Rockradio24",
+      "file": "de/christmasradio24.webp",
+      "original": "640x640 PNG",
+      "source": "https://meinradio.com/?mr_logo=christmasradio24"
     },
     {
       "id": "5f925448-7729-4425-999f-2c634b1fa951",
@@ -11847,6 +12148,13 @@
       "file": "de/soundstorm-relax-radio.webp",
       "original": "512x512 PNG",
       "source": "https://soundstorm-radio.com/favicon.png"
+    },
+    {
+      "id": "f4722411-69a1-413d-9922-5017d5aef925",
+      "name": "Special-Radio",
+      "file": "de/special-radio.webp",
+      "original": "600x600 PNG",
+      "source": "https://assets.laut.fm/a32f99500d9bc3864c7b619152c8e6e9?t=_120x120"
     },
     {
       "id": "eecce95c-812d-4317-9f8b-f1e6fdc32c5a",
