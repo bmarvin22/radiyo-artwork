@@ -768,3 +768,208 @@ This folder grows in state batches. The app repository's `batches/` folder recor
 | NRW Paradiso | `nrw-paradiso.webp` | 192x192 PNG (upscaled) | https://www.paradiso.de/assets/favicons/apple-icon.png |
 | Radio Surfstaion | `radio-surfstaion.webp` | 1080x1080 PNG | https://radio-surfstation.com/assets/img/radio-surfstation-mic.png?v=0.1.65 |
 | Feierfreund | `feierfreund.webp` | 1024x1024 WEBP | https://images.feierfreund.de/files/2020-04/90s90s_logo_schwarz-auf-gruen_1000x1000.jpg?crop=4167%2C4167%2C0%2C0&rect=0%2C0%2C4167%2C4167&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| 0R - MUSIC FOR SLEEP \|\| Sleep, Relax, Calm, Meditation, Nature, Ambient, Soft Music, Piano, Deep Sleep, Peaceful, Chill, Background, Slow, Gentle, Instrumental | `0r-music-for-sleep-sleep-relax-calm.webp` | 2500x2500 PNG | https://i.ibb.co/whsdTsct/MUSIC-FOR-SLEEP.png |
+| Deutschlandfunk Nova \| DLF \| AAC 192k | `deutschlandfunk-nova-dlf-aac-192k.webp` | 3840x449 PNG | https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Deutschlandfunk_Nova_Logo_2017.svg/3840px-Deutschlandfunk_Nova_Logo_2017.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail |
+| FluxFM | `fluxfm.webp` | 192x192 PNG (upscaled) | https://www.fluxfm.de/assets/favicons/apple-icon.png |
+| 0R - NATURE RELAX \|\| Nature Sounds, Sleep, Relax, Calm, Forest, Ocean, Rain, Ambient, Meditation, Peaceful, Spa, Yoga, Gentle, Soothing, Background, Sleep | `0r-nature-relax-nature-sounds-sleep-relax.webp` | 2500x2500 PNG | https://i.ibb.co/NgtLbFs6/Nature-Relax-Sound.png |
+| Deutschlandfunk Nova \| DLF \| MP3 128k | `deutschlandfunk-nova-dlf-aac-192k.webp` | 3840x449 PNG | https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Deutschlandfunk_Nova_Logo_2017.svg/3840px-Deutschlandfunk_Nova_Logo_2017.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail |
+| Country 108 | `country-108.webp` | 128x128 PNG (upscaled) | https://www.country108.com/favicon.png.pagespeed.ce.tuEDsXNmeM.png |
+| - TOP 100 - DJ Charts - / - REMIX DEEJAY RADIO - CLUB RADIO - HOUSE - EDM - TECHHOUSE - TECHNO - DANCE - TOP100 - TOP40 - RNB - BLACKMUSIC - HIPHOP - URBAN - REGGEATON - MIXTAPE RADIO - RAVE MUSIC -  LIVE DEEJAY RADIO - LIVE EVENTS | `top-100-dj-charts-remix-deejay-radio.webp` | 1024x1024 JPEG | https://i.ibb.co/b7gfKT6/TOP-100-DJ-CHARTS-GPT.jpg |
+| Deutschlandfunk \| DLF \| AAC 48k | `deutschlandfunk-dlf-aac-48k.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/91/b8/51/91b8518e-c8ae-973b-9a85-1e9c5ee086d4/AppIcon-0-1x_U007emarketing-0-8-0-85-220-0.png/1024x1024bb.jpg |
+| ## CLUB CHARTS - TOP 100 CLUB CHARTS - DJ CHARTS - CLUBBING HITS - DANCE - TECHNO - RAVE - EDM - HOUSE - TECHHOUSE - REMIX - TRANCE - HARDSTYLE - MINIMAL - IBIZA - CHILLOUT - URBAN - HIP HOP - RNB - LATIN RADIO | `club-charts-top-100-club-charts-dj.webp` | 2500x2500 JPEG | https://i.ibb.co/1FNrZ5v/CLUB-CHARTS-2026.jpg |
+| Deutschlandfunk Kultur \| DLF \| AAC 192k | `deutschlandfunk-kultur-dlf-aac-192k.webp` | 3840x437 PNG | https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Deutschlandfunk_Kultur_Logo_2017.svg/3840px-Deutschlandfunk_Kultur_Logo_2017.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail |
+| Berliner Rundfunk 91.4 | `berliner-rundfunk-91-4.webp` | 1024x768 WEBP | https://images.berliner-rundfunk.de/files/2024-03/spree-river-with-rathausbrucke-in-berlin-2023-11-27-05-21-53-utc.jpg?crop=2667%2C2000%2Ccenter%2Cmiddle&h=&rect=center%2Cmiddle%2C2667%2C2000&w=800&width=1024 |
+| Radio Paloma | `radio-paloma.webp` | 512x512 PNG | https://www.radiopaloma.de/storage/thumbs/512x512/r:1720783851/wb743sceh3du5.png |
+| Deutschlandfunk \| DLF \| AAC 96k | `deutschlandfunk-dlf-aac-48k.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/91/b8/51/91b8518e-c8ae-973b-9a85-1e9c5ee086d4/AppIcon-0-1x_U007emarketing-0-8-0-85-220-0.png/1024x1024bb.jpg |
+| RBB 88.8 Radio Berlin | `rbb-88-8-radio-berlin.webp` | 708x398 PNG | https://www.rbb888.de/content/dam/rbb/rbb/logos/radio/rbb888.jpg.png/rendition=1920x1080.png/size=708x398.png |
+| 0R - SOFT HOUSE \|\| Chill, Lounge, Dance, Deep House, Smooth, Vocal, Party, Electronic, Club, Night, Beat, Melodic, Summer, Relax | `0r-soft-house-chill-lounge-dance-deep.webp` | 2500x2500 PNG | https://i.ibb.co/S7ZpK6VV/Soft-House.png |
+| 0R - MOZART - CLASSICAL \|\| Orchestra, Piano, Strings, Chamber, Symphony, Solo Instrument, Elegant, Melodic, Calm, Relaxing, Timeless, Instrumental, Soft, Meditative | `0r-mozart-classical-orchestra-piano-strings-chamber.webp` | 2500x2500 PNG | https://i.ibb.co/Z67qTCXr/Mozart-KL.png |
+| 0R - HOTEL LOUNGE \|\| Chill, Jazz, Smooth, Relax, Soft Music, Acoustic, Background, Dinner, Romantic, Evening, Calm, Cafe, Instrumental, Soft Pop | `0r-hotel-lounge-chill-jazz-smooth-relax.webp` | 2500x2500 PNG | https://i.ibb.co/GLkKPMc/Hotel-Lounge.png |
+| 98.8 Kiss FM | `98-8-kiss-fm.webp` | 1024x768 WEBP | https://images.kissfm.de/files/2025-09/kissfm_programm-show_homeofhiphoprnb-1.png?crop=1440%2C1080%2C240%2C0&h=&rect=240%2C0%2C1440%2C1080&w=800&width=1024 |
+| Ella Radio - Christmas Jazz | `ella-radio-christmas-jazz.webp` | 2500x2500 JPEG | https://cms.ella-radio.de/wp-content/uploads/2026/06/Ella-Christmas-Jazz_2500x2500.jpg |
+| Sunshine Live werbefrei | `sunshine-live-werbefrei.webp` | 1024x768 WEBP | https://images.sunshine-live.de/files/2022-01/ssl-fallback-webseite.png?crop=1440%2C1080%2C223%2C0&h=&rect=223%2C0%2C1440%2C1080&w=800&width=1024 |
+| 0R - PIANO CLASSICAL \|\| Klassik, Solopiano, Elegant, Relax, Calm, Instrumental, Melodic, Soft, Meditation, Romantic, Strings, Timeless, Background, Peaceful | `0r-piano-classical-klassik-solopiano-elegant-relax.webp` | 2500x2500 PNG | https://i.ibb.co/Tq7d6MMp/PIANO-only.png |
+| Deutschlandfunk \| DLF \| OPUS 64k | `deutschlandfunk-dlf-aac-48k.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/91/b8/51/91b8518e-c8ae-973b-9a85-1e9c5ee086d4/AppIcon-0-1x_U007emarketing-0-8-0-85-220-0.png/1024x1024bb.jpg |
+| 0R - BEACH CLUB LOUNGE \|\| Lounge, Chill, Deep House, Balearic, Summer, Relax, Tropical, Beach, Cafe, Cocktails, Smooth, Sunset, Downtempo, Background, Vibes | `0r-beach-club-lounge-lounge-chill-deep.webp` | 2500x2500 PNG | https://i.ibb.co/j9rLGNvn/Beach-club-lounge.png |
+| rbb INFOradio (mp3-low) | `rbb-inforadio-mp3-low.webp` | 192x192 PNG (upscaled) | https://www.inforadio.de/content/dam/rbb/rbb/logos/touch/inf-192.png |
+| Radio Energy Berlin | `radio-energy-berlin.webp` | 444x519 PNG | https://www.energy.de/themes/nrj_energy/assets/images/logo/ENERGY_Logo_OnDark.svg |
+| FluxFM - Techno Underground | `fluxfm.webp` | 192x192 PNG (upscaled) | https://www.fluxfm.de/assets/favicons/apple-icon.png |
+| Cashmere Radio | `cashmere-radio.webp` | 192x192 PNG (upscaled) | https://backstage.cashmereradio.com/wp-content/themes/cashmereradio/icons/android-icon-192x192.png |
+| Deutschlandfunk Kultur \| DLF \| OPUS 24k | `deutschlandfunk-kultur-dlf-aac-192k.webp` | 3840x437 PNG | https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Deutschlandfunk_Kultur_Logo_2017.svg/3840px-Deutschlandfunk_Kultur_Logo_2017.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail |
+| AnimeRadio.de | `animeradio-de.webp` | 512x512 PNG | https://www.animeradio.de/favicon.png |
+| Ella Radio - Late Night Jazz | `ella-radio-late-night-jazz.webp` | 1920x1920 JPEG | https://www.ella-radio.de/uplink/Ella_Late-Night-Jazz.jpg |
+| Deutschlandfunk Nova \| DLF \| OPUS 64k | `deutschlandfunk-nova-dlf-aac-192k.webp` | 3840x449 PNG | https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Deutschlandfunk_Nova_Logo_2017.svg/3840px-Deutschlandfunk_Nova_Logo_2017.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail |
+| RBB 88.8 | `rbb-88-8-radio-berlin.webp` | 708x398 PNG | https://www.rbb888.de/content/dam/rbb/rbb/logos/radio/rbb888.jpg.png/rendition=1920x1080.png/size=708x398.png |
+| # Mainstream Mornings & Party Nights - (Morning/Day: Mainstream, Top 40, Charts - Evening/Night: Party, House, Techno, DJ Mixes, Live DJs) | `mainstream-mornings-party-nights-morning-day-mainstrea.webp` | 1200x1200 JPEG | https://i.ibb.co/m0J7g21/main-mornin-party-night.jpg |
+| Ella Radio - Blues Rock | `ella-radio-blues-rock.webp` | 1920x1920 JPEG | https://www.ella-radio.de/uplink/Ella_Blues-Rock.jpg |
+| Ella Radio - Coffee Jazz | `ella-radio-coffee-jazz.webp` | 1920x1920 JPEG | https://www.ella-radio.de/uplink/Ella_Coffee-Jazz.jpg |
+| Deutschlandfunk Dokumente und Debatten \| DLF \| MP3 128k | `deutschlandfunk-dokumente-und-debatten-dlf-mp3-128k.webp` | 192x192 PNG (upscaled) | https://www.deutschlandradio.de/static/img/deutschlandradio/icons/favicon-192x192.png |
+| 98.2 Radio Paradiso | `98-2-radio-paradiso.webp` | 192x192 PNG (upscaled) | https://www.paradiso.de/assets/favicons/apple-icon.png |
+| Deutschlandfunk Kultur \| DLF \| AAC 96k | `deutschlandfunk-kultur-dlf-aac-192k.webp` | 3840x437 PNG | https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Deutschlandfunk_Kultur_Logo_2017.svg/3840px-Deutschlandfunk_Kultur_Logo_2017.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail |
+| Deutschlandfunk Dokumente und Debatten \| DLF \| AAC 192k | `deutschlandfunk-dokumente-und-debatten-dlf-mp3-128k.webp` | 192x192 PNG (upscaled) | https://www.deutschlandradio.de/static/img/deutschlandradio/icons/favicon-192x192.png |
+| 94,3 rs2 | `94-3-rs2.webp` | 512x512 PNG | https://upload.rs2.de/production/static/1796906264969/icons/icon_512.chA1FAr4zEw.png |
+| Berliner Rundfunk 91.4 - Ostrock & Pop | `berliner-rundfunk-91-4.webp` | 1024x768 WEBP | https://images.berliner-rundfunk.de/files/2024-03/spree-river-with-rathausbrucke-in-berlin-2023-11-27-05-21-53-utc.jpg?crop=2667%2C2000%2Ccenter%2Cmiddle&h=&rect=center%2Cmiddle%2C2667%2C2000&w=800&width=1024 |
+| Nostalgie Deutschland | `nostalgie-deutschland.webp` | 459x245 PNG | https://nostalgie-radio.de/themes/nrj_nostalgie/assets/images/logo/GER_LOGO_NOSTALGIE_CLAIM_DARK_BACKGROUND.svg |
+| Ella Radio - Swing & Big Band | `ella-radio-swing-big-band.webp` | 1920x1920 JPEG | https://www.ella-radio.de/uplink/Ella_Swing-Big-Band.jpg |
+| Flux Electronic Chillout | `flux-electronic-chillout.webp` | 192x192 PNG (upscaled) | https://www.fluxfm.de/assets/favicons/android-icon-192x192.png |
+| Ella Radio - Blues | `ella-radio-blues.webp` | 1920x1920 JPEG | https://www.ella-radio.de/uplink/Ella_Blues.jpg |
+| Deutschlandfunk Nova \| DLF \| AAC 96k | `deutschlandfunk-nova-dlf-aac-192k.webp` | 3840x449 PNG | https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Deutschlandfunk_Nova_Logo_2017.svg/3840px-Deutschlandfunk_Nova_Logo_2017.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail |
+| Radio Berlin 88,8 | `rbb-88-8-radio-berlin.webp` | 708x398 PNG | https://www.rbb888.de/content/dam/rbb/rbb/logos/radio/rbb888.jpg.png/rendition=1920x1080.png/size=708x398.png |
+| Deutsche Welle TV | `deutsche-welle-tv.webp` | 180x180 PNG (upscaled) | https://www.dw.com/images/icons/favicon-180x180.png |
+| Ella Radio - Cool Jazz | `ella-radio-cool-jazz.webp` | 1920x1920 JPEG | https://www.ella-radio.de/uplink/Ella_Cool-Jazz.jpg |
+| 98.8 Kiss FM Sextime | `98-8-kiss-fm.webp` | 1024x768 WEBP | https://images.kissfm.de/files/2025-09/kissfm_programm-show_homeofhiphoprnb-1.png?crop=1440%2C1080%2C240%2C0&h=&rect=240%2C0%2C1440%2C1080&w=800&width=1024 |
+| Kiss FM DeutschRap | `kiss-fm-deutschrap.webp` | 1024x768 WEBP | https://images.kissfm.de/files/2025-09/09-2025_kiss-stream-kombi-grafik-bestofdeutschrap.png?crop=1117%2C838%2C45%2C237&h=&rect=45%2C237%2C1117%2C838&w=800&width=1024 |
+| Ella Radio - Bossa | `ella-radio-bossa.webp` | 1920x1920 JPEG | https://www.ella-radio.de/uplink/Ella_Bossa.jpg |
+| Ella Radio - Classic Jazz | `ella-radio-classic-jazz.webp` | 1920x1920 JPEG | https://www.ella-radio.de/uplink/Ella_Classic-Jazz.jpg |
+| Ella Radio - Sinatra Style | `ella-radio-sinatra-style.webp` | 1920x1920 JPEG | https://www.ella-radio.de/uplink/Ella_Sinatra-Style.jpg |
+| WELT TV Live | `welt-tv-live.webp` | 1024x512 PNG | https://www.welt.de/assets/public/images/global/welt_brand.png |
+| FluxFM - SantaFlux | `fluxfm.webp` | 192x192 PNG (upscaled) | https://www.fluxfm.de/assets/favicons/apple-icon.png |
+| Pure FM | `pure-fm.webp` | 512x512 JPEG | https://pure-fm.de/wp-content/uploads/cropped-cover-logo-pu-106-8-scaled-1.jpg |
+| Ella Radio - Smooth Bossa Nova | `ella-radio-smooth-bossa-nova.webp` | 1920x1920 JPEG | https://www.ella-radio.de/uplink/Ella_Smooth-Bossa-Nova.jpg |
+| Jam FM - Black Label | `jam-fm-black-label.webp` | 120x120 PNG (upscaled) | https://www.dmhub.de/assets/icons/apple-touch-icon.png |
+| Ella Radio - Berlin Jazz | `ella-radio-berlin-jazz.webp` | 1920x1920 JPEG | https://www.ella-radio.de/uplink/Ella_Berlin-Jazz.jpg |
+| Deutschlandfunk Nova \| DLF \| OPUS 24k | `deutschlandfunk-nova-dlf-aac-192k.webp` | 3840x449 PNG | https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Deutschlandfunk_Nova_Logo_2017.svg/3840px-Deutschlandfunk_Nova_Logo_2017.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail |
+| Flux FM | `flux-electronic-chillout.webp` | 192x192 PNG (upscaled) | https://www.fluxfm.de/assets/favicons/android-icon-192x192.png |
+| Evosonic Radio | `evosonic-radio.webp` | 1024x1024 PNG | https://www.evosonic.de/wp-content/uploads/2021/08/favicon.png |
+| Kulturradio | `kulturradio.webp` | 1920x1080 JPEG | https://www.radiodrei.de/content/dam/rbb/rbb/rbb24/2026/2026_10/rbb-reporter/gen-z-protest-brandenburger-tor-berlin.jpg.jpg/img.jpg |
+| Deutschlandfunk Kultur \| DLF \| OPUS 64k | `deutschlandfunk-kultur-dlf-aac-192k.webp` | 3840x437 PNG | https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Deutschlandfunk_Kultur_Logo_2017.svg/3840px-Deutschlandfunk_Kultur_Logo_2017.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail |
+| Ella Radio - Soul | `ella-radio-soul.webp` | 2500x2500 JPEG | https://cms.ella-radio.de/wp-content/uploads/2026/06/Ella-Soul_2500x2500.jpg |
+| Ella Radio - Mellow Jazz | `ella-radio-mellow-jazz.webp` | 1920x1920 JPEG | https://www.ella-radio.de/uplink/Ella_Mellow-Jazz.jpg |
+| Ella Radio - Modern Vocal Jazz | `ella-radio-modern-vocal-jazz.webp` | 1920x1920 JPEG | https://www.ella-radio.de/uplink/Ella_Vocal-Jazz.jpg |
+| Ella Radio - Paris Café | `ella-radio-paris-cafe.webp` | 1920x1920 JPEG | https://www.ella-radio.de/uplink/Ella_Paris-Cafe.jpg |
+| MEGARADIOmix | `megaradiomix.webp` | 600x600 PNG | https://megaradiomix.de/wp-content/uploads/2022/03/Radiologo600_600.png |
+| Ella Radio - Saxophon Jazz | `ella-radio-saxophon-jazz.webp` | 1920x1920 JPEG | https://www.ella-radio.de/uplink/Ella_Saxophone-Jazz.jpg |
+| Ella Radio - Smooth Lounge | `ella-radio-smooth-lounge.webp` | 1920x1920 JPEG | https://www.ella-radio.de/uplink/Ella_Smooth-Lounge.jpg |
+| Ohrka Radio - Gute Musik und Hörspiele von Ohrka.de | `ohrka-radio-gute-musik-und-horspiele-von.webp` | 120x120 JPEG (upscaled) | https://assets.laut.fm/f0131b4118a6fa5af3d175ec4f30651f?t=_120x120 |
+| FluxFM (320) | `flux-electronic-chillout.webp` | 192x192 PNG (upscaled) | https://www.fluxfm.de/assets/favicons/android-icon-192x192.png |
+| Deutschlandfunk Dokumente und Debatten \| DLF \| AAC 96k | `deutschlandfunk-dokumente-und-debatten-dlf-mp3-128k.webp` | 192x192 PNG (upscaled) | https://www.deutschlandradio.de/static/img/deutschlandradio/icons/favicon-192x192.png |
+| Ella Radio - Bass Jazz | `ella-radio-bass-jazz.webp` | 1920x1920 JPEG | https://www.ella-radio.de/uplink/Ella_Bass-Jazz.jpg |
+| FluxFM - Radio Alternative (320) | `fluxfm.webp` | 192x192 PNG (upscaled) | https://www.fluxfm.de/assets/favicons/apple-icon.png |
+| Ella Radio - Modern Big Band | `ella-radio-modern-big-band.webp` | 1920x1920 JPEG | https://www.ella-radio.de/uplink/Ella_Modern-Big-Band.jpg |
+| FluxFM - Sound Of Berlin | `fluxfm.webp` | 192x192 PNG (upscaled) | https://www.fluxfm.de/assets/favicons/apple-icon.png |
+| Top20Club | `top20club.webp` | 225x225 JPEG (upscaled) | https://top20radio.tv/wp-content/uploads/chart-logo1.jpg |
+| FluxFM - ElektroFlux | `fluxfm.webp` | 192x192 PNG (upscaled) | https://www.fluxfm.de/assets/favicons/apple-icon.png |
+| FluxFM - Clubsandwich | `fluxfm.webp` | 192x192 PNG (upscaled) | https://www.fluxfm.de/assets/favicons/apple-icon.png |
+| Ella Radio - Piano Jazz | `ella-radio-piano-jazz.webp` | 1920x1920 JPEG | https://www.ella-radio.de/uplink/Ella_Piano-Jazz.jpg |
+| Star FM Maximum Rock \| Country Rock | `star-fm-maximum-rock-country-rock.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3f/44/1d/3f441d9c-2b36-8e95-0ac7-6b1ef0487490/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.jpg |
+| Deutschlandfunk Kultur \| DLF \| AAC 48k | `deutschlandfunk-kultur-dlf-aac-192k.webp` | 3840x437 PNG | https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Deutschlandfunk_Kultur_Logo_2017.svg/3840px-Deutschlandfunk_Kultur_Logo_2017.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail |
+| Radio Russkij Berlin | `radio-russkij-berlin.webp` | 1181x1181 PNG | https://radio-rb.de/wp-content/uploads/2026/09/logo_radio_golos_berlin_original.png |
+| Berliner Rundfunk - 100% deutsch | `berliner-rundfunk-91-4.webp` | 1024x768 WEBP | https://images.berliner-rundfunk.de/files/2024-03/spree-river-with-rathausbrucke-in-berlin-2023-11-27-05-21-53-utc.jpg?crop=2667%2C2000%2Ccenter%2Cmiddle&h=&rect=center%2Cmiddle%2C2667%2C2000&w=800&width=1024 |
+| I love the beach | `i-love-the-beach.webp` | 96x96 PNG (upscaled) | https://ilovemusic.de/favicon.png |
+| Ella Radio - Bebop | `ella-radio-bebop.webp` | 1920x1920 JPEG | https://www.ella-radio.de/uplink/Ella_Bebop.jpg |
+| Ella Radio - Latin Jazz | `ella-radio-latin-jazz.webp` | 1920x1920 JPEG | https://www.ella-radio.de/uplink/Ella_Latin-Jazz.jpg |
+| Ella Radio - Love Smooth Jazz | `ella-radio-love-smooth-jazz.webp` | 1920x1920 JPEG | https://www.ella-radio.de/uplink/Ella_Love-Smooth-Jazz.jpg |
+| Ella Radio - Mellow Piano Jazz | `ella-radio-mellow-piano-jazz.webp` | 1920x1920 JPEG | https://www.ella-radio.de/uplink/Ella_Mellow-Piano-Jazz.jpg |
+| FluxFM - Jazzradio Schwarzenstein | `fluxfm.webp` | 192x192 PNG (upscaled) | https://www.fluxfm.de/assets/favicons/apple-icon.png |
+| Deutschlandfunk Nova \| DLF \| AAC 48k | `deutschlandfunk-nova-dlf-aac-192k.webp` | 3840x449 PNG | https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Deutschlandfunk_Nova_Logo_2017.svg/3840px-Deutschlandfunk_Nova_Logo_2017.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail |
+| Deutschlandfunk Dokumente und Debatten \| DLF \| AAC 48k | `deutschlandfunk-dokumente-und-debatten-dlf-mp3-128k.webp` | 192x192 PNG (upscaled) | https://www.deutschlandradio.de/static/img/deutschlandradio/icons/favicon-192x192.png |
+| Ella Radio - Smooth Uptempo | `ella-radio-smooth-uptempo.webp` | 1920x1920 JPEG | https://www.ella-radio.de/uplink/Ella_Smooth-Uptempo.jpg |
+| FluxFM - FluxLounge | `fluxfm.webp` | 192x192 PNG (upscaled) | https://www.fluxfm.de/assets/favicons/apple-icon.png |
+| REPLAY NEWS - Deutsch | `replay-news-deutsch.webp` | 256x256 PNG | https://www.replaynews.net/favicon.ico |
+| Ella Radio - Afro Jazz | `ella-radio-afro-jazz.webp` | 1920x1920 JPEG | https://www.ella-radio.de/uplink/Ella_Afro-Jazz.jpg |
+| Ella Radio - Mellow Smooth Jazz | `ella-radio-mellow-smooth-jazz.webp` | 1920x1920 JPEG | https://www.ella-radio.de/uplink/Ella_Mellow-Smooth-Jazz.jpg |
+| Ella Radio - Smooth Vocals | `ella-radio-smooth-vocals.webp` | 1920x1920 JPEG | https://www.ella-radio.de/uplink/Ella_Smooth-Vocals.jpg |
+| Ella Radio - Vocal Legends | `ella-radio-vocal-legends.webp` | 1920x1920 JPEG | https://www.ella-radio.de/uplink/Ella_Vocal-Legends.jpg |
+| Berliner Rundfunk - Simone Panteleit Radio | `berliner-rundfunk-simone-panteleit-radio.webp` | 1100x619 WEBP | https://images.berliner-rundfunk.de/files/2026-06/brf_stream_simone_panteleit_radio-homepage_kombi_1.jpg?crop=1920%2C1080%2C-1%2C0&rect=-1%2C0%2C1920%2C1080&fit=crop&crop=faces&w=1100&h=619&dpr=1&width=1100&height=619&fm=webp |
+| Cashmere Radio Show | `cashmere-radio.webp` | 192x192 PNG (upscaled) | https://backstage.cashmereradio.com/wp-content/themes/cashmereradio/icons/android-icon-192x192.png |
+| Radio B2 - Roland Kaiser | `radio-b2-roland-kaiser.webp` | 1748x1240 PNG | https://radiob2.de/wp-content/uploads/2022/09/Logo_SchlagerRadio_mitClaimrot_1748x1240px.png |
+| 98.8 Kiss FM Urban Beats | `98-8-kiss-fm.webp` | 1024x768 WEBP | https://images.kissfm.de/files/2025-09/kissfm_programm-show_homeofhiphoprnb-1.png?crop=1440%2C1080%2C240%2C0&h=&rect=240%2C0%2C1440%2C1080&w=800&width=1024 |
+| Ella Radio - Cocktail Jazz | `ella-radio-cocktail-jazz.webp` | 1920x1920 JPEG | https://www.ella-radio.de/uplink/Ella_Cocktail-Jazz.jpg |
+| Ella Radio - Piano Trios | `ella-radio-piano-trios.webp` | 1920x1920 JPEG | https://www.ella-radio.de/uplink/Ella_Piano-Trios.jpg |
+| FluxFM 90s Radio | `fluxfm-90s-radio.webp` | 600x600 WEBP | https://fluxmusic.cdn.radiosphere.io/images/0855ed40-7c1e-4ea4-ad82-a52c4e93ed9e_1634204212.webp.90?type=medium&blocking=false |
+| Militärmusikradio | `militarmusikradio.webp` | 192x192 PNG (upscaled) | https://www.militaermusikradio.de/assets/favicons/android-icon-192x192.png |
+| DefJay | `defjay.webp` | 800x440 PNG | https://fility.com/wp-content/uploads/2020/07/defjay.png |
+| FluxFM - Indie Disco | `flux-electronic-chillout.webp` | 192x192 PNG (upscaled) | https://www.fluxfm.de/assets/favicons/android-icon-192x192.png |
+| NITRO.LAUT Radio | `nitro-laut-radio.webp` | 600x600 PNG | https://assets.radioplayer.org/276/2763374/600/600/mqamluta.png |
+| 98.8 Kiss FM German Beats | `98-8-kiss-fm.webp` | 1024x768 WEBP | https://images.kissfm.de/files/2025-09/kissfm_programm-show_homeofhiphoprnb-1.png?crop=1440%2C1080%2C240%2C0&h=&rect=240%2C0%2C1440%2C1080&w=800&width=1024 |
+| Ella Radio - Current Jazz | `ella-radio-current-jazz.webp` | 1920x1920 JPEG | https://www.ella-radio.de/uplink/Ella_Current-Jazz.jpg |
+| Ella Radio - Gypsy Jazz | `ella-radio-gypsy-jazz.webp` | 1920x1920 JPEG | https://www.ella-radio.de/uplink/Ella_Gypsy-Jazz.jpg |
+| Ella Radio - Hard Bop | `ella-radio-hard-bop.webp` | 1920x1920 JPEG | https://www.ella-radio.de/uplink/Ella_Hard-Bop.jpg |
+| Ella Radio - Livestream | `ella-radio-livestream.webp` | 1920x1920 JPEG | https://www.ella-radio.de/uplink/Ella_Livestream.jpg |
+| Flux - 80s Channel (320) | `flux-electronic-chillout.webp` | 192x192 PNG (upscaled) | https://www.fluxfm.de/assets/favicons/android-icon-192x192.png |
+| Ella Radio - Trumpet Jazz | `ella-radio-trumpet-jazz.webp` | 1920x1920 JPEG | https://www.ella-radio.de/uplink/Ella_Trumpet-Jazz.jpg |
+| Nostalgie Deutschland 90er | `nostalgie-deutschland.webp` | 459x245 PNG | https://nostalgie-radio.de/themes/nrj_nostalgie/assets/images/logo/GER_LOGO_NOSTALGIE_CLAIM_DARK_BACKGROUND.svg |
+| FluxFM - XJAZZ | `fluxfm.webp` | 192x192 PNG (upscaled) | https://www.fluxfm.de/assets/favicons/apple-icon.png |
+| Kulturradio (48 kbit/s) | `kulturradio.webp` | 1920x1080 JPEG | https://www.radiodrei.de/content/dam/rbb/rbb/rbb24/2026/2026_10/rbb-reporter/gen-z-protest-brandenburger-tor-berlin.jpg.jpg/img.jpg |
+| StarSat Radio | `starsat-radio.webp` | 512x512 JPEG | https://www.starsat.de/wp-content/uploads/2024/01/Favicon.jpg |
+| Atomicwave FM | `atomicwave-fm.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| 98.8 Kiss FM R'n'B | `98-8-kiss-fm.webp` | 1024x768 WEBP | https://images.kissfm.de/files/2025-09/kissfm_programm-show_homeofhiphoprnb-1.png?crop=1440%2C1080%2C240%2C0&h=&rect=240%2C0%2C1440%2C1080&w=800&width=1024 |
+| Müggelseewelle | `muggelseewelle.webp` | 781x781 PNG | https://mueggelseewelle.de/assets/logo.png |
+| Ella Radio - Smooth Jazz | `ella-radio-smooth-jazz.webp` | 1920x1920 JPEG | https://www.ella-radio.de/uplink/Ella_Smooth-Jazz.jpg |
+| Ella Radio - Timeless Classics | `ella-radio-timeless-classics.webp` | 1920x1920 JPEG | https://www.ella-radio.de/uplink/Ella_Timeless-Classics.jpg |
+| Ella Radio - Vibraphone Jazz | `ella-radio-vibraphone-jazz.webp` | 1920x1920 JPEG | https://www.ella-radio.de/uplink/Ella_Vibraphone-Jazz.jpg |
+| rockradio.de | `rockradio-de.webp` | 150x150 JPEG (upscaled) | https://rockradio.de/images/muggelogo.jpg |
+| Jump-Sun-Radio | `jump-sun-radio.webp` | 125x98 JPEG (upscaled) | https://topliste-web-php.de/plugins/topliste/vote_logo/vote.php?id=21&top=2&ist=55 |
+| Jack fm Berlin | `jack-fm-berlin.webp` | 800x800 PNG | https://i.postimg.cc/Gm8rmrBf/Jack-FM-Logo-black.png |
+| FluxFM - MetalFM | `fluxfm.webp` | 192x192 PNG (upscaled) | https://www.fluxfm.de/assets/favicons/apple-icon.png |
+| OldieStar (FM) | `oldiestar-fm.webp` | 2500x1680 PNG | https://oldiestar.de/oldiestar-logo-20260615.png |
+| THF | `thf.webp` | 256x256 PNG | https://thfradio.de/favicon.ico |
+| FLUX FM Dub Radio [128 kbps] | `fluxfm.webp` | 192x192 PNG (upscaled) | https://www.fluxfm.de/assets/favicons/apple-icon.png |
+| PINK RADIO BERLIN | `pink-radio-berlin.webp` | 120x120 PNG (upscaled) | https://www.radiojar.com/content/stations/ag1zfnJhZGlvamFyY29tcjILEgpBdXRoQ2xpZW50GICA8JO2ntgJDAsSDlN0YXRpb25Qcm9maWxlGICA8MOesMoKDKIBA2Rldg/image/?lu=Wed%20Jan%2018%2019:25:45%20UTC+0000%202023 |
+| FluxFM - 80s - Der  80er Channel | `fluxfm.webp` | 192x192 PNG (upscaled) | https://www.fluxfm.de/assets/favicons/apple-icon.png |
+| Ella Radio - Smooth Jazz 24/7 | `ella-radio-smooth-jazz-24-7.webp` | 1920x1920 JPEG | https://www.ella-radio.de/uplink/Ella_Smooth-Jazz-247.jpg |
+| Ella Radio - Straight-Ahead | `ella-radio-straight-ahead.webp` | 1920x1920 JPEG | https://www.ella-radio.de/uplink/Ella_Straight-Ahead.jpg |
+| FluxFM - Eclectic Electric | `fluxfm.webp` | 192x192 PNG (upscaled) | https://www.fluxfm.de/assets/favicons/apple-icon.png |
+| Radio B2 - Volksmusik | `radio-b2-roland-kaiser.webp` | 1748x1240 PNG | https://radiob2.de/wp-content/uploads/2022/09/Logo_SchlagerRadio_mitClaimrot_1748x1240px.png |
+| 94,3 rs2 80's | `94-3-rs2.webp` | 512x512 PNG | https://upload.rs2.de/production/static/1796906264969/icons/icon_512.chA1FAr4zEw.png |
+| Radio B2 - Ostschlager | `radio-b2-roland-kaiser.webp` | 1748x1240 PNG | https://radiob2.de/wp-content/uploads/2022/09/Logo_SchlagerRadio_mitClaimrot_1748x1240px.png |
+| FluxFM - New Yorker Instore Radio Germany | `fluxfm.webp` | 192x192 PNG (upscaled) | https://www.fluxfm.de/assets/favicons/apple-icon.png |
+| Seventies Berlin | `seventies-berlin.webp` | 512x512 PNG | https://seventiesberlin.de/wp-content/uploads/2026/04/cropped-Peace_symbol.svg_.png |
+| Radio B2 - Kultschlager | `radio-b2-roland-kaiser.webp` | 1748x1240 PNG | https://radiob2.de/wp-content/uploads/2022/09/Logo_SchlagerRadio_mitClaimrot_1748x1240px.png |
+| XJAZZ! - Movin' Grooves | `xjazz-movin-grooves.webp` | 600x600 WEBP | https://cdn.radiosphere.io/images/c49a69c4-57ae-4803-8aeb-a923ee72e9f6_1651063502.webp.90?type=medium |
+| FluxFM - Hippie Trippy Garden Pretty | `fluxfm.webp` | 192x192 PNG (upscaled) | https://www.fluxfm.de/assets/favicons/apple-icon.png |
+| Radio B2 - Schlagermixx | `radio-b2-roland-kaiser.webp` | 1748x1240 PNG | https://radiob2.de/wp-content/uploads/2022/09/Logo_SchlagerRadio_mitClaimrot_1748x1240px.png |
+| OldieStar (AM) | `oldiestar-fm.webp` | 2500x1680 PNG | https://oldiestar.de/oldiestar-logo-20260615.png |
+| Ella Radio - Till Brönner | `ella-radio-till-bronner.webp` | 2500x2500 JPEG | https://cms.ella-radio.de/wp-content/uploads/2026/06/Ella-Till-Bronner_2500x2500.jpg |
+| Star Fm From Hell | `star-fm-maximum-rock-country-rock.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3f/44/1d/3f441d9c-2b36-8e95-0ac7-6b1ef0487490/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.jpg |
+| Flux Radio Alternative (320) | `flux-electronic-chillout.webp` | 192x192 PNG (upscaled) | https://www.fluxfm.de/assets/favicons/android-icon-192x192.png |
+| ALEX Offener Kanal Berlin | `alex-offener-kanal-berlin.webp` | 512x512 PNG | https://assets.nexx.cloud/media/94/71/60/0ZR0UBLRA765L4/512.png |
+| FluxFM - Berlin Beach House Radio | `fluxfm.webp` | 192x192 PNG (upscaled) | https://www.fluxfm.de/assets/favicons/apple-icon.png |
+| Nightline Radio | `nightline-radio.webp` | 512x512 PNG | https://www.nightline-radio.de/static/images/appIcon.png |
+| Ella Radio - Jazz Hop | `ella-radio-jazz-hop.webp` | 1920x1920 JPEG | https://www.ella-radio.de/uplink/Ella_Jazz-Hop.jpg |
+| Ella Radio - Live Jazz | `ella-radio-live-jazz.webp` | 1920x1920 JPEG | https://www.ella-radio.de/uplink/Ella_Live-Jazz.jpg |
+| FluxFM - BoomFM Classics | `fluxfm.webp` | 192x192 PNG (upscaled) | https://www.fluxfm.de/assets/favicons/apple-icon.png |
+| Flux Kompensator (320) | `fluxfm.webp` | 192x192 PNG (upscaled) | https://www.fluxfm.de/assets/favicons/apple-icon.png |
+| knixx.fm - Dein Webradio | `knixx-fm-dein-webradio.webp` | 1843x1453 PNG | https://knixx.fm/media/picture/templates/knixx-fm/knixx.fm_LogoAndClaim_white_2023.svg |
+| FESTIVAL RADIO | `festival-radio.webp` | 600x600 WEBP | https://image.atsw.de/atsw/production/2025-04/festival-radio-600x600.jpg |
+| THF Radio | `thf-radio.webp` | 512x512 PNG | https://www.thfradio.space/icon-512.png |
+| Radio B2 - Helene Fischer | `radio-b2-roland-kaiser.webp` | 1748x1240 PNG | https://radiob2.de/wp-content/uploads/2022/09/Logo_SchlagerRadio_mitClaimrot_1748x1240px.png |
+| Jazz Voices | `flux-electronic-chillout.webp` | 192x192 PNG (upscaled) | https://www.fluxfm.de/assets/favicons/android-icon-192x192.png |
+| Yaraka Radio | `yaraka-radio.webp` | 3049x3049 PNG | https://www.yarakaradio.com/Logo_yaraka_radio_round.png |
+| JayHits Radio | `jayhits-radio.webp` | 696x696 PNG | https://jayhitsradio.com/app/uploads/2024/11/jayhitsradio_logo.png |
+| Flux AlternativeRadio | `flux-alternativeradio.webp` | 600x600 WEBP | https://fluxmusic.cdn.radiosphere.io/images/14fb0f08-6ee9-4ee8-bcb8-25dcefdcf449_1634204327.webp.90?type=medium&blocking=false |
+| FluxFM Finest [320] | `fluxfm-finest-320.webp` | 600x600 WEBP | https://fluxmusic.cdn.radiosphere.io/images/1976db8f-b33a-4818-89d3-56b18ed943d9_1705489207.webp.90?type=medium&blocking=false&labels=1:1 |
+| 94,3 rs2 90's | `94-3-rs2.webp` | 512x512 PNG | https://upload.rs2.de/production/static/1796906264969/icons/icon_512.chA1FAr4zEw.png |
+| PiRadio | `piradio.webp` | 2560x2560 JPEG | https://piradio.de/wp-content/uploads/2026/09/logo-radio-corax.jpg |
+| 90mil Radio | `90mil-radio.webp` | 144x144 PNG (upscaled) | https://radio.90mil.berlin/assets/icons/favicon.png |
+| FluxFM - neoFM | `fluxfm.webp` | 192x192 PNG (upscaled) | https://www.fluxfm.de/assets/favicons/apple-icon.png |
+| Radio B2 Berlin | `radio-b2-roland-kaiser.webp` | 1748x1240 PNG | https://radiob2.de/wp-content/uploads/2022/09/Logo_SchlagerRadio_mitClaimrot_1748x1240px.png |
+| Ella Radio - Fusion Lounge | `ella-radio-fusion-lounge.webp` | 1920x1920 JPEG | https://www.ella-radio.de/uplink/Ella_Fusion-Lounge.jpg |
+| FluxFM - FluxKompensator | `fluxfm.webp` | 192x192 PNG (upscaled) | https://www.fluxfm.de/assets/favicons/apple-icon.png |
+| FluxKompensator | `fluxfm.webp` | 192x192 PNG (upscaled) | https://www.fluxfm.de/assets/favicons/apple-icon.png |
+| Radio Infinity | `radio-infinity.webp` | 485x459 PNG | https://sternenwanderer.org/wp-content/uploads/2022/03/SWLogo_Star-1.png |
+| FluxFM - Studio 56 | `fluxfm.webp` | 192x192 PNG (upscaled) | https://www.fluxfm.de/assets/favicons/apple-icon.png |
+| FluxFM - Ohrspiel | `fluxfm.webp` | 192x192 PNG (upscaled) | https://www.fluxfm.de/assets/favicons/apple-icon.png |
+| FluxFm B-Funk | `flux-electronic-chillout.webp` | 192x192 PNG (upscaled) | https://www.fluxfm.de/assets/favicons/android-icon-192x192.png |
+| FluxFM - John Reed Radio | `fluxfm.webp` | 192x192 PNG (upscaled) | https://www.fluxfm.de/assets/favicons/apple-icon.png |
+| FluxFM - New Yorker Instore Radio Global | `fluxfm.webp` | 192x192 PNG (upscaled) | https://www.fluxfm.de/assets/favicons/apple-icon.png |
+| Radio Grammo | `radio-grammo.webp` | 250x250 WEBP (upscaled) | https://myonlineradio.de/public/uploads/radio_img/radio-grammo/play_250_250.webp |
+| Dial Radio | `dial-radio.webp` | 1146x1146 PNG | https://images.dialradio.live/dial_logo.png |
+| FluxFM - Alternative Radio (320) | `fluxfm.webp` | 192x192 PNG (upscaled) | https://www.fluxfm.de/assets/favicons/apple-icon.png |
+| knixx.fm | `knixx-fm-dein-webradio.webp` | 1843x1453 PNG | https://knixx.fm/media/picture/templates/knixx-fm/knixx.fm_LogoAndClaim_white_2023.svg |
+| FluxFM - Passport Approved | `fluxfm.webp` | 192x192 PNG (upscaled) | https://www.fluxfm.de/assets/favicons/apple-icon.png |
+| FluxFM - Die Wundersame Rapwoche mit Mauli und Staiger | `fluxfm.webp` | 192x192 PNG (upscaled) | https://www.fluxfm.de/assets/favicons/apple-icon.png |
+| FluxFM - XRadio – 90’s Channel | `fluxfm.webp` | 192x192 PNG (upscaled) | https://www.fluxfm.de/assets/favicons/apple-icon.png |
+| Radio Ón Berlin | `radio-on-berlin.webp` | 192x192 WEBP (upscaled) | https://i0.wp.com/www.radio-on-berlin.com/wp-content/uploads/2019/10/cropped-radio-on-blau-Kopie-copy.png?fit=192%2C192&ssl=1 |
+| Ella Radio - Dave Koz & Friends | `ella-radio-dave-koz-friends.webp` | 1920x1920 JPEG | https://www.ella-radio.de/uplink/Ella_Dave-Koz.jpg |
+| FluxFM - FluxForward | `flux-electronic-chillout.webp` | 192x192 PNG (upscaled) | https://www.fluxfm.de/assets/favicons/android-icon-192x192.png |
+| FluxFM - Kool Kids | `fluxfm.webp` | 192x192 PNG (upscaled) | https://www.fluxfm.de/assets/favicons/apple-icon.png |
+| FluxFM - Klubradio | `fluxfm.webp` | 192x192 PNG (upscaled) | https://www.fluxfm.de/assets/favicons/apple-icon.png |
+| Radio B2 - Deutschland | `radio-b2-roland-kaiser.webp` | 1748x1240 PNG | https://radiob2.de/wp-content/uploads/2022/09/Logo_SchlagerRadio_mitClaimrot_1748x1240px.png |
+| FluxFM - BoomFM | `fluxfm.webp` | 192x192 PNG (upscaled) | https://www.fluxfm.de/assets/favicons/apple-icon.png |
+| FluxFM - Moby’s Vegan Radio | `fluxfm.webp` | 192x192 PNG (upscaled) | https://www.fluxfm.de/assets/favicons/apple-icon.png |
+| Radio Dark Universe | `radio-dark-universe.webp` | 1000x1000 JPEG | https://www.the-dark-universe.de/images/logo_rdu.jpg |
+| Flux Hard Rock FM (320) | `flux-electronic-chillout.webp` | 192x192 PNG (upscaled) | https://www.fluxfm.de/assets/favicons/android-icon-192x192.png |
+| Radio Kartina | `radio-kartina.webp` | 1008x408 WEBP | https://radiokartina.online/wp-content/uploads/2024/09/radio_kartina_logoblack_orange.webp |
+| FluxFM - Ferienprogramm | `fluxfm.webp` | 192x192 PNG (upscaled) | https://www.fluxfm.de/assets/favicons/apple-icon.png |
+| radio B2 - MAXX FM | `radio-b2-maxx-fm.webp` | 512x512 PNG | https://www.ella-radio.de/favicon.png |
