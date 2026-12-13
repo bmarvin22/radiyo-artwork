@@ -1792,3 +1792,5 @@ This folder grows in state batches. The app repository's `batches/` folder recor
 | ROCKLAND 98.3 FM | `rockland-98-3-fm.webp` | 192x192 PNG (upscaled) | https://www.rockland.fm/android-icon-192x192.png |
 | SWR 4 BW | `swr-4-bw.webp` | 2048x2048 PNG | https://api.ardmediathek.de/image-service/images/urn:ard:image:f607d39888879ec7?w=2048 |
 | akiwiwa.radio | `akiwiwa-radio.webp` | 600x600 JPEG | https://akiwiwa.radio/akiwiwa_logo.jpg |
+| Mein Lieblingsradio | `mein-lieblingsradio.webp` | 300x113 PNG (upscaled) | https://www.meinlieblingsradio.de/mlr-logo.png |
+| N90 4.. BEAT | `n90-4-beat.webp` | 512x512 PNG | https://www.n904beat.de/storage/thumbs/512x512/r:1728554662/3fq0seq93uy43.png |
