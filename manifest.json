@@ -1,0 +1,382 @@
+{
+  "version": 1,
+  "name": "Radiyo station artwork",
+  "generated": "2026-12-13",
+  "tag": "art-v1",
+  "baseUrl": "https://cdn.jsdelivr.net/gh/bmarvin22/radiyo-artwork@art-v1/",
+  "countries": {
+    "rw": {
+      "name": "Rwanda",
+      "files": 34,
+      "stations": 35
+    },
+    "de": {
+      "name": "Germany",
+      "files": 37,
+      "stations": 40
+    }
+  },
+  "files": {
+    "rw/ahupa-visual-radio.webp": {
+      "bytes": 16616,
+      "sha256": "4233ee23e0a5f11df98eceb55e5c5b75334ef3613cbde317600dc934819d0ae8"
+    },
+    "rw/antenna-web-kigali.webp": {
+      "bytes": 25800,
+      "sha256": "282fecabe749af9161740deee6cc102e269f47e16295a640d1210874940e7baa"
+    },
+    "rw/bethel-radio.webp": {
+      "bytes": 16166,
+      "sha256": "fe905b3076faed00b5f64fa449211a46a73aea0ff60b0757c9b9181f8942b796"
+    },
+    "rw/bois-debene.webp": {
+      "bytes": 23632,
+      "sha256": "417e0c8cc138c02343cd7367c3bd634d1121a4c8eaf4d1e07562c2759abac03e"
+    },
+    "rw/capital-fm-kigali.webp": {
+      "bytes": 14732,
+      "sha256": "0a9712fb76cdff8569223e27700e82b9a536ad004976517521293eb27abc1bad"
+    },
+    "rw/city-radio.webp": {
+      "bytes": 25836,
+      "sha256": "1cf172fce355a2b5b7e3601a478ece98161e16421c0ea5fa7f352495cef78eb0"
+    },
+    "rw/cnm-station.webp": {
+      "bytes": 31184,
+      "sha256": "50e7e9d6499c090abdc7c055a4d0f08c38020624394192cea0dc7aea8970d188"
+    },
+    "rw/energy-radio.webp": {
+      "bytes": 25216,
+      "sha256": "77bd696bd3a25f5baf85b41714ca4ee3b7ed87b83c003d7e02e3caf7167029e5"
+    },
+    "rw/flash-fm.webp": {
+      "bytes": 23776,
+      "sha256": "b168a3ab10f590679ae6a3626ce14529b460d100dea5d9cd6c9408b9668b76ac"
+    },
+    "rw/ijwi-ry-ubugorozi.webp": {
+      "bytes": 30696,
+      "sha256": "5485b3e4507eae596dbd0647302161d381e482a163c549fed4d1aa31274672de"
+    },
+    "rw/isango-star.webp": {
+      "bytes": 25796,
+      "sha256": "eda06a0d939fb55a7a5b4d32a2d3d795be92c76989f7e6817529f9919ede834a"
+    },
+    "rw/kc-radio.webp": {
+      "bytes": 34868,
+      "sha256": "052cf9fe9ec2aec31f411c866d7c0488501fe31b8e1cd3095793ce969ece0b04"
+    },
+    "rw/kiss-fm.webp": {
+      "bytes": 19218,
+      "sha256": "ba4927216f82fb602d2b610b85263af2efaca2f5d70a22bfb425c70678b7788f"
+    },
+    "rw/kt-radio.webp": {
+      "bytes": 20504,
+      "sha256": "a04de9c0ddb1044c85fb1f11a83e9f9dd0b352b9d6e2288b5224bfcd4782d5c4"
+    },
+    "rw/magic-fm.webp": {
+      "bytes": 23212,
+      "sha256": "868e252153606a715854eca7dfca36a0ffb1033177157a0895b06b8cc5a3e0f1"
+    },
+    "rw/menya-fm.webp": {
+      "bytes": 21238,
+      "sha256": "33271dee70ef0ec83bb858804526ac8abd090c2266c19c4ce7486d54b5838752"
+    },
+    "rw/power-fm.webp": {
+      "bytes": 29414,
+      "sha256": "71e48fbc52dda390696c4c852fcb210878876dbd429ce9be013feb7cae2fc3cc"
+    },
+    "rw/radio-huye.webp": {
+      "bytes": 28244,
+      "sha256": "78391b59d4b35ca1d80b167b852852fccdcf1860d783edfc1562c13731eeca0a"
+    },
+    "rw/radio-inteko.webp": {
+      "bytes": 23352,
+      "sha256": "8b233ed6bdebe342cff6313799300a20da66d6a592ab3a84508ca528f47d92e6"
+    },
+    "rw/radio-maria-rwanda.webp": {
+      "bytes": 86228,
+      "sha256": "aaf8822b92b1ac29c8d68503f49c7e0c34cc3021f098d5c14cfd0b7420c5d24a"
+    },
+    "rw/radio-musanze.webp": {
+      "bytes": 25998,
+      "sha256": "ebf6448f2ca54b1edee37d507c4d76ae6951302f49c0843ac43d6293c57839b6"
+    },
+    "rw/radio-nyagatare.webp": {
+      "bytes": 30434,
+      "sha256": "dc59f218b7c999e420bb333b8f845ee604827b768e67a91b0ec0fd269fed07ff"
+    },
+    "rw/radio-o.webp": {
+      "bytes": 51398,
+      "sha256": "40d92561e2006d92f95018ddf5f414a6d93eeb9b1619020e7b87fba9b9ce0375"
+    },
+    "rw/radio-one-rwanda.webp": {
+      "bytes": 18872,
+      "sha256": "8ff502d8dc590fa47447ee17d6bb09160e2a41f511c4941d90c9124202093ada"
+    },
+    "rw/radio-rubavu.webp": {
+      "bytes": 28338,
+      "sha256": "00444f11a62e6606f5e9171d473c71ef4e91c2536938604dedbd61fa8abc02ab"
+    },
+    "rw/radio-rusizi.webp": {
+      "bytes": 26012,
+      "sha256": "461644b9af28944d5aa48f99730ed0deb685bd9683125716e38ecf8e632c8513"
+    },
+    "rw/radio-rwanda.webp": {
+      "bytes": 22406,
+      "sha256": "04125a1b9bac558ed59eb525c1a4627f9af87fd1e9fcec3d4f74ab31344b874a"
+    },
+    "rw/radio-salus.webp": {
+      "bytes": 26404,
+      "sha256": "b0c64c69d0a67ab370cb1a93291e81ba07c854860cdbc7eb30113322701e927d"
+    },
+    "rw/radio10.webp": {
+      "bytes": 15444,
+      "sha256": "1a1086d102c83341368db6ce61a8061f5dc93b05ee51ca0a4644183f4151ea91"
+    },
+    "rw/royal-fm.webp": {
+      "bytes": 16082,
+      "sha256": "8a29aeaedd7a79ba9b47579cddef4eeea9edf45c698c9d6c483dafb1f40a1641"
+    },
+    "rw/sda-radio.webp": {
+      "bytes": 26816,
+      "sha256": "3ec65df8cae182082a7e3b7381598b3eae659b24dea8caa0328c7bb81c18bae5"
+    },
+    "rw/umwezi-radio.webp": {
+      "bytes": 16740,
+      "sha256": "94805ba0e39b1ae6d3d667c7a87591a2817f43362bb92ce4eeeba6d2739b010e"
+    },
+    "rw/urban-radio.webp": {
+      "bytes": 20994,
+      "sha256": "54770cbaca88271613938c2813e49f894c23487476377377236db06c9143a33e"
+    },
+    "rw/voice-fm.webp": {
+      "bytes": 23534,
+      "sha256": "cd62e64c4869d8c598579c68b65949d9fa2f0e0886b254319eb04acb93c1863f"
+    },
+    "de/0-n-christmas-on-radio.webp": {
+      "bytes": 34576,
+      "sha256": "8dd60fa5c3f255c216b22ded070730fcf588f1a0233e432931631d5043fca844"
+    },
+    "de/1live.webp": {
+      "bytes": 10692,
+      "sha256": "ea73519387994b70010de4887e114d04e160b681bbbca6065ab023303de47b40"
+    },
+    "de/80s80s-radio.webp": {
+      "bytes": 66986,
+      "sha256": "2497ddd6765996cf492a8eaa98f065e2476829188463a2afea64894a60af6ad2"
+    },
+    "de/90s90s-hiphop-rap.webp": {
+      "bytes": 66760,
+      "sha256": "90be864a5530661f667ba38217cd5e842611234e26183f23097064a89d5d296d"
+    },
+    "de/90s90s-hits.webp": {
+      "bytes": 29112,
+      "sha256": "503fd2dad9ddc8805f632798a218cff52d4509fe08ed140500afeab0a966a439"
+    },
+    "de/absolut-relax.webp": {
+      "bytes": 13106,
+      "sha256": "9849f22f408e497866fe9a5b669771b58495f3dfe6ab9502ff62fda15e8ef036"
+    },
+    "de/aktuelle-hits-24h-non-stop-music-dance.webp": {
+      "bytes": 29266,
+      "sha256": "b69b1e83ddfab1fc6e7cf07b76021486d79a0b0c63c128e57b33306d4f2af62b"
+    },
+    "de/antenne-bayern.webp": {
+      "bytes": 44554,
+      "sha256": "917cb301ce3eb36eacabde0ce6cc3bffa9ec29d402093a23e794374902e8586c"
+    },
+    "de/bayern-1-oberbayern.webp": {
+      "bytes": 12728,
+      "sha256": "b6440a50ee922b01c3b9fc17becc536d95190188df199796ef8ee3eb3a547e80"
+    },
+    "de/bayern-2.webp": {
+      "bytes": 16328,
+      "sha256": "98789aa66d9c107d93fff1fd74ae08459d11af3c0585cc753a17f0f096f334f4"
+    },
+    "de/bayern-3.webp": {
+      "bytes": 13252,
+      "sha256": "d790479595dc6bc540bbaa83822b7caff204071174ec43647fde526358e7e241"
+    },
+    "de/best-of-rock-fm-alternative-rock.webp": {
+      "bytes": 16732,
+      "sha256": "cfe8497da7e989ff4d88b3cf7d9c3cf94d545c03bcdc0c93548acd5ba2b1a359"
+    },
+    "de/br24.webp": {
+      "bytes": 16750,
+      "sha256": "110e9deb3a7b49958bd2a4d0220645f3626acf3e24962eacfc4d8102f5fef083"
+    },
+    "de/club-charts-top-100-immer-aktuell-dj.webp": {
+      "bytes": 24350,
+      "sha256": "b2585e5a3be1494f580d22eed2a2ebb794a485b72592634424d39332a87b29b2"
+    },
+    "de/deejay-remixe-your-radio-for-finest-house.webp": {
+      "bytes": 39346,
+      "sha256": "2b8f5024b517b98ec6d6c6a574e811cf6acafba1e95db1de93337b8224fa908d"
+    },
+    "de/deutschlandfunk-dlf-mp3-128k.webp": {
+      "bytes": 2722,
+      "sha256": "3c379255a72fc8a2b88b3d0b79b5d567b47087eb159976cd757e2f2f9ddea9b0"
+    },
+    "de/deutschlandfunk-kultur-dlf-mp3-128k.webp": {
+      "bytes": 16368,
+      "sha256": "06d3f14b5fd4a2f079c90b18e5961e1c30c55b8504c1f4eeb569cb4c57f85c53"
+    },
+    "de/dj-club-charts-club-classics-festival-hits.webp": {
+      "bytes": 99688,
+      "sha256": "7941db177ebe3caa1de023ef2e2fc8425c0d31d4e2862f6ea6a2d2aaee62d8f4"
+    },
+    "de/hit-radio-ffh.webp": {
+      "bytes": 30390,
+      "sha256": "e82d82ca63b06f61d566e22060b60de2385c03c86c87b3f151b2c539d4b6df15"
+    },
+    "de/ibiza-chillout-lounge-ambient-deep-house-balearic.webp": {
+      "bytes": 35632,
+      "sha256": "60e3ef9fbd50075b0578b0d4b5ec0d12ef189dfb47fef4a078c71e0338115999"
+    },
+    "de/klassik-radio-live.webp": {
+      "bytes": 4274,
+      "sha256": "0399afc08f030cd6df721bf45b2f6571e95d230370c3ec212ede5a255585f324"
+    },
+    "de/mangoradio.webp": {
+      "bytes": 30186,
+      "sha256": "a0700e8830e56070b0e7ee679f53b1ca75f8f7245e90b0ef34efbbbd63622bb7"
+    },
+    "de/ndr-2.webp": {
+      "bytes": 17086,
+      "sha256": "3f79f0d97cbf5ab21074bb44dcefe5918139a067ed23753950cf65366533216d"
+    },
+    "de/neuerscheinungen-radio-charts-dj-charts-club-charts.webp": {
+      "bytes": 27556,
+      "sha256": "e4e7af0e27ce02ee52cd97781c9e2a7aa3d8c3c486756c421b74f233476a25e6"
+    },
+    "de/nius.webp": {
+      "bytes": 26066,
+      "sha256": "e09ea4b83fbb366356c7c95347857dc830791a52af499f1b5fc7bdc3d994eed3"
+    },
+    "de/oldie-antenne.webp": {
+      "bytes": 72240,
+      "sha256": "fdf539b1a5ff1f66040336d651535065adbf9949a19b2cab9106ee2d0e2b0861"
+    },
+    "de/radio-eins.webp": {
+      "bytes": 15970,
+      "sha256": "b989d065bafa54b0a775e8b64a90cf39a15f87889a2c182cf7bf4b260738828e"
+    },
+    "de/rock-antenne-classic-perlen.webp": {
+      "bytes": 31892,
+      "sha256": "e25047c5eaaaf41d5ff8fc35add3cd1f39ce35f6e5f16d53b987df83e25b708f"
+    },
+    "de/sunshine-live.webp": {
+      "bytes": 19798,
+      "sha256": "30b08561033f849fb48104bd19475ee946aefe437ab9b6d3160d34aa55a43d2f"
+    },
+    "de/swr3.webp": {
+      "bytes": 19752,
+      "sha256": "03e5809aba16cf392b821d581aac3d93313bd6b6108abb959450b7a67358c025"
+    },
+    "de/technobase-fm.webp": {
+      "bytes": 177826,
+      "sha256": "dfbc4ff941f72e8078c560f406cacfb615f7f1487f97fa14a31c451dccedc02d"
+    },
+    "de/top-100-charts-dj-mixes-pop-rock.webp": {
+      "bytes": 21200,
+      "sha256": "7fbbbe553d91418c4a1d18b75eb8a759c81cc4899d991e569d98ed398e799aab"
+    },
+    "de/top-100-dj-charts-dj-remix-charts.webp": {
+      "bytes": 38024,
+      "sha256": "414ddd41200fe6a258a4c0ca4a68630875fd0773b2bdc86f27f90e4b810a7fc5"
+    },
+    "de/trancebase-fm-aac-hd-256k.webp": {
+      "bytes": 11488,
+      "sha256": "1acf72b17d810ca827304fe2c97021c00f8fd7239ed8b90c0710ee547b67bc50"
+    },
+    "de/wdr-2-rheinland.webp": {
+      "bytes": 20766,
+      "sha256": "6d97bd2e255fdc35b48c35e6070a4aa614d0574a05f07679e73ac58c77d76415"
+    },
+    "de/wdr-5.webp": {
+      "bytes": 21798,
+      "sha256": "3f332309743f575dc27eff536ee92fead8ab83b11e7a65327b083a9a07b4b7d9"
+    },
+    "de/wdr4.webp": {
+      "bytes": 18688,
+      "sha256": "4db3b757ddaa830684783c8a4eaca158d3f74d288b6c515607c3de1d4c9d6790"
+    }
+  },
+  "stations": {
+    "curated:rw-radio-rwanda": "rw/radio-rwanda.webp",
+    "curated:rw-radio-maria-rwanda": "rw/radio-maria-rwanda.webp",
+    "curated:rw-magic-fm": "rw/magic-fm.webp",
+    "curated:rw-radio10": "rw/radio10.webp",
+    "curated:rw-ijwi-ry-ubugorozi": "rw/ijwi-ry-ubugorozi.webp",
+    "curated:rw-92-8-radio-o": "rw/radio-o.webp",
+    "curated:rw-103-5-capital-fm-kigali": "rw/capital-fm-kigali.webp",
+    "curated:rw-ahupa-visual-radio": "rw/ahupa-visual-radio.webp",
+    "curated:rw-sda-radio-station": "rw/sda-radio.webp",
+    "curated:rw-menya-fm": "rw/menya-fm.webp",
+    "curated:rw-radio-rwanda-inteko": "rw/radio-inteko.webp",
+    "curated:rw-radio-huye": "rw/radio-huye.webp",
+    "curated:rw-radio-musanze": "rw/radio-musanze.webp",
+    "curated:rw-radio-nyagatare": "rw/radio-nyagatare.webp",
+    "curated:rw-radio-rubavu": "rw/radio-rubavu.webp",
+    "curated:rw-radio-rusizi": "rw/radio-rusizi.webp",
+    "curated:rw-radio-salus": "rw/radio-salus.webp",
+    "curated:rw-kt-radio": "rw/kt-radio.webp",
+    "curated:rw-radio-one-rwanda": "rw/radio-one-rwanda.webp",
+    "curated:rw-flash-fm": "rw/flash-fm.webp",
+    "curated:rw-isango-star": "rw/isango-star.webp",
+    "curated:rw-104-1-power-fm": "rw/power-fm.webp",
+    "curated:rw-umwezi-radio-95-3-fm": "rw/umwezi-radio.webp",
+    "curated:rw-94-3-royal-fm": "rw/royal-fm.webp",
+    "curated:rw-urban-radio-106-7-fm": "rw/urban-radio.webp",
+    "curated:rw-voice-fm-94-5": "rw/voice-fm.webp",
+    "curated:rw-city-radio-88-3": "rw/city-radio.webp",
+    "37c113d8-52c3-4988-95d2-196943bfaa82": "rw/kiss-fm.webp",
+    "e21f6651-f2e0-4fe6-8e45-2cf63b7e5c96": "rw/magic-fm.webp",
+    "ed2397aa-277d-42cb-97eb-a59a9ec7ad39": "rw/energy-radio.webp",
+    "a6c81598-ee77-4a29-9a9f-d84957611136": "rw/kc-radio.webp",
+    "13f26139-b4eb-44b6-8296-dbf973b8ab8e": "rw/antenna-web-kigali.webp",
+    "0267fe10-446d-487c-9f73-9e33f3ddf21a": "rw/cnm-station.webp",
+    "3dbbd60d-8564-4a71-96a5-d9fbabdbf6e3": "rw/bethel-radio.webp",
+    "2d0750de-5042-4efe-b1f6-6b276def8532": "rw/bois-debene.webp",
+    "78012206-1aa1-11e9-a80b-52543be04c81": "de/mangoradio.webp",
+    "240d28b9-7858-48d2-a816-9cf8e1875fe8": "de/swr3.webp",
+    "1b762b21-2ec6-412a-a231-fa34a96f4f99": "de/80s80s-radio.webp",
+    "1c3e8be2-5b14-4933-bad3-87cbc227cba4": "de/deutschlandfunk-dlf-mp3-128k.webp",
+    "0de82079-04e7-407b-b616-e0726eba5244": "de/bayern-3.webp",
+    "5bc44bcd-7481-40e1-b503-bb92b936f4cf": "de/top-100-dj-charts-dj-remix-charts.webp",
+    "b2cbd1fd-275d-432a-8b20-37dcb3572315": "de/1live.webp",
+    "960553a5-0601-11e8-ae97-52543be04c81": "de/radio-eins.webp",
+    "9637a1b2-0601-11e8-ae97-52543be04c81": "de/90s90s-hits.webp",
+    "717e3749-b9e8-4497-bd6a-61ccec935922": "de/deutschlandfunk-dlf-mp3-128k.webp",
+    "85c799b3-d91f-4f60-b91a-723e4a04acf5": "de/90s90s-hiphop-rap.webp",
+    "d271b4e8-a298-4862-9f4b-025c110cedd9": "de/ibiza-chillout-lounge-ambient-deep-house-balearic.webp",
+    "87906f1e-5f82-4b86-9865-69e8eab8a69a": "de/oldie-antenne.webp",
+    "be26f3f5-1ee1-4661-a3de-4544fc29e833": "de/deejay-remixe-your-radio-for-finest-house.webp",
+    "787eda99-1532-4ee0-b14e-fdb88ec71530": "de/br24.webp",
+    "44ee797f-b7c4-4f94-8853-ce9a9c8731ed": "de/wdr4.webp",
+    "3d9dcff7-8fd2-4eda-9d77-cfe259c62a70": "de/dj-club-charts-club-classics-festival-hits.webp",
+    "960d063e-0601-11e8-ae97-52543be04c81": "de/sunshine-live.webp",
+    "5a6946a2-f02f-4fd1-a16b-558c90150041": "de/deutschlandfunk-dlf-mp3-128k.webp",
+    "ae209b3a-d20a-48f2-b303-22d68e385bf4": "de/absolut-relax.webp",
+    "215ea027-4fe8-4a4c-9f29-71ab4a659630": "de/club-charts-top-100-immer-aktuell-dj.webp",
+    "10f16cf6-bc45-4b67-8f17-9758f249a61a": "de/deutschlandfunk-kultur-dlf-mp3-128k.webp",
+    "9605ec6a-0601-11e8-ae97-52543be04c81": "de/wdr-2-rheinland.webp",
+    "d45dff01-bb08-4703-992d-a679a0ba0b05": "de/antenne-bayern.webp",
+    "53a94da3-c8e9-4754-95d8-979b8c5bd7a3": "de/wdr-5.webp",
+    "d06dd5cb-97f4-48f6-8146-ec89e7b94cc0": "de/top-100-charts-dj-mixes-pop-rock.webp",
+    "664e0f96-cdaa-4aa2-a362-1543e2dd2c36": "de/nius.webp",
+    "9e3b0f8e-95d3-11e9-a605-52543be04c81": "de/ndr-2.webp",
+    "96056147-0601-11e8-ae97-52543be04c81": "de/hit-radio-ffh.webp",
+    "960c3f9b-0601-11e8-ae97-52543be04c81": "de/rock-antenne-classic-perlen.webp",
+    "7a49c017-1391-4e18-a4d8-a9bab58516e6": "de/bayern-1-oberbayern.webp",
+    "9627c2e6-0601-11e8-ae97-52543be04c81": "de/sunshine-live.webp",
+    "e94afa1a-0f96-4a57-8b97-112bb5cd348d": "de/aktuelle-hits-24h-non-stop-music-dance.webp",
+    "342a0e53-ab9b-11e9-88f4-52543be04c81": "de/trancebase-fm-aac-hd-256k.webp",
+    "171a0ff8-f186-11e8-a471-52543be04c81": "de/0-n-christmas-on-radio.webp",
+    "ca2d0aa2-6fc8-4761-beb6-ce692a4a9bf5": "de/best-of-rock-fm-alternative-rock.webp",
+    "f1174669-b7ad-4668-8369-db995e6ecc8d": "de/neuerscheinungen-radio-charts-dj-charts-club-charts.webp",
+    "1f3700b5-4875-4bdf-986d-1dcaa4e8dfbe": "de/bayern-2.webp",
+    "ffd351fe-219e-4c6e-b14f-9c2e02fbe45e": "de/klassik-radio-live.webp",
+    "6058ff93-ee55-407e-9221-c6ad07fd2531": "de/technobase-fm.webp"
+  }
+}
