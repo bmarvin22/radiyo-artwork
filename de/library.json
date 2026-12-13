@@ -2546,6 +2546,48 @@
       "source": "https://www.antenne-bethel.de/wp-content/uploads/2020/11/ablogo.png"
     },
     {
+      "id": "96063808-0601-11e8-ae97-52543be04c81",
+      "name": "Antenne Brandenburg",
+      "file": "de/antenne-brandenburg.webp",
+      "original": "192x192 PNG (upscaled)",
+      "source": "https://www.antennebrandenburg.de/content/dam/rbb/rbb/logos/touch/ant-192.png"
+    },
+    {
+      "id": "d57332f1-550a-441b-99c1-4db187e90154",
+      "name": "Antenne Brandenburg Frankfurt Oder (AAC)",
+      "file": "de/antenne-brandenburg.webp",
+      "original": "192x192 PNG (upscaled)",
+      "source": "https://www.antennebrandenburg.de/content/dam/rbb/rbb/logos/touch/ant-192.png"
+    },
+    {
+      "id": "e8bb5547-8f4c-4e19-abf4-986e758847f0",
+      "name": "Antenne Brandenburg Studio Cottbus",
+      "file": "de/antenne-brandenburg.webp",
+      "original": "192x192 PNG (upscaled)",
+      "source": "https://www.antennebrandenburg.de/content/dam/rbb/rbb/logos/touch/ant-192.png"
+    },
+    {
+      "id": "4fc51dbc-163a-43ee-9db4-c2477bf48743",
+      "name": "Antenne Brandenburg Studio Frankfurt",
+      "file": "de/antenne-brandenburg.webp",
+      "original": "192x192 PNG (upscaled)",
+      "source": "https://www.antennebrandenburg.de/content/dam/rbb/rbb/logos/touch/ant-192.png"
+    },
+    {
+      "id": "122279de-70fa-43bb-8f06-f4a931adb92e",
+      "name": "Antenne Brandenburg Studio Perleberg",
+      "file": "de/antenne-brandenburg.webp",
+      "original": "192x192 PNG (upscaled)",
+      "source": "https://www.antennebrandenburg.de/content/dam/rbb/rbb/logos/touch/ant-192.png"
+    },
+    {
+      "id": "6f4d75d5-dc7c-4969-b22b-6cdb7e28bb1e",
+      "name": "Antenne Brandenburg Studio Prenzlau",
+      "file": "de/antenne-brandenburg.webp",
+      "original": "192x192 PNG (upscaled)",
+      "source": "https://www.antennebrandenburg.de/content/dam/rbb/rbb/logos/touch/ant-192.png"
+    },
+    {
       "id": "304c559f-c65e-4fc5-9484-1b62aa44a5c3",
       "name": "Antenne Idar-Oberstein",
       "file": "de/antenne-idar-oberstein.webp",
@@ -3076,6 +3118,13 @@
       "file": "de/bayernwelle-sudost.webp",
       "original": "512x512 PNG",
       "source": "https://www.bayernwelle.de/storage/thumbs/512x512/r:1738086062/ptu4kkjol56nc.png"
+    },
+    {
+      "id": "5548207d-1c45-4a90-a94d-22fcc1ddb70d",
+      "name": "BB Radio Live",
+      "file": "de/bb-radio-live.webp",
+      "original": "955x955 PNG",
+      "source": "https://www.bbradio.de/images/favicon.png"
     },
     {
       "id": "0ee62f57-3ac2-464a-8c0e-932c2c9d73d3",
@@ -5192,6 +5241,20 @@
       "source": "https://www.fireradio.fm/apple-touch-icon.png"
     },
     {
+      "id": "69655e53-e918-4f19-bfa3-63a12e203f17",
+      "name": "Flämingradio",
+      "file": "de/flamingradio.webp",
+      "original": "512x512 PNG",
+      "source": "https://flaemingradio.de/wp-content/uploads/2025/07/cropped-Jul-8-2025-01_54_20-PM-Photoroom-1.png"
+    },
+    {
+      "id": "4ef5ab01-07a1-425b-af59-89a58b06a3ac",
+      "name": "Flämingradio",
+      "file": "de/flamingradio.webp",
+      "original": "512x512 PNG",
+      "source": "https://flaemingradio.de/wp-content/uploads/2025/07/cropped-Jul-8-2025-01_54_20-PM-Photoroom-1.png"
+    },
+    {
       "id": "7c1638b7-1452-4690-b0b9-cba97fc78d08",
       "name": "Flashbass.fm",
       "file": "de/flashbass-fm.webp",
@@ -5899,6 +5962,13 @@
       "source": "https://www.fluxfm.de/assets/favicons/apple-icon.png"
     },
     {
+      "id": "c09c7fe5-b1b4-4fda-be49-d33062bcee53",
+      "name": "Freie Radios Berlin Brandenburg - fr-bb.org",
+      "file": "de/freie-radios-berlin-brandenburg-fr-bb-org.webp",
+      "original": "1000x1000 JPEG",
+      "source": "https://fr-bb.org/wp-content/uploads/2025/02/logo-bfr.jpg"
+    },
+    {
       "id": "4e3c3bc3-7d48-4a20-84cc-509d3e2cea14",
       "name": "Freies Radio FRATZ - Flensburg",
       "file": "de/freies-radio-fratz-flensburg.webp",
@@ -5960,6 +6030,13 @@
       "file": "de/freies-sender-kombinat-hamburg.webp",
       "original": "130x130 PNG",
       "source": "https://www.fsk-hh.org/favicon.ico"
+    },
+    {
+      "id": "960c1970-0601-11e8-ae97-52543be04c81",
+      "name": "Fritz",
+      "file": "de/fritz.webp",
+      "original": "192x192 PNG (upscaled)",
+      "source": "https://www.fritz.de/content/dam/rbb/rbb/logos/touch/fritz-192.png"
     },
     {
       "id": "c7b1f416-3725-4eb1-85a9-c39d936cb52d",
@@ -9021,6 +9098,13 @@
       "source": "https://www.rbb888.de/content/dam/rbb/rbb/logos/radio/rbb888.jpg.png/rendition=1920x1080.png/size=708x398.png"
     },
     {
+      "id": "8b8ad782-1307-45a1-b432-1b3e612bcbe3",
+      "name": "Radio BHeins",
+      "file": "de/radio-bheins.webp",
+      "original": "1465x1500 PNG",
+      "source": "https://bheins.de/wp-content/uploads/2022/12/pirschheide_medienpartner_logo.png"
+    },
+    {
       "id": "960e1567-0601-11e8-ae97-52543be04c81",
       "name": "Radio Bielefeld",
       "file": "de/radio-bielefeld.webp",
@@ -9285,6 +9369,13 @@
       "file": "de/radio-corax-halle-256kbps.webp",
       "original": "800x789 GIF",
       "source": "https://ffk.radiocorax.de/wp-content/uploads/2026/05/FFK-Logo_unterzeilenCX.gif"
+    },
+    {
+      "id": "536844d1-4533-42d6-b8d0-d7bdef60eb26",
+      "name": "Radio Cottbus",
+      "file": "de/radio-cottbus.webp",
+      "original": "1280x1280 WEBP",
+      "source": "https://www.radiocottbus.de/s/wp-content/uploads/2022/09/Logos-Kunden-1-1.png"
     },
     {
       "id": "1c7dce34-506b-4410-bada-2d9d702ef60f",
@@ -10344,6 +10435,20 @@
       "source": "https://www.radio-plassenburg.de/storage/thumbs/512x512/r:1687334363/9130128.png"
     },
     {
+      "id": "95bc8ead-c109-4e7c-9f91-8490c28b6ef8",
+      "name": "Radio Potsdam",
+      "file": "de/radio-potsdam.webp",
+      "original": "1024x1024 WEBP",
+      "source": "https://radio-potsdam.de/wp-content/uploads/2026/11/einzelfallhilfe-manufaktur-logo.png"
+    },
+    {
+      "id": "77627ef6-4b13-46b5-913f-79d6e2e9de10",
+      "name": "Radio Potsdam",
+      "file": "de/radio-potsdam.webp",
+      "original": "1024x1024 WEBP",
+      "source": "https://radio-potsdam.de/wp-content/uploads/2026/11/einzelfallhilfe-manufaktur-logo.png"
+    },
+    {
       "id": "865e27a9-df05-45c2-b4e2-7c53872ecebb",
       "name": "Radio Primaton",
       "file": "de/radio-gong-wurzburg.webp",
@@ -11191,6 +11296,27 @@
       "source": "https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/01b1-15-28.png"
     },
     {
+      "id": "7a95fe84-b5db-48f7-903d-5f742a550207",
+      "name": "Radio SKW MP3",
+      "file": "de/radio-skw-mp3.webp",
+      "original": "512x512 PNG",
+      "source": "https://www.radioskw.de/wp-content/uploads/2023/02/cropped-favicon.png"
+    },
+    {
+      "id": "a3fc1e2a-6063-484e-b0d6-89e7077fe5cc",
+      "name": "RAdio Slubfurt",
+      "file": "de/radio-slubfurt.webp",
+      "original": "512x512 PNG",
+      "source": "https://radioslubfurt.de/wp-content/uploads/2020/11/cropped-RSF-Quadrat-Zweizeilig-Klein-MQ.png"
+    },
+    {
+      "id": "8005c0e4-1f1c-11e8-a334-52543be04c81",
+      "name": "Radio Słubfurt",
+      "file": "de/radio-slubfurt.webp",
+      "original": "512x512 PNG",
+      "source": "http://www.radio.slubfurt.net/wp-content/uploads/2020/11/cropped-RSF-Quadrat-Zweizeilig-Klein-MQ.png"
+    },
+    {
       "id": "3e4a2eb3-3a21-490d-8d1b-01bb139cb1a8",
       "name": "Radio Souvenir 1 - Schlager 1950 bis 1989",
       "file": "de/radio-herzklang-volkstumliche-schlager.webp",
@@ -11534,6 +11660,13 @@
       "source": "https://radiopluna.de/themes/new_musikstyle_weihnachten/images/logo_rp.avif"
     },
     {
+      "id": "e2b461b0-706b-4684-a5ad-d069f8eedd83",
+      "name": "radioSKW",
+      "file": "de/radio-skw-mp3.webp",
+      "original": "512x512 PNG",
+      "source": "https://www.radioskw.de/wp-content/uploads/2023/02/cropped-favicon.png"
+    },
+    {
       "id": "9ae5104f-6fe2-4ea3-9514-1db4a33b1da9",
       "name": "radiosr24",
       "file": "de/radiosr24-twoje-radio-internetowe.webp",
@@ -11602,6 +11735,13 @@
       "file": "de/rbb-inforadio-mp3-low.webp",
       "original": "192x192 PNG (upscaled)",
       "source": "https://www.inforadio.de/content/dam/rbb/rbb/logos/touch/inf-192.png"
+    },
+    {
+      "id": "ca9a6d88-a0dd-4a74-8dbe-597f6f9149fe",
+      "name": "RBB24 Inforadio - Sorbisches Programm",
+      "file": "de/rbb24-inforadio-sorbisches-programm.webp",
+      "original": "966x543 JPEG",
+      "source": "https://www.rbb-online.de/content/dam/rbb/rbb/rbb_radio/sorbisches_programm/aktuelle_bilder/Logo-Serbski-program.jpg.jpg/size=966x543.jpg"
     },
     {
       "id": "c26f30d5-3fd2-4353-9601-b668fda28207",

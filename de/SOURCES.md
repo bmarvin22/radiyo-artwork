@@ -1748,3 +1748,21 @@ This folder grows in state batches. The app repository's `batches/` folder recor
 | Hall of Music | `hall-of-music.webp` | 512x512 PNG | https://www.hall-of-music.org/wordpress/wp-content/uploads/2017/08/cropped-Logo-1.png |
 | Wolkenradio | `wolkenradio.webp` | 1000x664 PNG | https://wolkenradio.net/wp-content/uploads/sites/10/2025/09/wolkenradio_logo_pictogram.png |
 | Zeiglers wunderbare Welt des Pop | `bremen-vier-tanzt.webp` | 1240x1240 PNG | https://www.bremenvier.de/static/img/favicons/favicon.svg?v=4 |
+| Fritz | `fritz.webp` | 192x192 PNG (upscaled) | https://www.fritz.de/content/dam/rbb/rbb/logos/touch/fritz-192.png |
+| Antenne Brandenburg | `antenne-brandenburg.webp` | 192x192 PNG (upscaled) | https://www.antennebrandenburg.de/content/dam/rbb/rbb/logos/touch/ant-192.png |
+| Radio Cottbus | `radio-cottbus.webp` | 1280x1280 WEBP | https://www.radiocottbus.de/s/wp-content/uploads/2022/09/Logos-Kunden-1-1.png |
+| Antenne Brandenburg Studio Cottbus | `antenne-brandenburg.webp` | 192x192 PNG (upscaled) | https://www.antennebrandenburg.de/content/dam/rbb/rbb/logos/touch/ant-192.png |
+| BB Radio Live | `bb-radio-live.webp` | 955x955 PNG | https://www.bbradio.de/images/favicon.png |
+| Radio Potsdam | `radio-potsdam.webp` | 1024x1024 WEBP | https://radio-potsdam.de/wp-content/uploads/2026/11/einzelfallhilfe-manufaktur-logo.png |
+| Flämingradio | `flamingradio.webp` | 512x512 PNG | https://flaemingradio.de/wp-content/uploads/2025/07/cropped-Jul-8-2025-01_54_20-PM-Photoroom-1.png |
+| Antenne Brandenburg Frankfurt Oder (AAC) | `antenne-brandenburg.webp` | 192x192 PNG (upscaled) | https://www.antennebrandenburg.de/content/dam/rbb/rbb/logos/touch/ant-192.png |
+| Antenne Brandenburg Studio Perleberg | `antenne-brandenburg.webp` | 192x192 PNG (upscaled) | https://www.antennebrandenburg.de/content/dam/rbb/rbb/logos/touch/ant-192.png |
+| Antenne Brandenburg Studio Prenzlau | `antenne-brandenburg.webp` | 192x192 PNG (upscaled) | https://www.antennebrandenburg.de/content/dam/rbb/rbb/logos/touch/ant-192.png |
+| Antenne Brandenburg Studio Frankfurt | `antenne-brandenburg.webp` | 192x192 PNG (upscaled) | https://www.antennebrandenburg.de/content/dam/rbb/rbb/logos/touch/ant-192.png |
+| RAdio Slubfurt | `radio-slubfurt.webp` | 512x512 PNG | https://radioslubfurt.de/wp-content/uploads/2020/11/cropped-RSF-Quadrat-Zweizeilig-Klein-MQ.png |
+| Radio SKW MP3 | `radio-skw-mp3.webp` | 512x512 PNG | https://www.radioskw.de/wp-content/uploads/2023/02/cropped-favicon.png |
+| Freie Radios Berlin Brandenburg - fr-bb.org | `freie-radios-berlin-brandenburg-fr-bb-org.webp` | 1000x1000 JPEG | https://fr-bb.org/wp-content/uploads/2025/02/logo-bfr.jpg |
+| RBB24 Inforadio - Sorbisches Programm | `rbb24-inforadio-sorbisches-programm.webp` | 966x543 JPEG | https://www.rbb-online.de/content/dam/rbb/rbb/rbb_radio/sorbisches_programm/aktuelle_bilder/Logo-Serbski-program.jpg.jpg/size=966x543.jpg |
+| Radio BHeins | `radio-bheins.webp` | 1465x1500 PNG | https://bheins.de/wp-content/uploads/2022/12/pirschheide_medienpartner_logo.png |
+| Radio Słubfurt | `radio-slubfurt.webp` | 512x512 PNG | http://www.radio.slubfurt.net/wp-content/uploads/2020/11/cropped-RSF-Quadrat-Zweizeilig-Klein-MQ.png |
+| radioSKW | `radio-skw-mp3.webp` | 512x512 PNG | https://www.radioskw.de/wp-content/uploads/2023/02/cropped-favicon.png |
