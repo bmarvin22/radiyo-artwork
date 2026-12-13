@@ -1762,6 +1762,27 @@
       "source": "https://www.harmonyfm.de/fileadmin/_processed_/8/4/csm_harmony_logo_2018_16x9_c178e77962.png"
     },
     {
+      "id": "7fa6df4e-7e8a-4f84-9fa2-095a79a81b71",
+      "name": "80s80 Summerhits",
+      "file": "de/80s80-summerhits.webp",
+      "original": "1024x768 WEBP",
+      "source": "https://images.80s80s.de/files/2020-04/80s80s_fallback.jpg?crop=1440%2C1080%2C292%2C0&h=&rect=292%2C0%2C1440%2C1080&w=800&width=1024"
+    },
+    {
+      "id": "5f8eb10a-52d8-45ac-a388-b6bbed7eddca",
+      "name": "80s80s Alternative",
+      "file": "de/80s80s-alternative.webp",
+      "original": "1100x619 WEBP",
+      "source": "https://images.80s80s.de/files/2024-10/80s80s_alternative_16x9_1.jpg?crop=1920%2C1080%2C-1%2C0&rect=-1%2C0%2C1920%2C1080&fit=crop&crop=faces&w=1100&h=619&dpr=1&width=1100&height=619&fm=webp"
+    },
+    {
+      "id": "2e98fc23-b43e-4def-9739-3c58a0c85b41",
+      "name": "80s80s Alternative",
+      "file": "de/80s80s-alternative.webp",
+      "original": "1100x619 WEBP",
+      "source": "https://images.80s80s.de/files/2024-10/80s80s_alternative_16x9_1.jpg?crop=1920%2C1080%2C-1%2C0&rect=-1%2C0%2C1920%2C1080&fit=crop&crop=faces&w=1100&h=619&dpr=1&width=1100&height=619&fm=webp"
+    },
+    {
       "id": "96379e8b-0601-11e8-ae97-52543be04c81",
       "name": "80s80s Bowie",
       "file": "de/80s80s-christmas.webp",
@@ -1797,6 +1818,13 @@
       "source": "https://upload.80s80s.de/production/static/1796397155317/icons/icon_512.ewwAEi8A30w.png"
     },
     {
+      "id": "9dba2389-d34a-4288-995b-d17813257e98",
+      "name": "80s80s MV",
+      "file": "de/80s80s-mv.webp",
+      "original": "1024x768 WEBP",
+      "source": "https://images.80s80s.de/files/2025-08/80s80s_mv.jpg?crop=5760%2C4320%2Ccenter%2Cmiddle&h=&rect=center%2Cmiddle%2C5760%2C4320&w=800&width=1024"
+    },
+    {
       "id": "934827a6-857c-4eaf-ae4d-b70399b7136f",
       "name": "80s80s NDS",
       "file": "de/80s80s-nds.webp",
@@ -1816,6 +1844,13 @@
       "file": "de/80s80s-christmas.webp",
       "original": "1024x768 WEBP",
       "source": "https://images.80s80s.de/files/2020-04/80s80s_fallback.jpg?crop=1440%2C1080%2C292%2C0&h=&rect=292%2C0%2C1440%2C1080&w=800&width=1024"
+    },
+    {
+      "id": "23757c91-b828-4d7d-80f4-e14a21a134d9",
+      "name": "80s80s Soul Ballads",
+      "file": "de/80s80s-soul-ballads.webp",
+      "original": "1024x768 WEBP",
+      "source": "https://images.80s80s.de/files/2026-02/80s80s_soulballads_16x9.jpg?crop=1440%2C1080%2C239%2C0&h=&rect=239%2C0%2C1440%2C1080&w=800&width=1024"
     },
     {
       "id": "17aaf07c-84c9-4d98-a1be-9302c1857525",
@@ -2308,6 +2343,13 @@
       "source": "https://www.altstadtwelle.de/images/style-4/apple-touch-icon.png"
     },
     {
+      "id": "715921be-762b-448d-aa57-5e1b9eb4dce6",
+      "name": "AMV Weihnachten (Cool Christmas)",
+      "file": "de/80s80-summerhits.webp",
+      "original": "1024x768 WEBP",
+      "source": "https://images.80s80s.de/files/2020-04/80s80s_fallback.jpg?crop=1440%2C1080%2C292%2C0&h=&rect=292%2C0%2C1440%2C1080&w=800&width=1024"
+    },
+    {
       "id": "90fd558f-738f-482a-a5d1-967608c3f605",
       "name": "Andreas Schroeder",
       "file": "de/andreas-schroeder.webp",
@@ -2775,6 +2817,13 @@
       "file": "de/aymeva-deep.webp",
       "original": "1500x1500 JPEG",
       "source": "https://live.aymeva.com/api/station/aymeva/art/3c4cde50216c5ff3ea1c6d00"
+    },
+    {
+      "id": "bd6515bf-5a85-47a5-8812-b0bdfa500383",
+      "name": "AYMEVA Oriental",
+      "file": "de/aymeva-oriental.webp",
+      "original": "1024x1024 PNG",
+      "source": "https://api.aymeva.com/uploads/branding/aymeva-oriental-logo-1024.png"
     },
     {
       "id": "962e5ddc-0601-11e8-ae97-52543be04c81",
@@ -4133,6 +4182,13 @@
       "file": "de/easylounge.webp",
       "original": "640x640 JPEG",
       "source": "https://assets.laut.fm/2a8654e09a35b5701be18971eac48111?t=_120x120"
+    },
+    {
+      "id": "96185d96-0601-11e8-ae97-52543be04c81",
+      "name": "EBM-Radio",
+      "file": "de/ebm-radio.webp",
+      "original": "152x152 PNG (upscaled)",
+      "source": "https://www.ebm-radio.de/apple-touch-icon.png"
     },
     {
       "id": "5f20d10f-732b-11e8-83fa-52543be04c81",
@@ -6466,6 +6522,13 @@
       "source": "https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png"
     },
     {
+      "id": "bbb01b4b-3242-432c-9216-1a1b48835f7a",
+      "name": "Karls Erlebnis-Radio",
+      "file": "de/karls-erlebnis-radio.webp",
+      "original": "192x192 PNG (upscaled)",
+      "source": "https://karls.de/pwa/icon-192x192.png"
+    },
+    {
       "id": "aed92dbf-0c34-11e9-a80b-52543be04c81",
       "name": "karneval-radio.de",
       "file": "de/karneval-radio-de.webp",
@@ -6709,6 +6772,27 @@
       "file": "de/livezwei.webp",
       "original": "512x512 PNG",
       "source": "https://radio.livezwei.de/wp-content/uploads/2026/12/cropped-Logo-Livezwei-512x512-1.png"
+    },
+    {
+      "id": "cb67b277-3a66-11e9-9b4e-52543be04c81",
+      "name": "LOHRO - Lokalradio Rostock",
+      "file": "de/lohro-lokalradio-rostock.webp",
+      "original": "741x642 PNG",
+      "source": "https://www.lohro.de/wp-content/uploads/2020/06/lohro_logo-2020_orange_black.svg"
+    },
+    {
+      "id": "960dffa2-0601-11e8-ae97-52543be04c81",
+      "name": "LOHRO - Lokalradio Rostock",
+      "file": "de/lohro-lokalradio-rostock.webp",
+      "original": "741x642 PNG",
+      "source": "https://www.lohro.de/wp-content/uploads/2020/06/lohro_logo-2020_orange_black.svg"
+    },
+    {
+      "id": "9605ae29-0601-11e8-ae97-52543be04c81",
+      "name": "LOHRO - Lokalradio Rostock",
+      "file": "de/lohro-lokalradio-rostock.webp",
+      "original": "741x642 PNG",
+      "source": "https://www.lohro.de/wp-content/uploads/2020/06/lohro_logo-2020_orange_black.svg"
     },
     {
       "id": "962afcce-0601-11e8-ae97-52543be04c81",
@@ -7054,6 +7138,13 @@
       "source": "https://www.mdr.de/resources/assets/resources/images/favicon/favicon.svg"
     },
     {
+      "id": "4514ac74-eaaf-4ac9-bf6c-d1dbaf6b4e64",
+      "name": "Mediatop Radio",
+      "file": "de/mediatop-radio.webp",
+      "original": "142x142 PNG (upscaled)",
+      "source": "https://medienanstalt-mv.de/styles/images/apple-touch-icon.png"
+    },
+    {
       "id": "396be870-df7b-4574-85b2-2d5aad7b2b76",
       "name": "Mega 80s",
       "file": "de/mega-80s.webp",
@@ -7136,6 +7227,13 @@
       "file": "de/modul303-mp3-160k.webp",
       "original": "1280x398 PNG",
       "source": "https://www.modul303.com/wp-content/uploads/2026/12/cropped-modul303-weihnachts-logo.png"
+    },
+    {
+      "id": "030b87b2-7ba2-4239-8224-871c3d4046a5",
+      "name": "moonquito radio",
+      "file": "de/moonquito-radio.webp",
+      "original": "512x512 PNG",
+      "source": "https://moonquito.de/user/themes/moonquito/img/icon-512.png"
     },
     {
       "id": "347c9a87-9112-4646-94b9-053b27756304",
@@ -7264,6 +7362,20 @@
       "source": "https://nachklang.fm/storage/uploads/sender-zwei-cover-mux5j7er.jpg"
     },
     {
+      "id": "4ccaba6f-9cd3-11e9-a787-52543be04c81",
+      "name": "NB-Radiotreff 88,0",
+      "file": "de/mediatop-radio.webp",
+      "original": "142x142 PNG (upscaled)",
+      "source": "https://medienanstalt-mv.de/styles/images/apple-touch-icon.png"
+    },
+    {
+      "id": "1634153d-9cd3-11e9-a787-52543be04c81",
+      "name": "NB-Radiotreff 88,0",
+      "file": "de/mediatop-radio.webp",
+      "original": "142x142 PNG (upscaled)",
+      "source": "https://medienanstalt-mv.de/styles/images/apple-touch-icon.png"
+    },
+    {
       "id": "c60ee5c7-9b92-4029-a21c-31b6a4297101",
       "name": "NDR 1 Niederesachsen (BS)",
       "file": "de/ndr-1-niedersachsen.webp",
@@ -7318,6 +7430,34 @@
       "file": "de/ndr-1-niedersachsen.webp",
       "original": "1920x1080 WEBP",
       "source": "https://images.ndr.de/image/d015fe82-01c8-4907-96ee-155405611cc4/AAABkrlBebI/AAABnSSvrFg/16x9-big/logo276.webp?width=1920"
+    },
+    {
+      "id": "960cb2ea-0601-11e8-ae97-52543be04c81",
+      "name": "NDR 1 Radio MV",
+      "file": "de/ndr-1-radio-mv.webp",
+      "original": "256x256 PNG",
+      "source": "https://www.ndr.de/resources/assets/resources/images/favicon/favicon.svg"
+    },
+    {
+      "id": "9611eb1e-0601-11e8-ae97-52543be04c81",
+      "name": "NDR 1 Radio MV (HGW)",
+      "file": "de/ndr-1-radio-mv.webp",
+      "original": "256x256 PNG",
+      "source": "https://www.ndr.de/resources/assets/resources/images/favicon/favicon.svg"
+    },
+    {
+      "id": "b462f41b-401d-41dc-bc31-a93cf4ba69c2",
+      "name": "NDR 1 Radio MV (Regio Rostock)",
+      "file": "de/ndr-1-radio-mv-regio-rostock.webp",
+      "original": "1920x1080 WEBP",
+      "source": "https://images.ndr.de/image/19dbb61c-880c-4653-a9d6-ef6f9dadcbc9/AAABl4hb08I/AAABnSSvrFg/16x9-big/logo-visual-radio-fallback-100.webp?width=1920"
+    },
+    {
+      "id": "b65c410e-2ff6-45f0-a23b-f85a0f72a75c",
+      "name": "NDR 1 Radio MV Visual Radio",
+      "file": "de/ndr-1-radio-mv.webp",
+      "original": "256x256 PNG",
+      "source": "https://www.ndr.de/resources/assets/resources/images/favicon/favicon.svg"
     },
     {
       "id": "9612390e-0601-11e8-ae97-52543be04c81",
@@ -7376,6 +7516,13 @@
       "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/39/b1/a8/39b1a8f4-75f9-c356-b1e2-515a26f67b30/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/1024x1024bb.jpg"
     },
     {
+      "id": "9613b1de-0601-11e8-ae97-52543be04c81",
+      "name": "NDR 2 (Mecklenburg-Vorpommern)",
+      "file": "de/ndr-2-mecklenburg-vorpommern.webp",
+      "original": "1024x1024 JPEG",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/39/b1/a8/39b1a8f4-75f9-c356-b1e2-515a26f67b30/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/1024x1024bb.jpg"
+    },
+    {
       "id": "c0cb1e13-0eed-405d-ac34-fffbd8bb835b",
       "name": "NDR 90,3",
       "file": "de/ndr-90-3.webp",
@@ -7386,6 +7533,13 @@
       "id": "09f7e455-2587-4b2d-99d6-74e49cb0f113",
       "name": "NDR Fernsehen Hamburg",
       "file": "de/ndr-90-3.webp",
+      "original": "256x256 PNG",
+      "source": "https://www.ndr.de/resources/assets/resources/images/favicon/favicon.svg"
+    },
+    {
+      "id": "1f368f0e-c4bf-4e4a-9872-67151291a68a",
+      "name": "NDR Fernsehen MV",
+      "file": "de/ndr-1-radio-mv.webp",
       "original": "256x256 PNG",
       "source": "https://www.ndr.de/resources/assets/resources/images/favicon/favicon.svg"
     },
@@ -7416,6 +7570,13 @@
       "file": "de/ndr-info-hamburg.webp",
       "original": "1920x1080 WEBP",
       "source": "https://images.ndr.de/image/e03539c6-eebc-482a-911f-4b4d115c1c7d/AAABnoyc4w4/AAABnSSvrFg/16x9-big/logoinfotv100.webp?width=1920"
+    },
+    {
+      "id": "094c134d-00a9-442c-acaa-7dfdaa874083",
+      "name": "NDR Info (Mecklenburg-Vorpommern)",
+      "file": "de/ndr-1-radio-mv.webp",
+      "original": "256x256 PNG",
+      "source": "https://www.ndr.de/resources/assets/resources/images/favicon/favicon.svg"
     },
     {
       "id": "9639c07d-0601-11e8-ae97-52543be04c81",
@@ -7577,6 +7738,13 @@
       "file": "de/nordpolradio.webp",
       "original": "1174x912 WEBP",
       "source": "https://nordpolradio.de/_next/image?url=%2Flinkewitz-logo-Dd0bBa43.webp&w=2048&q=75"
+    },
+    {
+      "id": "13852db8-e417-4009-9b6a-18b2e5b6a733",
+      "name": "NordTV24 Radio",
+      "file": "de/nordtv24-radio.webp",
+      "original": "512x512 JPEG",
+      "source": "https://mvstream.nordtv24.eu/wp-content/uploads/2026/03/cropped-Unbenannt-1.jpeg"
     },
     {
       "id": "a7431054-a472-4c60-afbc-f780a29f67c9",
@@ -8419,6 +8587,13 @@
       "source": "https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/014d-10-28.png"
     },
     {
+      "id": "bb049683-9cd3-11e9-a787-52543be04c81",
+      "name": "radio 98eins",
+      "file": "de/mediatop-radio.webp",
+      "original": "142x142 PNG (upscaled)",
+      "source": "https://medienanstalt-mv.de/styles/images/apple-touch-icon.png"
+    },
+    {
       "id": "da86de88-f633-4538-bdd5-4e7e7c9920d7",
       "name": "Radio AI",
       "file": "de/radio-ai.webp",
@@ -9012,6 +9187,13 @@
       "file": "de/radio-ennepe-ruhr.webp",
       "original": "512x512 PNG",
       "source": "https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/0159-10-28.png"
+    },
+    {
+      "id": "3cd5d3b8-dcbb-4847-97c9-37618627dc3e",
+      "name": "Radio Entertainment",
+      "file": "de/radio-entertainment.webp",
+      "original": "1854x1113 WEBP",
+      "source": "https://marcolorenz-entertainment.de/_next/image?url=%2Fopus_logo.png&w=2048&q=75"
     },
     {
       "id": "d85c7257-7ddc-4106-86d9-0053cd4a8861",
@@ -11926,6 +12108,13 @@
       "source": "https://rt1.imsueden.de/storage/thumbs/512x512/r:1678126825/1618.png"
     },
     {
+      "id": "2d409395-6dd9-4e85-af1e-98ec7646651b",
+      "name": "Rügen Radio",
+      "file": "de/rugen-radio.webp",
+      "original": "512x512 PNG",
+      "source": "https://ruegenradio.org/wp-content/uploads/2024/03/cropped-cropped-RuegenRadio-2.png"
+    },
+    {
       "id": "e788c9a3-90e9-4650-aa38-ab631340ee2b",
       "name": "Ruhrpott Treff",
       "file": "de/ruhrpott-treff.webp",
@@ -12015,6 +12204,20 @@
       "file": "de/schlagerpop24.webp",
       "original": "512x512 PNG",
       "source": "https://meinradio.com/wp-content/uploads/2026/10/meinradio-favicon.png"
+    },
+    {
+      "id": "5d89c67d-4998-4b2b-a873-75dd4939e9c3",
+      "name": "schlagerradio MV",
+      "file": "de/schlagerradio-mv.webp",
+      "original": "3000x3000 PNG",
+      "source": "https://www.schlagerradio.de/wp-content/uploads/2026/02/SR-Kacheln.png"
+    },
+    {
+      "id": "336ac641-6397-4dc8-9cfc-bc750945aee0",
+      "name": "schlagerradio MV",
+      "file": "de/schlagerradio-mv.webp",
+      "original": "3000x3000 PNG",
+      "source": "https://www.schlagerradio.de/wp-content/uploads/2026/02/SR-Kacheln.png"
     },
     {
       "id": "d464ce1d-f04e-4107-888c-effa83251b86",
@@ -12505,6 +12708,20 @@
       "file": "de/sunshinelive-x-mas-beats.webp",
       "original": "1080x1080 WEBP",
       "source": "https://images.sunshine-live.de/files/2024-11/xmas_1x1_ologo.png"
+    },
+    {
+      "id": "fe66a954-5217-4d1e-9512-fbfc984a01f7",
+      "name": "Supermix",
+      "file": "de/supermix.webp",
+      "original": "1000x417 PNG",
+      "source": "https://www.radio-supermix.de/uploads/logosupermix.png"
+    },
+    {
+      "id": "9633635f-0601-11e8-ae97-52543be04c81",
+      "name": "SVR Hanse Radio",
+      "file": "de/svr-hanse-radio.webp",
+      "original": "192x192 PNG (upscaled)",
+      "source": "https://www.svr-hanse-radio.de/wp-content/uploads/go-x/u/45406e28-d01e-41be-a5bc-cfad1ea5eb73/w192,h192,rtfit,bg,el1,ex1,fpng/image.png?v=1797182689830"
     },
     {
       "id": "c591efe6-99b9-49a1-b8cf-3ea4795a3c83",
@@ -13352,6 +13569,13 @@
       "file": "de/welt-tv-live.webp",
       "original": "1024x512 PNG",
       "source": "https://www.welt.de/assets/public/images/global/welt_brand.png"
+    },
+    {
+      "id": "73b68339-2a6c-4434-b85c-49ded830b171",
+      "name": "Wismar FM",
+      "file": "de/wismar-fm.webp",
+      "original": "272x272 PNG (upscaled)",
+      "source": "https://www.wismar.fm/wp-content/uploads/2025/09/news.style-summer.png"
     },
     {
       "id": "0415bb14-465b-11e8-8919-52543be04c81",

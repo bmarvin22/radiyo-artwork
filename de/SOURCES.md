@@ -1655,3 +1655,30 @@ This folder grows in state batches. The app repository's `batches/` folder recor
 | antenne OSTALGIE | `antenne-ostalgie.webp` | 377x192 PNG | https://www.antenneostalgie.de/_fileadmin/img/ostalgie.svg?m=1753368562 |
 | Double Bass FM – Viel mehr als nur Mainstream! | `double-bass-fm-viel-mehr-als-nur.webp` | 512x512 JPEG | https://doublebass.fm/wp-content/uploads/2018/09/cropped-logo_A.jpg |
 | LandesWelle GrillWelle | `landeswelle-thuringen.webp` | 1042x1042 PNG | https://www.landeswelle.de/images/favicon.png |
+| NDR 1 Radio MV | `ndr-1-radio-mv.webp` | 256x256 PNG | https://www.ndr.de/resources/assets/resources/images/favicon/favicon.svg |
+| 80s80 Summerhits | `80s80-summerhits.webp` | 1024x768 WEBP | https://images.80s80s.de/files/2020-04/80s80s_fallback.jpg?crop=1440%2C1080%2C292%2C0&h=&rect=292%2C0%2C1440%2C1080&w=800&width=1024 |
+| 80s80s Alternative | `80s80s-alternative.webp` | 1100x619 WEBP | https://images.80s80s.de/files/2024-10/80s80s_alternative_16x9_1.jpg?crop=1920%2C1080%2C-1%2C0&rect=-1%2C0%2C1920%2C1080&fit=crop&crop=faces&w=1100&h=619&dpr=1&width=1100&height=619&fm=webp |
+| NDR 2 (Mecklenburg-Vorpommern) | `ndr-2-mecklenburg-vorpommern.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/39/b1/a8/39b1a8f4-75f9-c356-b1e2-515a26f67b30/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/1024x1024bb.jpg |
+| AMV Weihnachten (Cool Christmas) | `80s80-summerhits.webp` | 1024x768 WEBP | https://images.80s80s.de/files/2020-04/80s80s_fallback.jpg?crop=1440%2C1080%2C292%2C0&h=&rect=292%2C0%2C1440%2C1080&w=800&width=1024 |
+| NDR Info (Mecklenburg-Vorpommern) | `ndr-1-radio-mv.webp` | 256x256 PNG | https://www.ndr.de/resources/assets/resources/images/favicon/favicon.svg |
+| 80s80s Soul Ballads | `80s80s-soul-ballads.webp` | 1024x768 WEBP | https://images.80s80s.de/files/2026-02/80s80s_soulballads_16x9.jpg?crop=1440%2C1080%2C239%2C0&h=&rect=239%2C0%2C1440%2C1080&w=800&width=1024 |
+| moonquito radio | `moonquito-radio.webp` | 512x512 PNG | https://moonquito.de/user/themes/moonquito/img/icon-512.png |
+| EBM-Radio | `ebm-radio.webp` | 152x152 PNG (upscaled) | https://www.ebm-radio.de/apple-touch-icon.png |
+| NDR 1 Radio MV (HGW) | `ndr-1-radio-mv.webp` | 256x256 PNG | https://www.ndr.de/resources/assets/resources/images/favicon/favicon.svg |
+| LOHRO - Lokalradio Rostock | `lohro-lokalradio-rostock.webp` | 741x642 PNG | https://www.lohro.de/wp-content/uploads/2020/06/lohro_logo-2020_orange_black.svg |
+| schlagerradio MV | `schlagerradio-mv.webp` | 3000x3000 PNG | https://www.schlagerradio.de/wp-content/uploads/2026/02/SR-Kacheln.png |
+| Karls Erlebnis-Radio | `karls-erlebnis-radio.webp` | 192x192 PNG (upscaled) | https://karls.de/pwa/icon-192x192.png |
+| Rügen Radio | `rugen-radio.webp` | 512x512 PNG | https://ruegenradio.org/wp-content/uploads/2024/03/cropped-cropped-RuegenRadio-2.png |
+| NDR 1 Radio MV Visual Radio | `ndr-1-radio-mv.webp` | 256x256 PNG | https://www.ndr.de/resources/assets/resources/images/favicon/favicon.svg |
+| 80s80s MV | `80s80s-mv.webp` | 1024x768 WEBP | https://images.80s80s.de/files/2025-08/80s80s_mv.jpg?crop=5760%2C4320%2Ccenter%2Cmiddle&h=&rect=center%2Cmiddle%2C5760%2C4320&w=800&width=1024 |
+| NordTV24 Radio | `nordtv24-radio.webp` | 512x512 JPEG | https://mvstream.nordtv24.eu/wp-content/uploads/2026/03/cropped-Unbenannt-1.jpeg |
+| Mediatop Radio | `mediatop-radio.webp` | 142x142 PNG (upscaled) | https://medienanstalt-mv.de/styles/images/apple-touch-icon.png |
+| AYMEVA Oriental | `aymeva-oriental.webp` | 1024x1024 PNG | https://api.aymeva.com/uploads/branding/aymeva-oriental-logo-1024.png |
+| Wismar FM | `wismar-fm.webp` | 272x272 PNG (upscaled) | https://www.wismar.fm/wp-content/uploads/2025/09/news.style-summer.png |
+| NDR 1 Radio MV (Regio Rostock) | `ndr-1-radio-mv-regio-rostock.webp` | 1920x1080 WEBP | https://images.ndr.de/image/19dbb61c-880c-4653-a9d6-ef6f9dadcbc9/AAABl4hb08I/AAABnSSvrFg/16x9-big/logo-visual-radio-fallback-100.webp?width=1920 |
+| NDR Fernsehen MV | `ndr-1-radio-mv.webp` | 256x256 PNG | https://www.ndr.de/resources/assets/resources/images/favicon/favicon.svg |
+| SVR Hanse Radio | `svr-hanse-radio.webp` | 192x192 PNG (upscaled) | https://www.svr-hanse-radio.de/wp-content/uploads/go-x/u/45406e28-d01e-41be-a5bc-cfad1ea5eb73/w192,h192,rtfit,bg,el1,ex1,fpng/image.png?v=1797182689830 |
+| Supermix | `supermix.webp` | 1000x417 PNG | https://www.radio-supermix.de/uploads/logosupermix.png |
+| NB-Radiotreff 88,0 | `mediatop-radio.webp` | 142x142 PNG (upscaled) | https://medienanstalt-mv.de/styles/images/apple-touch-icon.png |
+| radio 98eins | `mediatop-radio.webp` | 142x142 PNG (upscaled) | https://medienanstalt-mv.de/styles/images/apple-touch-icon.png |
+| Radio Entertainment | `radio-entertainment.webp` | 1854x1113 WEBP | https://marcolorenz-entertainment.de/_next/image?url=%2Fopus_logo.png&w=2048&q=75 |
