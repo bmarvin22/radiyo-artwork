@@ -1799,3 +1799,4 @@ This folder grows in state batches. The app repository's `batches/` folder recor
 | REYFM - #original (64kbps) | `reyfm-original-64kbps.webp` | 512x512 PNG | https://rey.fm/icons/icon-512.png |
 | SURPRISE | `surprise.webp` | 800x800 PNG | https://i.ibb.co/jbJkcvt/BREAKZ-FM-LOGO.png |
 | Радио Русский Неssеn | `ss-n.webp` | 839x839 PNG | https://radiorh.eu/favicon.ico |
+| PARTYBOX MOERS | `partybox-moers.webp` | 1024x1024 WEBP | https://primary.jwwb.nl/public/i/p/c/temp-awwfwxhnwslrqruzfliy/file_0000000001708210a903da488d7ba8e7-high-ttc5tp.png?enable-io=true&enable=upscale&fit=bounds&width=1024 |
