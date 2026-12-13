@@ -174,3 +174,324 @@ This folder grows in state batches. The app repository's `batches/` folder recor
 | R.SA 1.000 90er | `r-sa-weihnachtsradio.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0b/a9/70/0ba97041-2ad9-98f4-a578-b89f2c53062d/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.jpg |
 | Sechsperten Radio | `sechsperten-radio.webp` | 300x300 PNG | https://sites.google.com/sitesv-images-rt/APXyLQfF6YfM1JwCYWlV6LEaK3fDrS4C0s89wXTrupC4X-WO57OyrmRC6CfaTcDq2yKzo7oUmNQaH6Wqb4QVT2uvmlk-hJAfFuvgtTVI34U-JQjGmDZ2mJL_zNPl74djDVAXNorON9wGWpVUqSbk_kCEvsZ7epDWjtIBN2OdCuGyJ5sshWxt7AFTYCjAsmBH_ag=w16383 |
 | Star FM Sachsen | `star-fm-sachsen.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3f/44/1d/3f441d9c-2b36-8e95-0ac7-6b1ef0487490/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.jpg |
+| Antenne Bayern - Weihnachtshits | `antenne-bayern-weihnachtshits.webp` | 180x180 PNG (upscaled) | http://www.antenne.de/logos/station-antenne-bayern/apple-touch-icon.png |
+| - 0 N - 70s on Radio | `0-n-70s-on-radio.webp` | 600x600 JPEG | https://www.0nradio.com/logos/0n-70s_600x600.jpg |
+| BR-Klassik | `br-klassik.webp` | 2048x2048 PNG | https://api.ardmediathek.de/image-service/images/urn:ard:image:476e47d76c4bbf78?w=2048 |
+| - 0 N - Chillout on Radio | `0-n-chillout-on-radio.webp` | 600x600 JPEG | https://www.0nradio.com/logos/0n-chillout_600x600.jpg |
+| Bayern 1 Franken | `bayern-1-franken.webp` | 2048x2048 PNG | https://api.ardmediathek.de/image-service/images/urn:ard:image:b366004f6196d70c?w=2048 |
+| - 0 N - 90s on Radio | `0-n-90s-on-radio.webp` | 600x600 JPEG | https://www.0nradio.com/logos/0n-90s_600x600.jpg |
+| - 0 N - Smooth Jazz on Radio | `0-n-smooth-jazz-on-radio.webp` | 600x600 JPEG | https://www.0nradio.com/logos/0n-smooth-jazz_600x600.jpg |
+| - 1 A - Weihnachten von 1A Radio | `1-a-weihnachten-von-1a-radio.webp` | 600x600 JPEG | https://www.1aradio.com/logos/1a-weihnachten_600x600.jpg |
+| - 0 N - 60s on Radio | `0-n-60s-on-radio.webp` | 600x600 JPEG | https://www.0nradio.com/logos/0n-60s_600x600.jpg |
+| BR Heimat | `br-heimat.webp` | 2048x2048 PNG | https://api.ardmediathek.de/image-service/images/urn:ard:image:37a3d50efe6feacb?w=2048 |
+| Absolut Christmas Time | `absolut-christmas-time.webp` | 500x500 PNG | https://absolutradio.de/favicon/favicon.svg |
+| - 0 N - 2000s on Radio | `0-n-2000s-on-radio.webp` | 600x600 JPEG | https://www.0nradio.com/logos/0n-2000s_600x600.jpg |
+| Antenne Bayern - Top 40 | `antenne-bayern-weihnachtshits.webp` | 180x180 PNG (upscaled) | http://www.antenne.de/logos/station-antenne-bayern/apple-touch-icon.png |
+| egoFM | `egofm.webp` | 17128x5707 PNG | https://www.egofm.de/images/site/logo_white.svg |
+| Rock Antenne Bayern | `rock-antenne-bayern.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/81/24/d381242e-12fa-4c1b-d06a-85084fad04ea/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.jpg |
+| Rock Antenne - Punk Rock | `rock-antenne-bayern.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/81/24/d381242e-12fa-4c1b-d06a-85084fad04ea/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.jpg |
+| - 0 N - Indie on Radio | `0-n-indie-on-radio.webp` | 600x600 JPEG | https://www.0nradio.com/logos/0n-indie_600x600.jpg |
+| Bayern 1 Schwaben | `bayern-1-franken.webp` | 2048x2048 PNG | https://api.ardmediathek.de/image-service/images/urn:ard:image:b366004f6196d70c?w=2048 |
+| Absolut Germany | `absolut-germany.webp` | 1000x1000 WEBP | https://cms.antenne-deutschland.de/api/media/file/germany_image.webp?v=1794415425322 |
+| Star FM Maximum Rock \| Nürnberg | `star-fm-maximum-rock-nurnberg.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3f/44/1d/3f441d9c-2b36-8e95-0ac7-6b1ef0487490/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.jpg |
+| - 0 N - Lounge on Radio | `0-n-lounge-on-radio.webp` | 600x600 JPEG | https://www.0nradio.com/logos/0n-lounge_600x600.jpg |
+| - 1 A - Christmas on Radio | `1-a-christmas-on-radio.webp` | 600x600 JPEG | https://www.1aradio.com/logos/1a-christmas_600x600.jpg |
+| - 0 N - Weihnachten on Radio | `0-n-weihnachten-on-radio.webp` | 600x600 JPEG | https://www.0nradio.com/logos/0n-weihnachten_600x600.jpg |
+| Bayern 1 Niederbayern / Oberpfalz | `bayern-1-franken.webp` | 2048x2048 PNG | https://api.ardmediathek.de/image-service/images/urn:ard:image:b366004f6196d70c?w=2048 |
+| Radio Gong Würzburg | `radio-gong-wurzburg.webp` | 1000x1000 JPEG | https://www.radiogong.com/storage/thumbs/1000x1000/r:1765965437/pfum3yt4ds1rb.jpg |
+| - 1 A - Relax von 1A Radio | `1-a-relax-von-1a-radio.webp` | 600x600 JPEG | https://www.1aradio.com/logos/1a-relax_600x600.jpg |
+| B5 aktuell | `b5-aktuell.webp` | 994x558 JPEG | https://www.br.de/radio/logos-br-inforadio100~_v-img__16__9__xl_-d31c35f8186ebeb80b0cd843a7c267a0e0c81647.jpg?version=f41bb |
+| [laut.fm] lofi | `laut-fm-lofi.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| - 0 N - 80s on Radio | `0-n-80s-on-radio.webp` | 600x600 JPEG | https://www.0nradio.com/logos/0n-80s_600x600.jpg |
+| - 0 N - Classic Rock on Radio | `0-n-classic-rock-on-radio.webp` | 600x600 JPEG | https://www.0nradio.com/logos/0n-classic-rock_600x600.jpg |
+| - 0 N - Blues on Radio | `0-n-blues-on-radio.webp` | 600x600 JPEG | https://www.0nradio.com/logos/0n-blues_600x600.jpg |
+| - 0 N - Greatest Hits on Radio | `0-n-greatest-hits-on-radio.webp` | 600x600 JPEG | https://www.0nradio.com/logos/0n-greatest-hits_600x600.jpg |
+| - 0 N - Disco on Radio | `0-n-disco-on-radio.webp` | 600x600 JPEG | https://www.0nradio.com/logos/0n-disco_600x600.jpg |
+| 90s90s Hip Hop | `90s90s-hip-hop.webp` | 1600x900 WEBP | https://images.90s90s.de/files/2019-03/90s90s_hiphoprap_1920x1080.png |
+| ANTENNE BAYERN 80er-Kulthits | `antenne-bayern-weihnachtshits.webp` | 180x180 PNG (upscaled) | http://www.antenne.de/logos/antenne-bayern/apple-touch-icon.png |
+| Antenne Bayern - Workout hits | `antenne-bayern-weihnachtshits.webp` | 180x180 PNG (upscaled) | http://www.antenne.de/logos/antenne-bayern/apple-touch-icon.png |
+| - 1 A - Oldies von 1A Radio | `1-a-oldies-von-1a-radio.webp` | 600x600 JPEG | https://www.1aradio.com/logos/1a-oldies_600x600.jpg |
+| - 0 N - Jazz on Radio | `0-n-jazz-on-radio.webp` | 600x600 JPEG | https://www.0nradio.com/logos/0n-jazz_600x600.jpg |
+| - 0 N - Country on Radio | `0-n-country-on-radio.webp` | 600x600 JPEG | https://www.0nradio.com/logos/0n-country_600x600.jpg |
+| Bayern 1 Mainfranken | `bayern-1-franken.webp` | 2048x2048 PNG | https://api.ardmediathek.de/image-service/images/urn:ard:image:b366004f6196d70c?w=2048 |
+| Antenne Bayern - Lovesongs | `antenne-bayern-weihnachtshits.webp` | 180x180 PNG (upscaled) | http://www.antenne.de/logos/station-antenne-bayern/apple-touch-icon.png |
+| BR 4 Klassik | `br-4-klassik.webp` | 994x558 JPEG | https://www.br.de/unternehmen/br-logo-hochhaus-100~_v-img__16__9__xl_-d31c35f8186ebeb80b0cd843a7c267a0e0c81647.jpg?version=3513b |
+| Absolut Hot | `absolut-christmas-time.webp` | 500x500 PNG | https://absolutradio.de/favicon/favicon.svg |
+| Hitradio N1 Nürnberg | `hitradio-n1-nurnberg.webp` | 512x512 PNG | https://www.hitradion1.de/storage/thumbs/512x512/r:1712908370/0hglzfivt5hom.png |
+| Antenne Bayern - Bayern Sound | `antenne-bayern-bayern-sound.webp` | 300x300 WEBP | https://cdn-profiles.tunein.com/s309706/images/logod.jpg?t=637538489160000000 |
+| - 1 A - Classic Rock von 1A Radio | `1-a-classic-rock-von-1a-radio.webp` | 600x600 JPEG | https://www.1aradio.com/logos/1a-classic-rock_600x600.jpg |
+| Radio Arabella München | `radio-arabella-munchen.webp` | 1000x1000 PNG | https://www.radioarabella.de/storage/thumbs/1000x1000/r:1648646135/558273.png |
+| Alpin FM | `alpin-fm.webp` | 1280x1280 PNG | https://alpin.fm/media/templates/site/cassiopeia_cassiopeia_alpin2024/images/joomla-favicon.svg |
+| - 0 N - Techno on Radio | `0-n-techno-on-radio.webp` | 600x600 JPEG | https://www.0nradio.com/logos/0n-techno_600x600.jpg |
+| - 0 N - Gothic on Radio | `0-n-gothic-on-radio.webp` | 600x600 JPEG | https://www.0nradio.com/logos/0n-gothic_600x600.jpg |
+| * VOLKSMUSIK \|\| Traditionell, Alpenmusik, Heimatklang, Blasmusik, Volksfest, Stimmung, Schlagernah, Mitsingen, Gute Laune, Regional, Brauchtum, Tanzmusik, Gesellig, Klassisch, Kult | `volksmusik-traditionell-alpenmusik-heimatklang-blasmus.webp` | 640x640 PNG | https://i.ibb.co/7twTMMLZ/VOLKSMUSIK.png |
+| - 0 N - Electro on Radio | `0-n-electro-on-radio.webp` | 600x600 JPEG | https://www.0nradio.com/logos/0n-electro_600x600.jpg |
+| - 0 N - Oldies on Radio | `0-n-oldies-on-radio.webp` | 600x600 JPEG | https://www.0nradio.com/logos/0n-oldies_600x600.jpg |
+| - 0 N - Heavy Metal on Radio | `0-n-heavy-metal-on-radio.webp` | 180x180 PNG (upscaled) | https://www.0nradio.com/images/favicon/apple-touch-icon.png |
+| - 1 A - NDW (Neue Deutsche Welle) von 1A Radio | `1-a-ndw-neue-deutsche-welle-von.webp` | 600x600 JPEG | https://www.1aradio.com/logos/1a-ndw_600x600.jpg |
+| Radio Herzklang - Volkstümliche Schlager | `radio-herzklang-volkstumliche-schlager.webp` | 1447x1929 JPEG | https://www.schwany.de/blog/files/Schranner-Helmut.jpg |
+| Absolut Coffeemusic | `absolut-christmas-time.webp` | 500x500 PNG | https://absolutradio.de/favicon/favicon.svg |
+| Antenne Bayern - Hits für Kids | `antenne-bayern-hits-fur-kids.webp` | 384x384 PNG | https://mytuner.global.ssl.fastly.net/media/tvos_radios/vzvQkVkWCJ.png |
+| - 0 N - Relax on Radio | `0-n-relax-on-radio.webp` | 600x600 JPEG | https://www.0nradio.com/logos/0n-relax_600x600.jpg |
+| - 1 A - Chillout von 1A Radio | `1-a-chillout-von-1a-radio.webp` | 600x600 JPEG | https://www.1aradio.com/logos/1a-chillout_600x600.jpg |
+| Bayern 3 (HLS 192) | `bayern-3-hls-192.webp` | 2048x2048 PNG | https://api.ardmediathek.de/image-service/images/urn:ard:image:52fd25fc45de7c6a?w=2048 |
+| ANTENNE BAYERN live | `antenne-bayern-live.webp` | 960x455 PNG | https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Antene_Bayern_Logo.png/960px-Antene_Bayern_Logo.png |
+| BR Bayern 4 Klassik | `br-bayern-4-klassik.webp` | 152x152 PNG (upscaled) | https://www.br-klassik.de/static/live/img/ios/touch-icons/152x152.png |
+| Antenne Bayern Weihnachts-Hits | `antenne-bayern-weihnachtshits.webp` | 180x180 PNG (upscaled) | http://www.antenne.de/logos/station-antenne-bayern/apple-touch-icon.png |
+| - 1 A - Schlager Kult von 1A Radio | `1-a-schlager-kult-von-1a-radio.webp` | 600x600 JPEG | https://www.1aradio.com/logos/1a-schlager-kult_600x600.jpg |
+| Energy München | `energy-munchen.webp` | 444x519 PNG | https://www.energy.de/themes/nrj_energy/assets/images/logo/ENERGY_Logo_OnDark.svg |
+| Klassik Radio - 101.3 FM berlin | `klassik-radio-101-3-fm-berlin.webp` | 512x512 PNG | https://static2.mytuner.mobi/media/tvos_radios/934/klassik-radio.d3f58dbb.png |
+| Rock Antenne | `rock-antenne-bayern.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/81/24/d381242e-12fa-4c1b-d06a-85084fad04ea/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.jpg |
+| - 0 N - Movies on Radio | `0-n-movies-on-radio.webp` | 600x600 JPEG | https://www.0nradio.com/logos/0n-movies_600x600.jpg |
+| - 0 N - House on Radio | `0-n-house-on-radio.webp` | 600x600 JPEG | https://www.0nradio.com/logos/0n-house_600x600.jpg |
+| Radio Schwany - Volksmusik instrumental | `radio-herzklang-volkstumliche-schlager.webp` | 1447x1929 JPEG | https://www.schwany.de/blog/files/Schranner-Helmut.jpg |
+| Absolut Classics | `absolut-classics.webp` | 2126x2126 WEBP | https://cms.antenne-deutschland.de/api/media/file/AbsolutClassics_Logo_Kreis.webp?v=1777585203271 |
+| Absolut 80er | `absolut-christmas-time.webp` | 500x500 PNG | https://absolutradio.de/favicon/favicon.svg |
+| - 0 N - Reggae on Radio | `0-n-reggae-on-radio.webp` | 600x600 JPEG | https://www.0nradio.com/logos/0n-reggae_600x600.jpg |
+| Absolut Rock | `absolut-christmas-time.webp` | 500x500 PNG | https://absolutradio.de/favicon/favicon.svg |
+| - 1 A - 80er von 1A Radio | `1-a-80er-von-1a-radio.webp` | 600x600 JPEG | https://www.1aradio.com/logos/1a-80er_600x600.jpg |
+| Energy (NRJ) Nürnberg | `energy-munchen.webp` | 444x519 PNG | https://www.energy.de/themes/nrj_energy/assets/images/logo/ENERGY_Logo_OnDark.svg |
+| - 0 N - Deutsch Rock on Radio | `0-n-deutsch-rock-on-radio.webp` | 600x600 JPEG | https://www.0nradio.com/logos/0n-deutsch-rock_600x600.jpg |
+| - 1 A - Schlager Gold von 1A Radio | `1-a-schlager-gold-von-1a-radio.webp` | 600x600 JPEG | https://www.1aradio.com/logos/1a-schlager-gold_600x600.jpg |
+| - 0 N - New Wave on Radio | `0-n-heavy-metal-on-radio.webp` | 180x180 PNG (upscaled) | https://www.0nradio.com/images/favicon/apple-touch-icon.png |
+| Arabella Bayern | `arabella-bayern.webp` | 1000x1000 PNG | https://www.arabella-bayern.de/storage/thumbs/1000x1000/r:1648647468/135411.png |
+| Bayern1 Obb | `bayern1-obb.webp` | 180x180 PNG (upscaled) | https://www.br.de/apple-touch-icon.png |
+| - 1 A - 90er von 1A Radio | `1-a-90er-von-1a-radio.webp` | 600x600 JPEG | https://www.1aradio.com/logos/1a-90er_600x600.jpg |
+| - 0 N - Rock on Radio | `0-n-rock-on-radio.webp` | 600x600 JPEG | https://www.0nradio.com/logos/0n-rock_600x600.jpg |
+| - 1 A - Jazz von 1A Radio | `1-a-jazz-von-1a-radio.webp` | 600x600 JPEG | https://www.1aradio.com/logos/1a-jazz_600x600.jpg |
+| Absolut Top 2000er | `absolut-christmas-time.webp` | 500x500 PNG | https://absolutradio.de/favicon/favicon.svg |
+| - 1 A - 60er von 1A Radio | `1-a-60er-von-1a-radio.webp` | 600x600 JPEG | https://www.1aradio.com/logos/1a-60er_600x600.jpg |
+| Radio 80000 | `radio-80000.webp` | 270x270 GIF (upscaled) | https://www.radio80k.de/app/uploads/2022/10/cropped-favicon-8000-270x270.gif |
+| - 0 N - Soft Rock on Radio | `0-n-soft-rock-on-radio.webp` | 600x600 JPEG | https://www.0nradio.com/logos/0n-soft-rock_600x600.jpg |
+| - 0 N - Schlager Gold on Radio | `0-n-schlager-gold-on-radio.webp` | 600x600 JPEG | https://www.0nradio.com/logos/0n-schlager-gold_600x600.jpg |
+| - 0 N - K-Pop on Radio | `0-n-k-pop-on-radio.webp` | 600x600 JPEG | https://www.0nradio.com/logos/0n-k-pop_600x600.jpg |
+| - 0 N - Dance on Radio | `0-n-dance-on-radio.webp` | 600x600 JPEG | https://www.0nradio.com/logos/0n-dance_600x600.jpg |
+| - 0 N - Soft Pop on Radio | `0-n-soft-pop-on-radio.webp` | 600x600 JPEG | https://www.0nradio.com/logos/0n-soft-pop_600x600.jpg |
+| - 0 N - Hits on Radio | `0-n-hits-on-radio.webp` | 600x600 JPEG | https://www.0nradio.com/logos/0n-hits_600x600.jpg |
+| AllgäuHIT - Dein Allgäu. Dein Radio - Ein Hitmix aus aktuellen Pop- und Rocktiteln, ergänzt um echte Klassiker aus den 80er und 90er Jahren + Austropop. | `allgauhit-dein-allgau-dein-radio-ein-hitmix.webp` | 800x800 JPEG | https://i.ibb.co/DRNQfnc/Allg-u-HIT-800x800.jpg |
+| Bayern Klassik 256 | `br-bayern-4-klassik.webp` | 152x152 PNG (upscaled) | https://www.br-klassik.de/static/live/img/ios/touch-icons/152x152.png |
+| - 0 N - 50s on Radio | `0-n-50s-on-radio.webp` | 600x600 JPEG | https://www.0nradio.com/logos/0n-50s_600x600.jpg |
+| - 1 A - Rock von 1A Radio | `1-a-rock-von-1a-radio.webp` | 600x600 JPEG | https://www.1aradio.com/logos/1a-rock_600x600.jpg |
+| Radio Gong 106.9 | `radio-gong-wurzburg.webp` | 1000x1000 JPEG | https://www.radiogong.com/storage/thumbs/1000x1000/r:1765965437/pfum3yt4ds1rb.jpg |
+| - 1 A - Deutsch Rap von 1A Radio | `1-a-deutsch-rap-von-1a-radio.webp` | 600x600 JPEG | https://www.1aradio.com/logos/1a-deutsch-rap_600x600.jpg |
+| Radio Fantasy Augsburg | `radio-fantasy-augsburg.webp` | 512x512 PNG | https://www.fantasy.de/storage/thumbs/512x512/r:1796981670/k34miaqlghhq8.png |
+| - 0 N - Deutsch Rap on Radio | `0-n-deutsch-rap-on-radio.webp` | 600x600 JPEG | https://www.0nradio.com/logos/0n-deutsch-rap_600x600.jpg |
+| Bayern 1 Oberbayern (HLS 192) | `bayern-1-franken.webp` | 2048x2048 PNG | https://api.ardmediathek.de/image-service/images/urn:ard:image:b366004f6196d70c?w=2048 |
+| Oldie Welle Niederbayern | `oldie-welle-niederbayern.webp` | 512x512 PNG | https://www.oldiewelle.com/storage/thumbs/512x512/r:1615799476/91.png |
+| Dance Wave! | `dance-wave.webp` | 1024x1024 PNG | https://dancewave.online/dw_logo.png |
+| Radio Schwany 4 - Blasmusik | `radio-herzklang-volkstumliche-schlager.webp` | 1447x1929 JPEG | https://www.schwany.de/blog/files/Schranner-Helmut.jpg |
+| 98.6 charivari | `98-6-charivari.webp` | 508x512 PNG | https://www.986charivari.de/storage/thumbs/512x512/r:1723646048/4xr4usfiwyy24.png |
+| BR24 (HLS 96) | `br24-hls-96.webp` | 2048x2048 PNG | https://api.ardmediathek.de/image-service/images/urn:ard:image:c3ab9296f3b282bf?w=2048 |
+| - 0 N - Deutsch Pop on Radio | `0-n-deutsch-pop-on-radio.webp` | 600x600 JPEG | https://www.0nradio.com/logos/0n-deutsch-pop_600x600.jpg |
+| Smart Radio | `smart-radio.webp` | 180x180 PNG (upscaled) | https://www.smartradio.de/apple-touch-icon.png |
+| BR24 (HLS 192) | `br24-hls-96.webp` | 2048x2048 PNG | https://api.ardmediathek.de/image-service/images/urn:ard:image:c3ab9296f3b282bf?w=2048 |
+| - 0 N - Party on Radio | `0-n-party-on-radio.webp` | 600x600 JPEG | https://www.0nradio.com/logos/0n-party_600x600.jpg |
+| Radio Wildherz | `radio-wildherz.webp` | 300x300 PNG | https://bellawildherz.de/Bilder/RadioWildherz.png |
+| - 1 A - 2000er von 1A Radio | `1-a-2000er-von-1a-radio.webp` | 600x600 JPEG | https://www.1aradio.com/logos/1a-2000er_600x600.jpg |
+| DJ Angels Italo Disco Radio | `dj-angels-italo-disco-radio.webp` | 1000x1000 JPEG | https://stream.djangels.de/static/uploads/album_art.1789490752.jpg |
+| RT1 Relax | `rt1-relax.webp` | 512x512 PNG | https://rt1.imsueden.de/storage/thumbs/512x512/r:1678126825/1618.png |
+| - 1 A - 70er von 1A Radio | `1-a-70er-von-1a-radio.webp` | 600x600 JPEG | https://www.1aradio.com/logos/1a-70er_600x600.jpg |
+| - 0 N - Gold on Radio | `0-n-gold-on-radio.webp` | 600x600 JPEG | https://www.0nradio.com/logos/0n-gold_600x600.jpg |
+| Radio Souvenir 1 - Schlager 1950 bis 1989 | `radio-herzklang-volkstumliche-schlager.webp` | 1447x1929 JPEG | https://www.schwany.de/blog/files/Schranner-Helmut.jpg |
+| - 0 N - Charts on Radio | `0-n-charts-on-radio.webp` | 600x600 JPEG | https://www.0nradio.com/logos/0n-charts_600x600.jpg |
+| RADIO DANCE 90er | `radio-dance-90er.webp` | 512x512 PNG | https://www.radio.dance/logo_radiodance90s_512.png |
+| - 1 A - Party von 1A Radio | `1-a-party-von-1a-radio.webp` | 600x600 JPEG | https://www.1aradio.com/logos/1a-party_600x600.jpg |
+| Bayern 2 (HLS 192) | `bayern-2-hls-192.webp` | 2048x2048 PNG | https://api.ardmediathek.de/image-service/images/urn:ard:image:5d72d15e88d309ec?w=2048 |
+| Club FM MP3 192 kbit/s | `club-fm-mp3-192-kbit-s.webp` | 1000x1000 PNG | https://www.clubfm.de/storage/thumbs/1000x1000/r:1702213123/3g44xmm5mvka0.png |
+| Radio Bamberg | `radio-bamberg.webp` | 512x512 PNG | https://www.radio-bamberg.de/storage/thumbs/512x512/r:1724118202/3sn3dotpdjjgv.png |
+| Absolut Bella | `absolut-christmas-time.webp` | 500x500 PNG | https://absolutradio.de/favicon/favicon.svg |
+| Klar FM | `klar-fm.webp` | 2200x2200 PNG | https://klarfm.de/wp-content/uploads/2025/04/KlarFM_Logo.png |
+| Best of Rock FM - 80s Rock | `best-of-rock-fm-80s-rock.webp` | 116x115 PNG | https://www.best-of-rock.fm/favicon.svg |
+| - 0 N - Gay on Radio | `0-n-gay-on-radio.webp` | 600x600 JPEG | https://www.0nradio.com/logos/0n-gay_600x600.jpg |
+| Best of Rock FM - Hard Rock | `best-of-rock-fm-80s-rock.webp` | 116x115 PNG | https://www.best-of-rock.fm/favicon.svg |
+| - 0 N - Love on Radio | `0-n-love-on-radio.webp` | 600x600 JPEG | https://www.0nradio.com/logos/0n-love_600x600.jpg |
+| Schwany3 Echte Volksmusik | `radio-herzklang-volkstumliche-schlager.webp` | 1447x1929 JPEG | https://www.schwany.de/blog/files/Schranner-Helmut.jpg |
+| 95.5 Charivari Italo Hits | `95-5-charivari-italo-hits.webp` | 800x800 PNG | https://www.charivari.de/wp-content/uploads/2025/01/logo-955-charivari-800x800-1.png |
+| HITRADIO RT1 Augsburg | `rt1-relax.webp` | 512x512 PNG | https://rt1.imsueden.de/storage/thumbs/512x512/r:1678126825/1618.png |
+| - 0 N - 2010s on Radio | `0-n-2010s-on-radio.webp` | 600x600 JPEG | https://www.0nradio.com/logos/0n-2010s_600x600.jpg |
+| Radio Euroherz (HQ) | `radio-euroherz-hq.webp` | 512x512 PNG | https://www.euroherz.de/storage/thumbs/512x512/r:1696167405/914.png |
+| Christliches Radio München | `christliches-radio-munchen.webp` | 512x512 PNG | https://christlichesradio.de/storage/thumbs/512x512/r:1729866404/791lo3107c01q.png |
+| Radio Alpenmelodie | `radio-alpenmelodie.webp` | 3958x3958 PNG | https://alpenmelodie.de/img/am.svg |
+| 2000er Hits (by MineMusic) | `2000er-hits-by-minemusic.webp` | 1445x1089 PNG | https://minemusic.eu/img/webp/logo_winter.png |
+| RT1 90er | `rt1-relax.webp` | 512x512 PNG | https://rt1.imsueden.de/storage/thumbs/512x512/r:1678126825/1618.png |
+| afk M94.5 (MP3 HQ ) | `afk-m94-5-mp3-hq.webp` | 1024x1024 PNG | https://www.m945.de/wp-content/uploads/sites/2/2020/09/m945-2-1024x1024-3.png |
+| Absolut Radio Oldie | `absolut-classics.webp` | 2126x2126 WEBP | https://cms.antenne-deutschland.de/api/media/file/AbsolutClassics_Logo_Kreis.webp?v=1794414593831 |
+| egoFM Rap [LQ] | `egofm.webp` | 17128x5707 PNG | https://www.egofm.de/images/site/logo_white.svg |
+| egofm Chillout | `egofm.webp` | 17128x5707 PNG | https://www.egofm.de/images/site/logo_white.svg |
+| Charivari Regensburg | `charivari-regensburg.webp` | 1000x1000 PNG | https://www.charivari.com/storage/thumbs/1000x1000/r:1794242665/bdvapd50myczm.png |
+| - 0 N - Klassik on Radio | `0-n-klassik-on-radio.webp` | 600x600 JPEG | https://www.0nradio.com/logos/0n-klassik_600x600.jpg |
+| Radio Souvenir 2 - Schlager von 1930 bis 1949 | `radio-herzklang-volkstumliche-schlager.webp` | 1447x1929 JPEG | https://www.schwany.de/blog/files/Schranner-Helmut.jpg |
+| Radio Primavera | `radio-primavera.webp` | 144x144 PNG (upscaled) | https://www.primavera24.de/static/icons/apple-touch-icon-144x144.png |
+| Bayern 3 (HLS 96) | `bayern-3-hls-192.webp` | 2048x2048 PNG | https://api.ardmediathek.de/image-service/images/urn:ard:image:52fd25fc45de7c6a?w=2048 |
+| - 0 N - Volksmusik on Radio | `0-n-volksmusik-on-radio.webp` | 600x600 JPEG | https://www.0nradio.com/logos/0n-volksmusik_600x600.jpg |
+| - 1 A - Entspannt von 1A Radio | `1-a-entspannt-von-1a-radio.webp` | 600x600 JPEG | https://www.1aradio.com/logos/1a-entspannt_600x600.jpg |
+| - 1 A - Deutsch Pop von 1A Radio | `1-a-deutsch-pop-von-1a-radio.webp` | 600x600 JPEG | https://www.1aradio.com/logos/1a-deutsch-pop_600x600.jpg |
+| BR-Klassik (HLS 192) | `br-klassik.webp` | 2048x2048 PNG | https://api.ardmediathek.de/image-service/images/urn:ard:image:476e47d76c4bbf78?w=2048 |
+| - 1 A - Hits von 1A Radio | `1-a-hits-von-1a-radio.webp` | 600x600 JPEG | https://www.1aradio.com/logos/1a-hits_600x600.jpg |
+| egoFM Riff [LQ] | `egofm.webp` | 17128x5707 PNG | https://www.egofm.de/images/site/logo_white.svg |
+| Schwany Weihnacht | `radio-herzklang-volkstumliche-schlager.webp` | 1447x1929 JPEG | https://www.schwany.de/blog/files/Schranner-Helmut.jpg |
+| - 1 A - Volksmusik von 1A Radio | `1-a-volksmusik-von-1a-radio.webp` | 600x600 JPEG | https://www.1aradio.com/logos/1a-volksmusik_600x600.jpg |
+| Klassik Radio - News Classics | `klassik-radio-news-classics.webp` | 180x180 PNG (upscaled) | https://klassikradioplus.de/build/images/apple-touch-icon.png |
+| Radio Galaxy Oberfranken | `radio-galaxy-oberfranken.webp` | 512x512 PNG | https://oberfranken.radiogalaxy.de/storage/thumbs/512x512/r:1677089198/59695.png |
+| Radio Deluxe Easy | `radio-deluxe-easy.webp` | 512x512 WEBP | https://deluxemusic.de/wp-content/uploads/sites/4/2019/12/cropped-logo_deluxemusic_2019.png |
+| Radio EINS Coburg | `radio-eins-coburg.webp` | 708x398 PNG | https://www.radioeins.de/content/dam/rbb/rbb/rbb24/layout/Radiologos/radioeins_original.png.png/size=708x398.png |
+| Absolut musicXL | `absolut-christmas-time.webp` | 500x500 PNG | https://absolutradio.de/favicon/favicon.svg |
+| - 0 N - Hot on Radio | `0-n-hot-on-radio.webp` | 600x600 JPEG | https://www.0nradio.com/logos/0n-hot_600x600.jpg |
+| Rock Antenne Punkrock | `rock-antenne-bayern.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/81/24/d381242e-12fa-4c1b-d06a-85084fad04ea/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.jpg |
+| Radio Alpenwelle | `radio-alpenwelle.webp` | 512x512 PNG | https://alpenwelle.de/wp-content/uploads/2026/10/favicon_alpenwelle_512.png |
+| Bayern 2 (HLS 96) | `bayern-2-hls-192.webp` | 2048x2048 PNG | https://api.ardmediathek.de/image-service/images/urn:ard:image:5d72d15e88d309ec?w=2048 |
+| Absolut Lovesongs | `absolut-christmas-time.webp` | 500x500 PNG | https://absolutradio.de/favicon/favicon.svg |
+| - 0 N - Pop on Radio | `0-n-pop-on-radio.webp` | 600x600 JPEG | https://www.0nradio.com/logos/0n-pop_600x600.jpg |
+| RT1 80er | `rt1-relax.webp` | 512x512 PNG | https://rt1.imsueden.de/storage/thumbs/512x512/r:1678126825/1618.png |
+| - 1 A - Schlager von 1A Radio | `1-a-schlager-von-1a-radio.webp` | 600x600 JPEG | https://www.1aradio.com/logos/1a-schlager_600x600.jpg |
+| Absolut Top Clubnight | `absolut-christmas-time.webp` | 500x500 PNG | https://absolutradio.de/favicon/favicon.svg |
+| - 0 N - Top 40 on Radio | `0-n-top-40-on-radio.webp` | 600x600 JPEG | https://www.0nradio.com/logos/0n-top-40_600x600.jpg |
+| CDKW24 | `cdkw24.webp` | 1000x1000 PNG | https://clubderklarenworte.de/wp-content/uploads/2024/04/Logo-Club-C-oldschool-Kopie.png |
+| EgoFM Pure | `egofm.webp` | 17128x5707 PNG | https://www.egofm.de/images/site/logo_white.svg |
+| Best of Rock FM - Metallica | `best-of-rock-fm-80s-rock.webp` | 116x115 PNG | https://www.best-of-rock.fm/favicon.svg |
+| OnlyAI.FM | `onlyai-fm.webp` | 1024x367 WEBP | https://onlyai.fm/media/images/branding/logos/branding-sidebar-logo-1778513045127-1778513045128.webp |
+| egoFM Soul [LQ] | `egofm.webp` | 17128x5707 PNG | https://www.egofm.de/images/site/logo_white.svg |
+| Radio Nowhere – The Bruce Springsteen Radio | `radio-nowhere-the-bruce-springsteen-radio.webp` | 200x200 JPEG (upscaled) | https://radio-nowhere.studio/api/station/radio-nowhere/art/80496585e659deb2e878423c-1792589166.jpg |
+| Antenne Bayern - Relax | `antenne-bayern-weihnachtshits.webp` | 180x180 PNG (upscaled) | http://www.antenne.de/logos/station-antenne-bayern/apple-touch-icon.png |
+| RADIO SCHWABEN | `radio-schwaben.webp` | 1000x1000 PNG | https://www.radioschwaben.de/storage/thumbs/1000x1000/r:1742633931/pbs6bd5wyg7t6.png |
+| egoFM Kavka [HQ] | `egofm.webp` | 17128x5707 PNG | https://www.egofm.de/images/site/logo_white.svg |
+| - 0 N - Jukebox on Radio | `0-n-jukebox-on-radio.webp` | 600x600 JPEG | https://www.0nradio.com/logos/0n-jukebox_600x600.jpg |
+| BR-Klassik (HLS 96) | `br-klassik.webp` | 2048x2048 PNG | https://api.ardmediathek.de/image-service/images/urn:ard:image:476e47d76c4bbf78?w=2048 |
+| - 1 A - Pop von 1A Radio | `1-a-pop-von-1a-radio.webp` | 600x600 JPEG | https://www.1aradio.com/logos/1a-pop_600x600.jpg |
+| RT1 Coffee | `rt1-relax.webp` | 512x512 PNG | https://rt1.imsueden.de/storage/thumbs/512x512/r:1678126825/1618.png |
+| Bayern 1 Oberbayern (HLS 96) | `bayern-1-franken.webp` | 2048x2048 PNG | https://api.ardmediathek.de/image-service/images/urn:ard:image:b366004f6196d70c?w=2048 |
+| Radio Schwany 1 - Volksmusik | `radio-herzklang-volkstumliche-schlager.webp` | 1447x1929 JPEG | https://www.schwany.de/blog/files/Schranner-Helmut.jpg |
+| - 0 N - Schlager on Radio | `0-n-schlager-on-radio.webp` | 600x600 JPEG | https://www.0nradio.com/logos/0n-schlager_600x600.jpg |
+| Pirate Radio | `pirate-radio.webp` | 512x512 PNG | https://www.digitalpirate.de/storage/thumbs/512x512/r:1728477799/n7uloq9bs4ddz.png |
+| - 0 N - Latin on Radio | `0-n-latin-on-radio.webp` | 600x600 JPEG | https://www.0nradio.com/logos/0n-latin_600x600.jpg |
+| - 0 N - Evergreens on Radio | `0-n-evergreens-on-radio.webp` | 600x600 JPEG | https://www.0nradio.com/logos/0n-evergreens_600x600.jpg |
+| BR1 Schwaben | `br-4-klassik.webp` | 994x558 JPEG | https://www.br.de/unternehmen/br-logo-hochhaus-100~_v-img__16__9__xl_-d31c35f8186ebeb80b0cd843a7c267a0e0c81647.jpg?version=3513b |
+| BSJ | `bsj.webp` | 1198x463 PNG | https://bsj.fm/assets/img/main-banner-logo.png |
+| BurnFM - musik intensiv! | `burnfm-musik-intensiv.webp` | 600x600 JPEG | https://www.1aradio.com/logos/burnfm.jpg |
+| RPR 1 | `rpr-1.webp` | 1024x768 WEBP | https://image.atsw.de/atsw/production/2026-07/rpr1_dab_1200x1200.jpg?crop=1200%2C900%2C0%2C42&h=&rect=0%2C42%2C1200%2C900&w=800&width=1024 |
+| Bayernwelle SüdOst | `bayernwelle-sudost.webp` | 512x512 PNG | https://www.bayernwelle.de/storage/thumbs/512x512/r:1738086062/ptu4kkjol56nc.png |
+| Radio F | `radio-f.webp` | 512x512 PNG | https://www.radiof.de/storage/thumbs/512x512/r:1724681814/mwh1oliy10hrm.png |
+| Kontrafunk | `kontrafunk.webp` | 512x512 JPEG | https://kontrafunk.radio/images/_templates/KF_favicon.jpg |
+| Radio IN | `radio-in.webp` | 451x512 PNG | https://www.radio-in.de/storage/thumbs/512x512/r:1704790330/453660.png |
+| Radio München 256kb | `radio-munchen-256kb.webp` | 150x150 PNG | https://radiomuenchen.net/media/system/images/joomla-favicon.svg |
+| HITRADIO RT1 Neuburg-Schrobenhausen | `rt1-relax.webp` | 512x512 PNG | https://rt1.imsueden.de/storage/thumbs/512x512/r:1678126825/1618.png |
+| - 0 N - Black on Radio | `0-n-black-on-radio.webp` | 600x600 JPEG | https://www.0nradio.com/logos/0n-black_600x600.jpg |
+| Hit Radio N1 - Weihnachtsradio | `hit-radio-n1-weihnachtsradio.webp` | 600x600 PNG | https://assets.radioplayer.org/276/276337/600/600/kyeiy914.png |
+| Radio Charivari Rosenheim | `radio-charivari-rosenheim.webp` | 330x256 PNG (upscaled) | https://radio-charivari.de/images/marketing/allguth-logo.png |
+| Jazz Loft Radio | `laut-fm-lofi.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| Hitradio RT1 Nordschwaben | `rt1-relax.webp` | 512x512 PNG | https://rt1.imsueden.de/storage/thumbs/512x512/r:1678126825/1618.png |
+| Rock Antenne Deutschrock | `rock-antenne-bayern.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/81/24/d381242e-12fa-4c1b-d06a-85084fad04ea/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.jpg |
+| Hit Radio N1 | `hitradio-n1-nurnberg.webp` | 512x512 PNG | https://www.hitradion1.de/storage/thumbs/512x512/r:1712908370/0hglzfivt5hom.png |
+| Radio Blaess - Volksmusik Oldies | `radio-herzklang-volkstumliche-schlager.webp` | 1447x1929 JPEG | https://www.schwany.de/blog/files/Schranner-Helmut.jpg |
+| Schwany Weihnacht http | `radio-herzklang-volkstumliche-schlager.webp` | 1447x1929 JPEG | https://www.schwany.de/blog/files/Schranner-Helmut.jpg |
+| Arberlandradio | `arberlandradio.webp` | 256x256 PNG (upscaled) | https://www.arberlandradio.com/images/2024/09/12/logo-mediapress-rgb.png |
+| Balkan Beatz Radio | `balkan-beatz-radio.webp` | 512x512 PNG | https://balkanbeatz.de/marke/favicon.svg?v=20261003b |
+| Radio Ramasuri | `radio-ramasuri.webp` | 1000x1000 JPEG | https://www.ramasuri.de/storage/thumbs/1000x1000/r:1712659775/174120.jpg |
+| 95.5 Charivari Tom Novy Chillout Mix | `95-5-charivari-tom-novy-chillout-mix.webp` | 1200x628 JPEG | https://www.charivari.de/wp-content/uploads/2024/05/955charivari-tom-novy-chillout-mix-1200x628-1.jpg |
+| AllgäuHIT | `allgauhit.webp` | 512x512 PNG | https://allgaeuhit.de/wp-content/uploads/2024/05/cropped-logo.png |
+| egoFM Fame | `egofm.webp` | 17128x5707 PNG | https://www.egofm.de/images/site/logo_white.svg |
+| egoRNB [HQ] | `egofm.webp` | 17128x5707 PNG | https://www.egofm.de/images/site/logo_white.svg |
+| Best of Rock FM - Soft Rock | `best-of-rock-fm-80s-rock.webp` | 116x115 PNG | https://www.best-of-rock.fm/favicon.svg |
+| Energy Christmas Hits | `energy-munchen.webp` | 444x519 PNG | https://www.energy.de/themes/nrj_energy/assets/images/logo/ENERGY_Logo_OnDark.svg |
+| Volksmusikwelle | `volksmusikwelle.webp` | 180x180 PNG (upscaled) | https://buy.nameshift.com/apple-touch-icon.png |
+| Radio Schwany 2 - Schlager | `radio-herzklang-volkstumliche-schlager.webp` | 1447x1929 JPEG | https://www.schwany.de/blog/files/Schranner-Helmut.jpg |
+| DJNoisy Radio | `djnoisy-radio.webp` | 1374x1145 PNG | https://djnoisy-radio.pl/djnoisy-logo.png |
+| Absolut Radio AI | `absolut-christmas-time.webp` | 500x500 PNG | https://absolutradio.de/favicon/favicon.svg |
+| - 1 A - Charts von 1A Radio | `1-a-charts-von-1a-radio.webp` | 600x600 JPEG | https://www.1aradio.com/logos/1a-charts_600x600.jpg |
+| 98.6 charivari Discomania | `98-6-charivari-discomania.webp` | 600x600 PNG | https://assets.radioplayer.org/276/2762084/600/600/kyafz16f.png |
+| Radio Galaxy Passau | `radio-galaxy-oberfranken.webp` | 512x512 PNG | https://passau.radiogalaxy.de/storage/thumbs/512x512/r:1677262055/21610.png |
+| Radio Galaxy Ingolstadt | `radio-galaxy-ingolstadt.webp` | 512x512 PNG | https://ingolstadt.radiogalaxy.de/storage/thumbs/512x512/r:1670490964/463.png |
+| Rock Antenne Modern Rock | `rock-antenne-bayern.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/81/24/d381242e-12fa-4c1b-d06a-85084fad04ea/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.jpg |
+| Handwerker Radio | `handwerker-radio.webp` | 512x512 PNG | https://www.handwerker-radio.de/storage/thumbs/512x512/r:1701954780/rwd1veg8x6ezf.png |
+| Best of Rock FM - Classic Rock | `best-of-rock-fm-80s-rock.webp` | 116x115 PNG | https://www.best-of-rock.fm/favicon.svg |
+| Feelgoodradio | `feelgoodradio.webp` | 196x196 PNG (upscaled) | https://feelgoodradio.net/.cm4all/sysdb/favicon/icon-196x196_f98e57f.png |
+| TECHNO | `techno.webp` | 120x120 PNG (upscaled) | https://assets.laut.fm/e837bb137d5e31a048d55632f3f84394?t=_120x120 |
+| HARD ROCK PALACE | `hard-rock-palace.webp` | 512x512 PNG | https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQfUpwi2fcEGJGYuBsllxIbt1AW4qzQRuKoQCRQdfu5VrQTFU70tYu2b_2nm98-xk1Dbi4YYUXsgCcUGIIoaYBcJDKD35Xr5EeXpPgma7Bm4ruN_rZAplHUKTmgx87dCz7n7VS2FGwigLzt_7LhzTYVhlHhibQfXCzyVYWQDmwmRC3uCnq8c3xlvXRqxEVREkCLTFGrnw_r-ivWnxLFxcASjvw |
+| Eisradio | `eisradio.webp` | 128x128 PNG (upscaled) | https://www.eisradio.de/templates/rt_antares/custom/images/logo/apple-touch-icon.png |
+| Rock Antenne Indie | `rock-antenne-bayern.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/81/24/d381242e-12fa-4c1b-d06a-85084fad04ea/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.jpg |
+| egoRNB [LQ] | `egofm.webp` | 17128x5707 PNG | https://www.egofm.de/images/site/logo_white.svg |
+| Mega 80s | `mega-80s.webp` | 128x128 PNG (upscaled) | https://www.radioplayer.de/apple-touch-icon.png |
+| Hashtag+ | `hashtag.webp` | 512x512 PNG | https://www.radiohashtagplus.de/wp-content/uploads/2022/09/cropped-Favicon.png |
+| Radio Galaxy Mittelfranken | `radio-galaxy-oberfranken.webp` | 512x512 PNG | https://mittelfranken.radiogalaxy.de/storage/thumbs/512x512/r:1677262040/28861.png |
+| Gong 97.1 Billy Billmaier Show | `gong-97-1-billy-billmaier-show.webp` | 600x600 PNG | https://assets.radioplayer.org/276/2761535/600/600/kyah2zay.png |
+| Radio 8 - Megaher(t)z für Mittelfranken | `radio-8-megaher-t-z-fur-mittelfranken.webp` | 512x512 PNG | https://www.radio8.de/storage/thumbs/512x512/r:1518431307/27773.png |
+| 70er Hits (by MineMusic) | `2000er-hits-by-minemusic.webp` | 1445x1089 PNG | https://minemusic.eu/img/webp/logo_winter.png |
+| Gong FM Best of 2000 | `gong-fm-best-of-2000.webp` | 1920x1920 PNG | https://gongfm.s3-cdn.welocal.cloud/sources/5fb569edf10ad.svg |
+| AFN 360 Bavaria | `afn-360-bavaria.webp` | 734x216 PNG (upscaled) | https://www.afn.mil/Portals/156/AFN%204Pub%20BY.png?ver=Wl8ep_ARMAfjqjTTj64zfg%3d%3d |
+| Radio Home of Rock | `radio-home-of-rock.webp` | 512x512 PNG | https://home-of-rock.de/wp-content/uploads/2018/03/cropped-Home-of-Rock.png |
+| RT1 Chillout Lounge | `rt1-relax.webp` | 512x512 PNG | https://rt1.imsueden.de/storage/thumbs/512x512/r:1678126825/1618.png |
+| Alpenradio Volksmusik | `alpenradio-volksmusik.webp` | 175x175 PNG (upscaled) | https://www.radio.de/175/lautfm-alpenradio-volksmusik.png?version=afcf0f85fe11898ab837f6badcd6ab91c48b7cec |
+| egoFM Soul | `egofm.webp` | 17128x5707 PNG | https://www.egofm.de/images/site/logo_white.svg |
+| Munich's Hardest Hits | `munich-s-hardest-hits.webp` | 600x600 PNG | https://www.munichshardesthits.com/images/MHH-Logo_rund-gelb.png |
+| Radio Schwany 5 - Oberkrainer Musik | `radio-herzklang-volkstumliche-schlager.webp` | 1447x1929 JPEG | https://www.schwany.de/blog/files/Schranner-Helmut.jpg |
+| egoFM H&K [HQ] | `egofm.webp` | 17128x5707 PNG | https://www.egofm.de/images/site/logo_white.svg |
+| Best of Rock FM - Metal | `best-of-rock-fm-80s-rock.webp` | 116x115 PNG | https://www.best-of-rock.fm/favicon.svg |
+| 80er Hits (by MineMusic) | `2000er-hits-by-minemusic.webp` | 1445x1089 PNG | https://minemusic.eu/img/webp/logo_winter.png |
+| max neo (MP3 HQ) | `max-neo-mp3-hq.webp` | 512x512 JPEG | https://www.maxneo.de/wp-content/uploads/sites/4/2020/01/cropped-FB-Profilbild.jpg |
+| - 0 N - Radio on Radio | `0-n-radio-on-radio.webp` | 600x600 JPEG | https://www.0nradio.com/logos/0n-radio_600x600.jpg |
+| Atlantic Radio | `atlantic-radio.webp` | 600x600 PNG | https://assets.laut.fm/17fb986f13c59739829a644e8ba13866?t=_120x120 |
+| WRAITH VISION | `wraith-vision.webp` | 120x120 PNG (upscaled) | https://assets.laut.fm/15890557cd88f74060e6f5fbafd8cbdb?t=_120x120 |
+| - 0 N - Schlager Kult on Radio | `0-n-schlager-kult-on-radio.webp` | 600x600 JPEG | https://www.0nradio.com/logos/0n-schlager-kult_600x600.jpg |
+| afk M94.5 (AAC LQ) | `afk-m94-5-mp3-hq.webp` | 1024x1024 PNG | https://www.m945.de/wp-content/uploads/sites/2/2020/09/m945-2-1024x1024-3.png |
+| Münih Radyo | `munih-radyo.webp` | 251x251 PNG (upscaled) | https://www.munihradio.com/public/default/images/upload/1552273831472687.png |
+| Soundstorm – Relax Radio | `soundstorm-relax-radio.webp` | 512x512 PNG | https://soundstorm-radio.com/favicon.png |
+| Radio München | `radio-munchen-256kb.webp` | 150x150 PNG | https://radiomuenchen.net/media/system/images/joomla-favicon.svg |
+| Radio Jodlerwirt | `radio-jodlerwirt.webp` | 270x270 GIF (upscaled) | https://www-static.radio-jodlerwirt.de/wp-content/uploads/2016/09/cropped-logo-1-270x270.gif?media=1791324462 |
+| Radio Plassenburg | `radio-plassenburg.webp` | 512x512 PNG | https://www.radio-plassenburg.de/storage/thumbs/512x512/r:1687334363/9130128.png |
+| InTheMix (by MineMusic) | `2000er-hits-by-minemusic.webp` | 1445x1089 PNG | https://minemusic.eu/img/webp/logo_winter.png |
+| 98.6 charivari chillout | `98-6-charivari-chillout.webp` | 600x600 PNG | https://assets.radioplayer.org/276/2762076/600/600/kyafooeg.png |
+| CRM 92.4 Worship | `christliches-radio-munchen.webp` | 512x512 PNG | https://christlichesradio.de/storage/thumbs/512x512/r:1729866404/791lo3107c01q.png |
+| Maximal Radio | `maximal-radio.webp` | 512x512 PNG | https://www.maximal-radio.de/storage/thumbs/512x512/r:1718618453/b2a0c0l3pe4ia.png |
+| Rockcorner | `rockcorner.webp` | 140x140 PNG (upscaled) | https://www.radiorockcorner.de/index-Dateien/image707.png |
+| Münchner Kirchenradio (MKR) | `munchner-kirchenradio-mkr.webp` | 512x512 PNG | https://www.michaelsbund.de/out/SMB/img/favicons/android-chrome-512x512.png |
+| egoFM H&K [LQ] | `egofm.webp` | 17128x5707 PNG | https://www.egofm.de/images/site/logo_white.svg |
+| Gong 97.1 Rockballads | `gong-97-1-rockballads.webp` | 600x600 PNG | https://assets.radioplayer.org/276/2761970/600/600/kyagp8oi.png |
+| Camillo 92.9 | `camillo-92-9.webp` | 512x512 PNG | https://camillo929.de/wp-content/uploads/2025/12/cropped-Camillo-Favicon-2.png |
+| bigFM Bayern | `bigfm-bayern.webp` | 600x600 WEBP | https://image.atsw.de/atsw/production/2026-07/bigfm_bayern_600x600_px.jpg |
+| Radio Bob - Women of Rock | `radio-bob-women-of-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| unserRadio Passau | `unserradio-passau.webp` | 512x512 PNG | https://www.unserradio.de/storage/thumbs/512x512/r:1671113505/5446.png |
+| Radio Gong Schweinfurt | `radio-gong-wurzburg.webp` | 1000x1000 JPEG | https://www.radiogong.com/storage/thumbs/1000x1000/r:1765965437/pfum3yt4ds1rb.jpg |
+| Radio CBROM live | `radio-cbrom-live.webp` | 512x512 PNG | https://radio.cbromlive.de/icon-512.png |
+| Schwany5 Oberkrain | `radio-herzklang-volkstumliche-schlager.webp` | 1447x1929 JPEG | https://www.schwany.de/blog/files/Schranner-Helmut.jpg |
+| Radio F - Coppa Italiana | `radio-f-coppa-italiana.webp` | 600x600 PNG | https://assets.radioplayer.org/276/2761210/600/600/kyeiuc2u.png |
+| extra-radio \| Hochfrankenradio \| Hof | `extra-radio-hochfrankenradio-hof.webp` | 512x512 PNG | https://hof-programm.de/wp-content/uploads/2023/02/cropped-hp-Logo-Favicon.png |
+| Radio Gong 96.3 München - Akustic Covers | `radio-gong-96-3-munchen-akustic-covers.webp` | 192x192 PNG (upscaled) | https://www.radiogong.de/x-beliebige/favicons/android-chrome-192x192.png |
+| Gong FM Chartshow | `gong-fm-chartshow.webp` | 1920x1920 PNG | https://gongfm.s3-cdn.welocal.cloud/sources/5fb569edbb934.svg |
+| Radio Welle Landsberg | `radio-welle-landsberg.webp` | 512x512 PNG | https://www.welle-landsberg.de/wp-content/uploads/2019/09/cropped-favicon.png |
+| Radio Galaxy Landshut | `radio-galaxy-oberfranken.webp` | 512x512 PNG | https://landshut.radiogalaxy.de/storage/thumbs/512x512/r:1677152766/22882.png |
+| Clubhouse (by MineMusic) | `2000er-hits-by-minemusic.webp` | 1445x1089 PNG | https://club-minemusic.eu/img/webp/logo_winter.png |
+| Best of Rock FM - Party Rock | `best-of-rock-fm-80s-rock.webp` | 116x115 PNG | https://www.best-of-rock.fm/favicon.svg |
+| popadelica | `popadelica.webp` | 100x100 PNG (upscaled) | https://nl.radio.net/100/lautfm-popadelica.png |
+| RADIO BRENNER | `radio-brenner.webp` | 180x180 PNG (upscaled) | https://radiobrenner.it/apple-touch-icon.png?v=1794151213 |
+| Fantasy Lounge | `radio-fantasy-augsburg.webp` | 512x512 PNG | https://www.fantasy.de/storage/thumbs/512x512/r:1796981670/k34miaqlghhq8.png |
+| Crm 92.4 | `christliches-radio-munchen.webp` | 512x512 PNG | https://christlichesradio.de/storage/thumbs/512x512/r:1729866404/791lo3107c01q.png |
+| Erngy (NRJ) MadeInGermany | `energy-munchen.webp` | 444x519 PNG | https://www.energy.de/themes/nrj_energy/assets/images/logo/ENERGY_Logo_OnDark.svg |
+| Radio Augsburg | `radio-augsburg.webp` | 512x512 PNG | https://www.radio-augsburg.de/storage/thumbs/512x512/r:1704897685/14414.png |
+| Radio Geretsried | `radio-geretsried.webp` | 3424x1431 PNG | https://www.radio-geretsried.de/assets/img/logo-farbig.svg?v=1791625707 |
+| move IT Radio | `move-it-radio.webp` | 638x638 PNG | https://radio.move-it-online.net/images/move-it-logo-round.png |
+| Radio Z | `radio-z.webp` | 512x512 PNG | https://www.radio-z.net/storage/thumbs/512x512/r:1720104118/k96jmah7f5j5g.png |
+| Radio 8 Ansbach | `radio-8-megaher-t-z-fur-mittelfranken.webp` | 512x512 PNG | https://www.radio8.de/storage/thumbs/512x512/r:1518431307/27773.png |
+| Billy Billmaier Rock Radio | `billy-billmaier-rock-radio.webp` | 284x276 JPEG (upscaled) | https://www.billmaier-rock-radio.de/assets/bb-icon.jpg |
+| Gong FM Workout | `gong-fm-workout.webp` | 1920x1920 PNG | https://gongfm.s3-cdn.welocal.cloud/sources/5fb569ee0335d.svg |
+| 90er Hits (by MineMusic) | `2000er-hits-by-minemusic.webp` | 1445x1089 PNG | https://minemusic.eu/img/webp/logo_winter.png |
+| Radio Fränkisch Spoken | `radio-frankisch-spoken.webp` | 512x512 JPEG | https://zachmeier.de/blog/wp-content/uploads/2026/01/cropped-logo-zachmusik.jpg |
+| BAYERNSOUND (by MineMusic) | `2000er-hits-by-minemusic.webp` | 1445x1089 PNG | https://minemusic.eu/img/webp/logo_winter.png |
+| 95.5 Charivari LIVE | `95-5-charivari-live.webp` | 2000x864 PNG | https://www.charivari.de/wp-content/uploads/images/logo-955-charivari.svg |
+| GGRN - Global German Radio Network | `ggrn-global-german-radio-network.webp` | 512x512 PNG | https://ggrn.de/wordpress/wp-content/uploads/2021/11/cropped-ggrn-1.png |
+| egoFM Sun [LQ] | `egofm.webp` | 17128x5707 PNG | https://www.egofm.de/images/site/logo_white.svg |
+| Munichs Hardest Hits | `munich-s-hardest-hits.webp` | 600x600 PNG | https://www.munichshardesthits.com/images/MHH-Logo_rund-gelb.png |
+| munich.fm | `munich-fm.webp` | 1080x1080 JPEG | https://www.munich.fm/wp-content/uploads/2023/03/MFM-LOGO-2023.jpg |
+| Radio Primaton | `radio-gong-wurzburg.webp` | 1000x1000 JPEG | https://www.radiogong.com/storage/thumbs/1000x1000/r:1765965437/pfum3yt4ds1rb.jpg |
+| MineMusic | `2000er-hits-by-minemusic.webp` | 1445x1089 PNG | https://minemusic.eu/img/webp/logo_winter.png |
+| Glonntalradio | `glonntalradio.webp` | 300x300 PNG | https://www.glonntalradio.de/themes/Glonntal/images/logo3.png |
+| Sonnenklar TV | `sonnenklar-tv.webp` | 300x300 PNG | https://raw.githubusercontent.com/teamblue65/LOGO/master/SONNENKLAR.png |
+| Radio Gong 96.3 München - Kids | `radio-gong-96-3-munchen-akustic-covers.webp` | 192x192 PNG (upscaled) | https://www.radiogong.de/x-beliebige/favicons/android-chrome-192x192.png |
+| Radio F - Made in Germany | `radio-f-made-in-germany.webp` | 600x600 PNG | https://assets.radioplayer.org/276/2761464/600/600/kyej10fo.png |
+| Radio Kö Augsburg | `radio-ko-augsburg.webp` | 1600x1600 JPEG | https://radio-koe.com/__l5e/assets-v1/e2ccc001-2755-47c4-87ff-887ba6d9cf86/radio-koe-logo-augsburg.jpg |
+| RadioApex | `laut-fm-lofi.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| Puls | `puls.webp` | 180x180 PNG (upscaled) | https://www.br.de/radio/live/logos/apple-touch-icon.png |
+| Radio Euroherz (LQ) | `radio-euroherz-hq.webp` | 512x512 PNG | https://www.euroherz.de/storage/thumbs/512x512/r:1696167405/914.png |
+| RT1 Rock | `rt1-relax.webp` | 512x512 PNG | https://rt1.imsueden.de/storage/thumbs/512x512/r:1678126825/1618.png |
+| W RADIO FM | `w-radio-fm.webp` | 1080x1080 PNG | https://wiedmanrecords.com/wp-content/uploads/2026/04/logo-icono-w.png |
+| Studentenfunk | `studentenfunk.webp` | 1121x900 WEBP | https://studentenfunk-regensburg.de/wp-content/uploads/2018/04/linien-schrift.png |
+| Akademieradio | `akademieradio.webp` | 112x112 PNG (upscaled) | https://akademieradio.de/favicon.png?v=8j82yw9X9p |
