@@ -1682,3 +1682,26 @@ This folder grows in state batches. The app repository's `batches/` folder recor
 | NB-Radiotreff 88,0 | `mediatop-radio.webp` | 142x142 PNG (upscaled) | https://medienanstalt-mv.de/styles/images/apple-touch-icon.png |
 | radio 98eins | `mediatop-radio.webp` | 142x142 PNG (upscaled) | https://medienanstalt-mv.de/styles/images/apple-touch-icon.png |
 | Radio Entertainment | `radio-entertainment.webp` | 1854x1113 WEBP | https://marcolorenz-entertainment.de/_next/image?url=%2Fopus_logo.png&w=2048&q=75 |
+| Schlagerparadies | `schlagerparadies.webp` | 1024x576 JPEG | https://schlagerparadies.de/images/rsp_setup/radio-schlagerparadies-logo.jpg |
+| SR3 Saarlandwelle 128k | `sr3-saarlandwelle-128k.webp` | 500x281 JPEG (upscaled) | https://www.sr.de/sr/logo_sr_socialmedia_share100~_v-sr__169__500.jpeg |
+| SR1 Europawelle | `sr3-saarlandwelle-128k.webp` | 500x281 JPEG (upscaled) | https://www.sr.de/sr/logo_sr_socialmedia_share100~_v-sr__169__500.jpeg |
+| Classic Rock Radio | `classic-rock-radio.webp` | 313x313 PNG | https://www.classicrock-radio.de//assets/img/favicon.svg |
+| Radio Salü | `radio-salu.webp` | 800x800 JPEG | https://www.salue.de/musik/logos-webradio-digital/quadrat/Jetzt_Live_1.jpg |
+| SR 2 KulturRadio | `sr-2-kulturradio.webp` | 630x630 JPEG | http://is3.mzstatic.com/image/thumb/Purple69/v4/e0/21/f5/e021f58d-21e7-877c-0ccc-1cb9bcdcc428/source/1200x630bb.jpg |
+| SR Kultur | `sr3-saarlandwelle-128k.webp` | 500x281 JPEG (upscaled) | https://www.sr.de/sr/logo_sr_socialmedia_share100~_v-sr__169__500.jpeg |
+| SR 3 Saarlandwelle (56 kbit/s) | `sr-3-saarlandwelle-56-kbit-s.webp` | 300x300 PNG | https://lh3.googleusercontent.com/gdXevHV5vIDttggvGr_Dv3XI_DTnhmLiUJ0VD8OL1tX0s9Dvrkqctbu3GrhKbE-bRiAy=w300 |
+| Cityradio St. Wendel | `cityradio-st-wendel.webp` | 512x512 PNG | https://cityradio.saarland/assets/img/icon.svg |
+| SR 1 Europawelle (56 kbit/s) | `sr3-saarlandwelle-128k.webp` | 500x281 JPEG (upscaled) | https://www.sr.de/sr/logo_sr_socialmedia_share100~_v-sr__169__500.jpeg |
+| SR 1 | `sr3-saarlandwelle-128k.webp` | 500x281 JPEG (upscaled) | https://www.sr.de/sr/logo_sr_socialmedia_share100~_v-sr__169__500.jpeg |
+| SR 2 KulturRadio MP3 256 | `sr-2-kulturradio-mp3-256.webp` | 600x600 PNG | https://assets.radioplayer.org/276/276367/600/600/kzh8gidn.png |
+| Schlagerhölle | `schlagerparadies.webp` | 1024x576 JPEG | https://schlagerparadies.de/images/rsp_setup/radio-schlagerparadies-logo.jpg |
+| SR 2 KulturRadio (56 kbit/s) | `sr-2-kulturradio.webp` | 630x630 JPEG | http://is3.mzstatic.com/image/thumb/Purple69/v4/e0/21/f5/e021f58d-21e7-877c-0ccc-1cb9bcdcc428/source/1200x630bb.jpg |
+| bigFM Saarland | `bigfm-saarland.webp` | 1024x768 WEBP | https://image.atsw.de/atsw/production/2024-07/bigfm-sl-web-clean-1600x1600_1.jpg?crop=1600%2C1200%2C0%2C200&h=&rect=0%2C200%2C1600%2C1200&w=800&width=1024 |
+| Radio Salü in the Mix | `radio-salu.webp` | 800x800 JPEG | https://www.salue.de/musik/logos-webradio-digital/quadrat/Jetzt_Live_1.jpg |
+| Radio Salü Mallorca-Style | `radio-salu.webp` | 800x800 JPEG | https://www.salue.de/musik/logos-webradio-digital/quadrat/Jetzt_Live_1.jpg |
+| Radio Salü Kulthits | `radio-salu.webp` | 800x800 JPEG | https://www.salue.de/musik/logos-webradio-digital/quadrat/Jetzt_Live_1.jpg |
+| SR HD | `sr3-saarlandwelle-128k.webp` | 500x281 JPEG (upscaled) | https://www.sr.de/sr/logo_sr_socialmedia_share100~_v-sr__169__500.jpeg |
+| Antenne Saar (56 kbit/s) | `sr3-saarlandwelle-128k.webp` | 500x281 JPEG (upscaled) | https://www.sr.de/sr/logo_sr_socialmedia_share100~_v-sr__169__500.jpeg |
+| BO Radio | `bo-radio.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| Radio Gegenplan | `radio-gegenplan.webp` | 1000x1000 PNG | https://radio.gegenplan.net/wp-content/uploads/2026/10/Gegenplan-Logo-1.1.png |
+| Radio Homburg | `cityradio-st-wendel.webp` | 512x512 PNG | https://cityradio.saarland/assets/img/icon.svg |

@@ -2616,6 +2616,13 @@
       "source": "https://antenne-landau.de/wp-content/uploads/2026/08/cropped-TRG-Fav.png"
     },
     {
+      "id": "9639cf19-0601-11e8-ae97-52543be04c81",
+      "name": "Antenne Saar (56 kbit/s)",
+      "file": "de/sr3-saarlandwelle-128k.webp",
+      "original": "500x281 JPEG (upscaled)",
+      "source": "https://www.sr.de/sr/logo_sr_socialmedia_share100~_v-sr__169__500.jpeg"
+    },
+    {
       "id": "e1366c5b-50b2-4e85-84d5-141a48af38ab",
       "name": "Antenne Sachsen",
       "file": "de/antenne-sachsen.webp",
@@ -3337,6 +3344,13 @@
       "source": "https://image.atsw.de/atsw/production/2023-04/bigFM_Rihanna_600x600.jpg"
     },
     {
+      "id": "15823786-ac1d-488c-bbd3-c9599b6d7ae8",
+      "name": "bigFM Saarland",
+      "file": "de/bigfm-saarland.webp",
+      "original": "1024x768 WEBP",
+      "source": "https://image.atsw.de/atsw/production/2024-07/bigfm-sl-web-clean-1600x1600_1.jpg?crop=1600%2C1200%2C0%2C200&h=&rect=0%2C200%2C1600%2C1200&w=800&width=1024"
+    },
+    {
       "id": "886d733b-8151-47ae-b1e0-58834f73dd9e",
       "name": "bigFM Slow Jamz",
       "file": "de/bigfm-xmas.webp",
@@ -3412,6 +3426,13 @@
       "file": "de/bn-radio.webp",
       "original": "512x512 PNG",
       "source": "https://bn-radio.de/wp-content/uploads/2021/09/cropped-pr-demo3-favicon.png"
+    },
+    {
+      "id": "79094390-77fd-438c-bceb-8f8b8928a1d1",
+      "name": "BO Radio",
+      "file": "de/bo-radio.webp",
+      "original": "1200x1200 PNG",
+      "source": "https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png"
     },
     {
       "id": "a8fcea76-eacc-4b83-97c7-430cd9ae0f66",
@@ -3706,6 +3727,27 @@
       "file": "de/city-hunter-ost-24-7.webp",
       "original": "512x512 PNG",
       "source": "http://5.178.110.76:8000/logo.png"
+    },
+    {
+      "id": "71c39dd0-7e3d-419e-9dcb-16562cf7da1d",
+      "name": "Cityradio St. Wendel",
+      "file": "de/cityradio-st-wendel.webp",
+      "original": "512x512 PNG",
+      "source": "https://cityradio.saarland/assets/img/icon.svg"
+    },
+    {
+      "id": "960f0a94-0601-11e8-ae97-52543be04c81",
+      "name": "Classic Rock Radio",
+      "file": "de/classic-rock-radio.webp",
+      "original": "313x313 PNG",
+      "source": "https://www.classicrock-radio.de//assets/img/favicon.svg"
+    },
+    {
+      "id": "0b312368-dc4f-11e8-a9cc-52543be04c81",
+      "name": "Classic Rock Radio",
+      "file": "de/classic-rock-radio.webp",
+      "original": "313x313 PNG",
+      "source": "https://www.classicrock-radio.de//assets/img/favicon.svg"
     },
     {
       "id": "0275f1fc-e179-4c0e-a0ed-be03b1f22f4c",
@@ -9420,6 +9462,13 @@
       "source": "https://passau.radiogalaxy.de/storage/thumbs/512x512/r:1677262055/21610.png"
     },
     {
+      "id": "c467c864-b6b8-4a30-996f-c308d225172e",
+      "name": "Radio Gegenplan",
+      "file": "de/radio-gegenplan.webp",
+      "original": "1000x1000 PNG",
+      "source": "https://radio.gegenplan.net/wp-content/uploads/2026/10/Gegenplan-Logo-1.1.png"
+    },
+    {
       "id": "80033bda-5f70-4373-877b-54d9e9d24846",
       "name": "Radio Geretsried",
       "file": "de/radio-geretsried.webp",
@@ -9544,6 +9593,13 @@
       "file": "de/radio-holiday.webp",
       "original": "1063x709 PNG",
       "source": "https://radioholiday.de/wp-content/uploads/2020/06/radio_holiday_logo-min.png"
+    },
+    {
+      "id": "fea90e13-34bc-4a6f-8f8e-d929f750825a",
+      "name": "Radio Homburg",
+      "file": "de/cityradio-st-wendel.webp",
+      "original": "512x512 PNG",
+      "source": "https://cityradio.saarland/assets/img/icon.svg"
     },
     {
       "id": "146903c4-805a-41ea-907a-c7e30192905d",
@@ -10496,6 +10552,34 @@
       "file": "de/saalewelle.webp",
       "original": "1254x1254 PNG",
       "source": "https://saalewelle.com/upload/LOGS%20RADIO%20TUNER/Saalewelle.de%20Sticker%20mit%20myTuner-Logo.png"
+    },
+    {
+      "id": "960cdd00-0601-11e8-ae97-52543be04c81",
+      "name": "Radio Salü",
+      "file": "de/radio-salu.webp",
+      "original": "800x800 JPEG",
+      "source": "https://www.salue.de/musik/logos-webradio-digital/quadrat/Jetzt_Live_1.jpg"
+    },
+    {
+      "id": "9627c216-0601-11e8-ae97-52543be04c81",
+      "name": "Radio Salü in the Mix",
+      "file": "de/radio-salu.webp",
+      "original": "800x800 JPEG",
+      "source": "https://www.salue.de/musik/logos-webradio-digital/quadrat/Jetzt_Live_1.jpg"
+    },
+    {
+      "id": "9627cfa1-0601-11e8-ae97-52543be04c81",
+      "name": "Radio Salü Kulthits",
+      "file": "de/radio-salu.webp",
+      "original": "800x800 JPEG",
+      "source": "https://www.salue.de/musik/logos-webradio-digital/quadrat/Jetzt_Live_1.jpg"
+    },
+    {
+      "id": "96275e39-0601-11e8-ae97-52543be04c81",
+      "name": "Radio Salü Mallorca-Style",
+      "file": "de/radio-salu.webp",
+      "original": "800x800 JPEG",
+      "source": "https://www.salue.de/musik/logos-webradio-digital/quadrat/Jetzt_Live_1.jpg"
     },
     {
       "id": "6c8eb60f-bbda-487e-a173-ed919c263ed6",
@@ -12199,6 +12283,20 @@
       "source": "https://www.sachsen-fernsehen.de/storage/thumbs/512x512/r:1660670391/1068454.png"
     },
     {
+      "id": "960d6c18-0601-11e8-ae97-52543be04c81",
+      "name": "Schlagerhölle",
+      "file": "de/schlagerparadies.webp",
+      "original": "1024x576 JPEG",
+      "source": "https://schlagerparadies.de/images/rsp_setup/radio-schlagerparadies-logo.jpg"
+    },
+    {
+      "id": "9607be6f-0601-11e8-ae97-52543be04c81",
+      "name": "Schlagerparadies",
+      "file": "de/schlagerparadies.webp",
+      "original": "1024x576 JPEG",
+      "source": "https://schlagerparadies.de/images/rsp_setup/radio-schlagerparadies-logo.jpg"
+    },
+    {
       "id": "776119fc-5fbb-475b-b7a3-728d5df04ddd",
       "name": "SchlagerPop24",
       "file": "de/schlagerpop24.webp",
@@ -12372,6 +12470,76 @@
       "file": "de/sprollywood.webp",
       "original": "600x600 PNG",
       "source": "https://assets.laut.fm/b94f782f42ccda4118a8c06c8c0ad652"
+    },
+    {
+      "id": "f945d630-e14a-4a55-9162-c472317e0138",
+      "name": "SR 1",
+      "file": "de/sr3-saarlandwelle-128k.webp",
+      "original": "500x281 JPEG (upscaled)",
+      "source": "https://www.sr.de/sr/logo_sr_socialmedia_share100~_v-sr__169__500.jpeg"
+    },
+    {
+      "id": "963a1bbe-0601-11e8-ae97-52543be04c81",
+      "name": "SR 1 Europawelle (56 kbit/s)",
+      "file": "de/sr3-saarlandwelle-128k.webp",
+      "original": "500x281 JPEG (upscaled)",
+      "source": "https://www.sr.de/sr/logo_sr_socialmedia_share100~_v-sr__169__500.jpeg"
+    },
+    {
+      "id": "960cad57-0601-11e8-ae97-52543be04c81",
+      "name": "SR 2 KulturRadio",
+      "file": "de/sr-2-kulturradio.webp",
+      "original": "630x630 JPEG",
+      "source": "http://is3.mzstatic.com/image/thumb/Purple69/v4/e0/21/f5/e021f58d-21e7-877c-0ccc-1cb9bcdcc428/source/1200x630bb.jpg"
+    },
+    {
+      "id": "96153b70-0601-11e8-ae97-52543be04c81",
+      "name": "SR 2 KulturRadio (56 kbit/s)",
+      "file": "de/sr-2-kulturradio.webp",
+      "original": "630x630 JPEG",
+      "source": "http://is3.mzstatic.com/image/thumb/Purple69/v4/e0/21/f5/e021f58d-21e7-877c-0ccc-1cb9bcdcc428/source/1200x630bb.jpg"
+    },
+    {
+      "id": "e6b44d50-d053-4855-80f5-85b454940c11",
+      "name": "SR 2 KulturRadio MP3 256",
+      "file": "de/sr-2-kulturradio-mp3-256.webp",
+      "original": "600x600 PNG",
+      "source": "https://assets.radioplayer.org/276/276367/600/600/kzh8gidn.png"
+    },
+    {
+      "id": "963947c7-0601-11e8-ae97-52543be04c81",
+      "name": "SR 3 Saarlandwelle (56 kbit/s)",
+      "file": "de/sr-3-saarlandwelle-56-kbit-s.webp",
+      "original": "300x300 PNG",
+      "source": "https://lh3.googleusercontent.com/gdXevHV5vIDttggvGr_Dv3XI_DTnhmLiUJ0VD8OL1tX0s9Dvrkqctbu3GrhKbE-bRiAy=w300"
+    },
+    {
+      "id": "7e434b4c-acd9-4cf2-b53c-ba3e59222684",
+      "name": "SR HD",
+      "file": "de/sr3-saarlandwelle-128k.webp",
+      "original": "500x281 JPEG (upscaled)",
+      "source": "https://www.sr.de/sr/logo_sr_socialmedia_share100~_v-sr__169__500.jpeg"
+    },
+    {
+      "id": "8f781bed-2334-4fcf-989a-a43ef620ddb9",
+      "name": "SR Kultur",
+      "file": "de/sr3-saarlandwelle-128k.webp",
+      "original": "500x281 JPEG (upscaled)",
+      "source": "https://www.sr.de/sr/logo_sr_socialmedia_share100~_v-sr__169__500.jpeg"
+    },
+    {
+      "id": "8b2d3a89-9a48-11e8-a767-52543be04c81",
+      "name": "SR1 Europawelle",
+      "file": "de/sr3-saarlandwelle-128k.webp",
+      "original": "500x281 JPEG (upscaled)",
+      "source": "https://www.sr.de/sr/logo_sr_socialmedia_share100~_v-sr__169__500.jpeg"
+    },
+    {
+      "id": "8070272f-99fd-4ba0-8540-defb2d087398",
+      "name": "SR3 Saarlandwelle 128k",
+      "file": "de/sr3-saarlandwelle-128k.webp",
+      "original": "500x281 JPEG (upscaled)",
+      "source": "https://www.sr.de/sr/logo_sr_socialmedia_share100~_v-sr__169__500.jpeg"
     },
     {
       "id": "9b3b3cef-ff08-4270-b158-3d83e1aef852",
