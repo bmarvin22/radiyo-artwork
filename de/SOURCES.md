@@ -1802,3 +1802,4 @@ This folder grows in state batches. The app repository's `batches/` folder recor
 | PARTYBOX MOERS | `partybox-moers.webp` | 1024x1024 WEBP | https://primary.jwwb.nl/public/i/p/c/temp-awwfwxhnwslrqruzfliy/file_0000000001708210a903da488d7ba8e7-high-ttc5tp.png?enable-io=true&enable=upscale&fit=bounds&width=1024 |
 | RadioTV1 | `radiotv1.webp` | 512x512 PNG | https://www.radiotvmg.de/assets/logo-rtmg-icon.png |
 | Radio Nordseewelle 2 | `radio-nordseewelle-2.webp` | 700x320 PNG | https://nordseewelle2.de/nsw/images/nsw2_logo.png |
+| RPR1. Ed Sheeran | `rpr1-ed-sheeran.webp` | 1600x1600 WEBP | https://image.atsw.de/atsw/production/2023-04/RPR1_EdSheeran_600x600.jpg |
