@@ -3253,6 +3253,13 @@
       "source": "https://image.atsw.de/atsw/production/2024-07/bigfm_balkan_600x600_px.jpg"
     },
     {
+      "id": "55e9cf34-0d62-483f-bda9-753ca6fff87a",
+      "name": "bigFM Bremen",
+      "file": "de/bigfm-bremen.webp",
+      "original": "1200x1200 WEBP",
+      "source": "https://image.atsw.de/atsw/production/2026-07/bigfm_bayern_ohnelogo_1200x1200.jpg"
+    },
+    {
       "id": "8f3a4d96-02e1-4721-9bd5-80f82e5f67cd",
       "name": "bigFM Charts",
       "file": "de/bigfm-charts.webp",
@@ -3601,6 +3608,69 @@
       "file": "de/breakz-fm-by-rm-fm-rautemusik.webp",
       "original": "512x512 PNG",
       "source": "https://breakz.fm/assets/logo.png"
+    },
+    {
+      "id": "e6822dac-209c-4ea2-b565-643cf1b31ce1",
+      "name": "Bremen Eins",
+      "file": "de/bremen-eins.webp",
+      "original": "1240x1240 PNG",
+      "source": "https://www.bremeneins.de/static/img/favicons/favicon.svg?v=5"
+    },
+    {
+      "id": "35136214-f54e-48c8-a430-74b104dcbc11",
+      "name": "Bremen Eins Beat-Club",
+      "file": "de/bremen-eins.webp",
+      "original": "1240x1240 PNG",
+      "source": "https://www.bremeneins.de/static/img/favicons/favicon.svg?v=5"
+    },
+    {
+      "id": "c6a2f638-0f06-4fff-83c6-f5d6df9080dd",
+      "name": "Bremen Eins Spezial",
+      "file": "de/bremen-eins.webp",
+      "original": "1240x1240 PNG",
+      "source": "https://www.bremeneins.de/static/img/favicons/favicon.svg?v=5"
+    },
+    {
+      "id": "502e8279-f29f-434b-bf63-f681a2927c3d",
+      "name": "Bremen Eins Weihnachtsradio",
+      "file": "de/bremen-eins.webp",
+      "original": "1240x1240 PNG",
+      "source": "https://www.bremeneins.de/static/img/favicons/favicon.svg?v=5"
+    },
+    {
+      "id": "53027c9a-d6f0-42b5-b444-4b926055a096",
+      "name": "Bremen Six",
+      "file": "de/bremen-six.webp",
+      "original": "500x500 PNG",
+      "source": "https://assets.laut.fm/df7d5d5e9436c036e390d769b1d7c66b"
+    },
+    {
+      "id": "a16a43bc-f737-4ac0-a068-ee4f3de87aa8",
+      "name": "Bremen Vier Hip-Hop-Channel",
+      "file": "de/bremen-vier-hip-hop-channel.webp",
+      "original": "960x960 PNG",
+      "source": "https://www.bremenvier.de/bilder/logo-bremenvier-100~_v-960x960_c-1589529238677.jpg"
+    },
+    {
+      "id": "4db117e7-5fdd-44e6-9f17-066f75189af6",
+      "name": "Bremen Vier Tanzt",
+      "file": "de/bremen-vier-tanzt.webp",
+      "original": "1240x1240 PNG",
+      "source": "https://www.bremenvier.de/static/img/favicons/favicon.svg?v=4"
+    },
+    {
+      "id": "21f2e0cb-88cc-433b-9bff-0c3da7dad6c3",
+      "name": "Bremen Zwei Sounds",
+      "file": "de/bremen-zwei-sounds.webp",
+      "original": "1240x1240 PNG",
+      "source": "https://www.bremenzwei.de/static/img/favicons/favicon.svg?v=5"
+    },
+    {
+      "id": "ab1051e1-5ade-4693-a4b9-f3d13dd12c5c",
+      "name": "Bremen Zwei unencrypted",
+      "file": "de/bremen-zwei-sounds.webp",
+      "original": "1240x1240 PNG",
+      "source": "https://www.bremenzwei.de/static/img/favicons/favicon.svg?v=5"
     },
     {
       "id": "0e70fd09-2116-4571-b010-9c577c8638bf",
@@ -4877,6 +4947,13 @@
       "source": "https://www.energy.de/themes/nrj_energy/assets/images/logo/ENERGY_Logo_OnDark.svg"
     },
     {
+      "id": "960591fc-0601-11e8-ae97-52543be04c81",
+      "name": "Energy Bremen (NRJ)",
+      "file": "de/energy-bremen-nrj.webp",
+      "original": "444x519 PNG",
+      "source": "https://www.energy.de/themes/nrj_energy/assets/images/logo/ENERGY_Logo_OnDark.svg"
+    },
+    {
       "id": "05b70af2-8de9-4d16-aacb-c5952aad0ea5",
       "name": "Energy Christmas Hits",
       "file": "de/energy-munchen.webp",
@@ -4901,6 +4978,13 @@
       "id": "597d4cfc-93c4-11e9-a605-52543be04c81",
       "name": "Energy Top 40",
       "file": "de/energy-top-40.webp",
+      "original": "444x519 PNG",
+      "source": "https://www.energy.de/themes/nrj_energy/assets/images/logo/ENERGY_Logo_OnDark.svg"
+    },
+    {
+      "id": "98b2a7ed-9e10-4757-bed3-2770f717bb6e",
+      "name": "EnergyBremen",
+      "file": "de/energy-bremen-nrj.webp",
       "original": "444x519 PNG",
       "source": "https://www.energy.de/themes/nrj_energy/assets/images/logo/ENERGY_Logo_OnDark.svg"
     },
@@ -5988,6 +6072,13 @@
       "file": "de/halbtrocken-radio.webp",
       "original": "512x512 PNG",
       "source": "https://hitradiogermany.net/wp-content/uploads/2019/02/cropped-Logo-Germany-Icon.png"
+    },
+    {
+      "id": "79bd58af-40f2-11ea-a9fa-52543be04c81",
+      "name": "Hall of Music",
+      "file": "de/hall-of-music.webp",
+      "original": "512x512 PNG",
+      "source": "https://www.hall-of-music.org/wordpress/wp-content/uploads/2017/08/cropped-Logo-1.png"
     },
     {
       "id": "5a56abe3-938a-4d0e-b717-1c7c12aa06ff",
@@ -8146,6 +8237,13 @@
       "source": "https://www.planetradio.de/fileadmin/_processed_/9/a/csm_planet_logo_16x9_7cb921ed76.png"
     },
     {
+      "id": "d565778b-f29a-42c7-8a2d-5b45019cb3e2",
+      "name": "POP LOUNGE CAFE",
+      "file": "de/pop-lounge-cafe.webp",
+      "original": "960x820 PNG",
+      "source": "https://poploungecafe.com/brand/emblem-dark.svg"
+    },
+    {
       "id": "1fcc0cee-2c35-411b-844e-295819712bae",
       "name": "popadelica",
       "file": "de/popadelica.webp",
@@ -9098,11 +9196,25 @@
       "source": "https://player.ffn.de/assets/favicon/apple-touch-icon.png"
     },
     {
+      "id": "23c0b3e2-63f0-40a3-9fa1-ff6750c0f216",
+      "name": "Radio Bollerwagen",
+      "file": "de/radio-bollerwagen.webp",
+      "original": "180x180 PNG (upscaled)",
+      "source": "https://player.ffn.de/assets/favicon/apple-touch-icon.png"
+    },
+    {
       "id": "960e1792-0601-11e8-ae97-52543be04c81",
       "name": "Radio Bonn/Rhein-Sieg",
       "file": "de/radio-bonn-rhein-sieg.webp",
       "original": "1400x1400 PNG",
       "source": "https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/0143-24-5.png"
+    },
+    {
+      "id": "cb748648-c5dc-448b-bf15-33c9ac84c590",
+      "name": "Radio Bremen 1",
+      "file": "de/bremen-eins.webp",
+      "original": "1240x1240 PNG",
+      "source": "https://www.bremeneins.de/static/img/favicons/favicon.svg?v=5"
     },
     {
       "id": "df527d1d-a879-4432-a893-3905b72b2465",
@@ -13991,6 +14103,13 @@
       "source": "https://cdn-profiles.tunein.com/s311063/images/logog.png?t=890"
     },
     {
+      "id": "09cd32bf-b92b-4f37-878f-45af0ada6e99",
+      "name": "Wolkenradio",
+      "file": "de/wolkenradio.webp",
+      "original": "1000x664 PNG",
+      "source": "https://wolkenradio.net/wp-content/uploads/sites/10/2025/09/wolkenradio_logo_pictogram.png"
+    },
+    {
       "id": "bfd55baa-e4dc-4726-ba51-956756821b20",
       "name": "WORLD CLUB DOME Radio - Das offizielle Radio des WORLD CLUB DOME Festivals mit den besten DJ-Sets und dem Livestream vom größten Club der Welt - Dance, Electro, EDM, Techno, DJ Live Sets",
       "file": "de/world-club-dome-radio-das-offizielle-radio.webp",
@@ -14024,6 +14143,13 @@
       "file": "de/yaraka-radio.webp",
       "original": "3049x3049 PNG",
       "source": "https://www.yarakaradio.com/Logo_yaraka_radio_round.png"
+    },
+    {
+      "id": "ce64dcc5-f721-40b2-b3b6-2260d0ed7b02",
+      "name": "Zeiglers wunderbare Welt des Pop",
+      "file": "de/bremen-vier-tanzt.webp",
+      "original": "1240x1240 PNG",
+      "source": "https://www.bremenvier.de/static/img/favicons/favicon.svg?v=4"
     },
     {
       "id": "e437e6fe-2687-437d-b2dc-2e452f4634b8",

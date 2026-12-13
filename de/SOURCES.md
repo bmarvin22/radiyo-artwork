@@ -1731,3 +1731,20 @@ This folder grows in state batches. The app repository's `batches/` folder recor
 | Radio Mixtape - Live | `radio-mixtape-live.webp` | 1400x1400 PNG | https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/rami-10-5.png |
 | Radio Mixtape - Rock Classics | `radio-mixtape-rock-classics.webp` | 1400x1400 PNG | https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/rami-23-5.png |
 | Radio Emscher Lippe Lokalradio | `radio-emscher-lippe-lokalradio.webp` | 512x512 PNG | https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/0166-10-28.png |
+| Bremen Eins | `bremen-eins.webp` | 1240x1240 PNG | https://www.bremeneins.de/static/img/favicons/favicon.svg?v=5 |
+| Energy Bremen (NRJ) | `energy-bremen-nrj.webp` | 444x519 PNG | https://www.energy.de/themes/nrj_energy/assets/images/logo/ENERGY_Logo_OnDark.svg |
+| Radio Bremen 1 | `bremen-eins.webp` | 1240x1240 PNG | https://www.bremeneins.de/static/img/favicons/favicon.svg?v=5 |
+| POP LOUNGE CAFE | `pop-lounge-cafe.webp` | 960x820 PNG | https://poploungecafe.com/brand/emblem-dark.svg |
+| Bremen Zwei Sounds | `bremen-zwei-sounds.webp` | 1240x1240 PNG | https://www.bremenzwei.de/static/img/favicons/favicon.svg?v=5 |
+| bigFM Bremen | `bigfm-bremen.webp` | 1200x1200 WEBP | https://image.atsw.de/atsw/production/2026-07/bigfm_bayern_ohnelogo_1200x1200.jpg |
+| EnergyBremen | `energy-bremen-nrj.webp` | 444x519 PNG | https://www.energy.de/themes/nrj_energy/assets/images/logo/ENERGY_Logo_OnDark.svg |
+| Bremen Eins Weihnachtsradio | `bremen-eins.webp` | 1240x1240 PNG | https://www.bremeneins.de/static/img/favicons/favicon.svg?v=5 |
+| Bremen Vier Tanzt | `bremen-vier-tanzt.webp` | 1240x1240 PNG | https://www.bremenvier.de/static/img/favicons/favicon.svg?v=4 |
+| Bremen Eins Beat-Club | `bremen-eins.webp` | 1240x1240 PNG | https://www.bremeneins.de/static/img/favicons/favicon.svg?v=5 |
+| Bremen Six | `bremen-six.webp` | 500x500 PNG | https://assets.laut.fm/df7d5d5e9436c036e390d769b1d7c66b |
+| Bremen Vier Hip-Hop-Channel | `bremen-vier-hip-hop-channel.webp` | 960x960 PNG | https://www.bremenvier.de/bilder/logo-bremenvier-100~_v-960x960_c-1589529238677.jpg |
+| Bremen Eins Spezial | `bremen-eins.webp` | 1240x1240 PNG | https://www.bremeneins.de/static/img/favicons/favicon.svg?v=5 |
+| Bremen Zwei unencrypted | `bremen-zwei-sounds.webp` | 1240x1240 PNG | https://www.bremenzwei.de/static/img/favicons/favicon.svg?v=5 |
+| Hall of Music | `hall-of-music.webp` | 512x512 PNG | https://www.hall-of-music.org/wordpress/wp-content/uploads/2017/08/cropped-Logo-1.png |
+| Wolkenradio | `wolkenradio.webp` | 1000x664 PNG | https://wolkenradio.net/wp-content/uploads/sites/10/2025/09/wolkenradio_logo_pictogram.png |
+| Zeiglers wunderbare Welt des Pop | `bremen-vier-tanzt.webp` | 1240x1240 PNG | https://www.bremenvier.de/static/img/favicons/favicon.svg?v=4 |
