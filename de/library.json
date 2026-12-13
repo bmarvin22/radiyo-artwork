@@ -6137,6 +6137,13 @@
       "source": "https://www.fullbeansradio.com/assets/graphics/favicon/apple-touch-icon.png?v=20261110"
     },
     {
+      "id": "1daed301-144b-4c85-b923-dcaab10b3917",
+      "name": "Funcrazy Radio",
+      "file": "de/funcrazy-radio.webp",
+      "original": "256x256 PNG",
+      "source": "https://www.funcrazy-radio.de/templates/favicon.ico"
+    },
+    {
       "id": "9c5cdaea-0e00-11e9-a80b-52543be04c81",
       "name": "GANORIUM Radio",
       "file": "de/ganorium-radio.webp",
@@ -8328,6 +8335,13 @@
       "source": "https://onlyai.fm/media/images/branding/logos/branding-sidebar-logo-1778513045127-1778513045128.webp"
     },
     {
+      "id": "4cc6c80d-0fde-4a4f-b995-8194132844ea",
+      "name": "OS-Radio",
+      "file": "de/os-radio.webp",
+      "original": "690x622 PNG",
+      "source": "https://osradio.de/wp-content/uploads/2026/02/Favicon_neu.png"
+    },
+    {
       "id": "ea450840-5829-4e24-81c5-710b59c84669",
       "name": "Osradio 104,8",
       "file": "de/osradio-104-8.webp",
@@ -8975,6 +8989,13 @@
       "id": "b121faee-7fb7-4517-be74-ecfb69053e6c",
       "name": "RADIO 21 Braunschweig",
       "file": "de/radio-21-braunschweig.webp",
+      "original": "6773x6773 PNG",
+      "source": "https://www.radio21.de/fileadmin/footer-logos/The_WOLF_Reduktion_RGB_WH.svg"
+    },
+    {
+      "id": "71a2d7c4-51a3-41e7-b57e-5dc155088156",
+      "name": "Radio 21 Celle",
+      "file": "de/radio-21-celle.webp",
       "original": "6773x6773 PNG",
       "source": "https://www.radio21.de/fileadmin/footer-logos/The_WOLF_Reduktion_RGB_WH.svg"
     },

@@ -1785,3 +1785,6 @@ This folder grows in state batches. The app repository's `batches/` folder recor
 | OnkelsRadio Saarbrigge | `onkelsradio-saarbrigge.webp` | 852x852 PNG | https://www.radio.de/assets/images/station_avatar.svg |
 | antenne Thüringen Rock | `antenne-thuringen-rock.webp` | 100x100 WEBP (upscaled) | https://www.antennethueringen.de/img/Logo-Thueringer-HC_1599.jpg |
 | Chartradio24 | `chartradio24.webp` | 640x640 PNG | https://meinradio.com/?mr_logo=christmasradio24 |
+| Radio 21 Celle | `radio-21-celle.webp` | 6773x6773 PNG | https://www.radio21.de/fileadmin/footer-logos/The_WOLF_Reduktion_RGB_WH.svg |
+| OS-Radio | `os-radio.webp` | 690x622 PNG | https://osradio.de/wp-content/uploads/2026/02/Favicon_neu.png |
+| Funcrazy Radio | `funcrazy-radio.webp` | 256x256 PNG | https://www.funcrazy-radio.de/templates/favicon.ico |
