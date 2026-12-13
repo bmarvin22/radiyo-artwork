@@ -2,8 +2,8 @@
   "version": 1,
   "name": "Radiyo station artwork",
   "generated": "2026-12-13",
-  "tag": "art-v1",
-  "baseUrl": "https://cdn.jsdelivr.net/gh/bmarvin22/radiyo-artwork@art-v1/",
+  "tag": "main",
+  "baseUrl": "https://cdn.jsdelivr.net/gh/bmarvin22/radiyo-artwork@main/",
   "countries": {
     "rw": {
       "name": "Rwanda",

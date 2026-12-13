@@ -12,22 +12,22 @@ layer here.
 
 ## URL
 
-The app release uses the `@art-v1` tag:
+The app uses the `@main` ref:
 
 ```
-https://cdn.jsdelivr.net/gh/bmarvin22/radiyo-artwork@art-v1/<country>/<file>.webp
+https://cdn.jsdelivr.net/gh/bmarvin22/radiyo-artwork@main/<country>/<file>.webp
 ```
 
-The tag makes every release URL immutable, so jsDelivr can cache it permanently.
-New state-batch files are on `main` until the next tagged release.
+A tag is immutable, so jsDelivr can cache it permanently. The `main` ref follows
+the growing state library and revalidates about every 12 hours.
 
 `manifest.json` maps each station id in the release map to its file and gives
 the SHA-256 and byte size of every file. Station ids are Radio Browser UUIDs;
 curated Rwandan rows use the app's `curated:` ids.
 
-The app bundles its own copy of the release map
-(`assets/stations/<cc>/stations.json`), so a new cover needs an app update to
-appear. The CDN does not push changes into a shipped app.
+The app bundles the map in `assets/stations/<cc>/stations.json`. For Germany it
+also merges the state batches, so those covers resolve from the same ref. A new
+station still needs an app update to appear in the list.
 
 ## Update it
 
@@ -43,9 +43,9 @@ German state library (one state at a time, commits and pushes after each):
 node scripts/run-germany-art.mjs
 ```
 
-To publish a release, commit, tag a new version (`art-v2`),
-push, and set the new tag in `artwork.config.json` in the app repository. The
-build refuses to change the files under a tag that is already published.
+To pin a release, commit, tag a version (for example `art-v2`), push, and set
+that tag in `artwork.config.json` in the app repository. The build refuses to
+change the files under a tag that is already published.
 
 ## Provenance
 
