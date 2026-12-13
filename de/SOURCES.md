@@ -1804,3 +1804,1450 @@ This folder grows in state batches. The app repository's `batches/` folder recor
 | Radio Nordseewelle 2 | `radio-nordseewelle-2.webp` | 700x320 PNG | https://nordseewelle2.de/nsw/images/nsw2_logo.png |
 | RPR1. Ed Sheeran | `rpr1-ed-sheeran.webp` | 1600x1600 WEBP | https://image.atsw.de/atsw/production/2023-04/RPR1_EdSheeran_600x600.jpg |
 | METAL ONLY - http://www.metal-only.de,METAL ONLY - http://www.metal-only.de - 24h Black Death Heavy Metal Rock und mehr! | `metal-only-http-www-metal-only-de.webp` | 512x512 PNG | https://jukebox.kreuzbergswiss.ch/logo.png |
+| SWR1 | `swr1.webp` | 1440x1440 WEBP | https://images.swr.de/image/fc2c5323-9e9e-4c73-a6e1-ae981b628d18/AAABjsIHG3A/AAABknAu9es/1x1-L/swr1-logo-schwarz-auf-gelb-100.jpg |
+| 1000 Weihnachten | `1000-weihnachten.webp` | 3840x2160 JPEG | https://radiosummernight.ch/upload/2021/10/19381A2A-35C3-45AA-9FCB-E8C63F0C7072.jpeg |
+| 80s80s Italo Disco | `80s80s-italo-disco.webp` | 600x600 WEBP | https://cdn-profiles.tunein.com/s307738/images/logog.png?t=155074 |
+| N-JOY | `n-joy.webp` | 1920x1080 WEBP | https://images.ndr.de/image/73cff995-7b8e-4c1e-a8ad-8b1d0fb3fedd/AAABkW9IlYg/AAABnSSvrFg/16x9-big/ndrlogo124.webp?width=1920 |
+| 90s90s - Eurodance | `90s90s-eurodance.webp` | 600x600 PNG | https://agginfo.quantumcast.cloud/m/rc/branding/8b4ce81f-3d7a-44bb-b7fc-41357d5a2fc7/90s90s_dance_600x600.png |
+| #TOP 200 DJ CHARTS - JUST MUSIC - DJ REMIX & CHARTS RADIO @ TikTok Charts, Electronic Music, EDM, House, Deep House, Dance Music, Techno & Hypertechno, Top40, Latin Charts, Reggaeton, Urban, HipHop, Club & Party Radio - & LIVE DJ SETS @ Festival Melodic House, Melodic Techno. Best 100 Lounge, Mixed Radio Station @ PartyHits / Schlager Remix Top 50 | `top-200-dj-charts-just-music-dj.webp` | 1200x1200 JPEG | https://i.ibb.co/Gc5TMjP/Top-200-Dj-Charts-breakz-logo.jpg |
+| 0R - DEEP HOUSE \|\| Chillout, Ambient House, Chill, Lounge, Electronic, Dance, Smooth, Vocal, Club, Night, Party, Groove, Melodic, Summer, Beat | `0r-deep-house-chillout-ambient-house-chill.webp` | 2500x2500 PNG | https://i.ibb.co/Y7PzyGxb/Deep-House-TL.png |
+| Inforadio vom rbb | `inforadio-vom-rbb.webp` | 192x192 PNG (upscaled) | https://www.inforadio.de/content/dam/rbb/rbb/logos/touch/inf-192.png |
+| psyradio * fm - progressive | `psyradio-fm-progressive.webp` | 300x300 PNG | https://lh6.ggpht.com/dU5W-XpgWgEgtIt3Ho990I9bre5IZTq7AK2ffSt_bXTDTNQ6eUkTG-WqERh6c_EHPb8=w300 |
+| RADIO BOB! BOBs Alternative Rock | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| Melodic House & Techno @ Technolovers.FM (Chillout, Beach, Festival, Sundowner, Relax, Ibiza, Sea, Ocean Music, Beachclub, Cocktailbar, 2024, 2025, 2026 Future Rave 126, 128, 124 Beats per Minute , BPM) | `melodic-house-techno-technolovers-fm-chillout-beach.webp` | 1200x1200 JPEG | https://i.ibb.co/mFjn8LB/TL-Melodic-House-Techno-png.jpg |
+| 90s90s Techno HQ | `90s90s-techno-hq.webp` | 1024x1024 WEBP | https://images.90s90s.de/files/2019-03/FFD_Logo_schraeg_CMYK_1.png?crop=1200%2C1200%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C1200%2C1200&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| 0R - LO-FI \|\| LoFi, Chill, Study, Hip Hop, Relax, Background, Calm, Instrumental, Smooth, Beats, Coffee, Work, Focus, Soft, Chillhop | `0r-lo-fi-lofi-chill-study-hip.webp` | 2500x2500 PNG | https://i.ibb.co/v6hT16qV/LOFI.png |
+| RADIO BOB - Power Metal | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| Laut.FM 1000 Oldies | `laut-fm-1000-oldies.webp` | 192x192 PNG (upscaled) | https://1000oldies.de/apple-icon.png |
+| Rock Antenne Heavy Metal | `rock-antenne-heavy-metal.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/81/24/d381242e-12fa-4c1b-d06a-85084fad04ea/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.jpg |
+| Christmas Radio | `christmas-radio.webp` | 1200x1200 JPEG | https://lebkuchen-radio.de/img/logo-1200.jpg |
+| Beats Radio | `beats-radio.webp` | 920x920 JPEG | https://krs3.fra1.cdn.digitaloceanspaces.com/images/stations/beats-radio-920-678764de4cc5f055178733.jpg |
+| 90s90s Grunge | `90s90s-grunge.webp` | 1920x1080 WEBP | https://images.90s90s.de/files/2019-03/90s90s_grunge_1920x1080.png?width=2048 |
+| 80s80s Rock | `80s80s-rock.webp` | 1024x768 WEBP | https://images.80s80s.de/files/2020-04/80s80s_fallback.jpg?crop=1440%2C1080%2C292%2C0&h=&rect=292%2C0%2C1440%2C1080&w=800&width=1024 |
+| i love radio - hip hop turnup | `i-love-radio-hip-hop-turnup.webp` | 96x96 PNG (upscaled) | https://ilovemusic.de/favicon.png |
+| 80s80s Maxis | `80s80s-maxis.webp` | 600x600 WEBP | https://cdn-profiles.tunein.com/s309891/images/logog.png?t=162422 |
+| RADIO BOB! BOBs Metal | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| 80s80s In The Mix | `80s80s-rock.webp` | 1024x768 WEBP | https://images.80s80s.de/files/2020-04/80s80s_fallback.jpg?crop=1440%2C1080%2C292%2C0&h=&rect=292%2C0%2C1440%2C1080&w=800&width=1024 |
+| Radio BOB - Nu Metal (mp3 192) | `radio-bob-nu-metal-mp3-192.webp` | 512x512 WEBP | https://images.radiobob.de/files/2024-01/bob_stream-tile_nu-metal.jpg?width=2048 |
+| Weihnachtsmusik.fm American Weihnachten | `weihnachtsmusik-fm-american-weihnachten.webp` | 512x512 PNG | https://upload.weihnachtsmusik.fm/production/static/1795182614201/icons/icon_512.9A0800A0000.png |
+| ROCK ANTENNE Alternative | `rock-antenne-heavy-metal.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/81/24/d381242e-12fa-4c1b-d06a-85084fad04ea/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.jpg |
+| radioeins-rbb-56 kbit/s | `radioeins-rbb-56-kbit-s.webp` | 192x192 PNG (upscaled) | https://www.radioeins.de/content/dam/rbb/rbb/logos/touch/rad-192.png |
+| Nightride FM - Darksynth | `nightride-fm-darksynth.webp` | 180x180 PNG (upscaled) | https://nightride.fm/apple-touch-icon.png |
+| 90s90s Trance | `90s90s-trance.webp` | 1024x768 WEBP | https://images.90s90s.de/files/2024-02/90s90s_trance_1920x1080.jpg?crop=1440%2C1080%2C240%2C0&h=&rect=240%2C0%2C1440%2C1080&w=800&width=1024 |
+| Radio Regenbogen | `radio-regenbogen.webp` | 1024x768 WEBP | https://image.atsw.de/atsw/production/2022-04/jonathan-velasquez-c1ZN57GfDB0-unsplash.jpeg?crop=3769%2C2827%2Ccenter%2Cmiddle&h=&rect=center%2Cmiddle%2C3769%2C2827&w=800&width=1024 |
+| Best Of Rock.FM Rammstein (mp3-256) | `best-of-rock-fm-rammstein-mp3-256.webp` | 581x164 PNG | https://www.best-of-rock.fm/assets/logo-wh.svg |
+| HouseTime.FM | `housetime-fm.webp` | 180x180 PNG (upscaled) | https://www.housetime.fm/media/icons/ht/apple-touch-icon.png |
+| MDR JUMP - Im Osten zu Hause und immer deine Lieblingshits! | `mdr-jump-im-osten-zu-hause-und.webp` | 1920x1080 WEBP | https://images.mdr.de/image/b9fe3a54-ad0c-4f20-8ac3-9dca0c95f705/AAABnXRUSRI/AAABnSSvrFg/16x9-big/logo-green-100.webp?width=1920 |
+| Radio Teddy - Livestream | `radio-teddy-livestream.webp` | 554x554 PNG | https://www.radioteddy.de/images/logo.png |
+| I Love Music - I Love Chillhop | `i-love-radio-hip-hop-turnup.webp` | 96x96 PNG (upscaled) | https://ilovemusic.de/favicon.png |
+| House vs. Hip-Hop, Rap, Deutschrap, R&B, Trap, Techno, House, EDM, Deep House, Hardstyle, Trance, Drum & Bass, Lo-Fi, Chillout, Festival, Club, Party, Afterhour, Beats, Underground, Hype, Techno, TechHouse - Top 40 Charts - DJ Mixtape RADIO | `house-vs-hip-hop-rap-deutschrap-r.webp` | 1200x1200 PNG | https://i.ibb.co/DgmQsmPW/festival-vibes.png |
+| RADIO BOB! BOBs Christmas Rock | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| 1000 Goldschlager | `1000-goldschlager.webp` | 192x192 PNG (upscaled) | https://1000goldschlager.de/apple-icon.png |
+| bigFM LoFi Focus | `bigfm-lofi-focus.webp` | 1600x1600 WEBP | https://image.atsw.de/atsw/production/2022-12/LoFi%20Focus_1600x1600Px.jpg |
+| Radio Paloma - 100% Deutscher Schlager! | `radio-paloma-100-deutscher-schlager.webp` | 512x512 PNG | https://www.radiopaloma.de/storage/thumbs/512x512/r:1720783851/wb743sceh3du5.png |
+| Weihnachtsmusik.fm Best of Weihnachtshits | `weihnachtsmusik-fm-american-weihnachten.webp` | 512x512 PNG | https://upload.weihnachtsmusik.fm/production/static/1795182614201/icons/icon_512.9A0800A0000.png |
+| Radio Bremen 4 | `radio-bremen-4.webp` | 1240x1240 PNG | https://www.bremenvier.de/static/img/favicons/favicon.svg?v=4 |
+| sunshine live - Vocal Trance | `sunshine-live-vocal-trance.webp` | 1024x768 WEBP | https://images.sunshine-live.de/files/2022-01/ssl-fallback-webseite.png?crop=1440%2C1080%2C223%2C0&h=&rect=223%2C0%2C1440%2C1080&w=800&width=1024 |
+| radio eins \| rbb \| neuer Stream \| niedrige Qualität | `radio-eins-rbb-neuer-stream-niedrige-qualitat.webp` | 708x398 PNG | https://www.radioeins.de/content/dam/rbb/rbb/rbb24/layout/Radiologos/radioeins_original.png.png/size=708x398.png |
+| - 100 % - HANDSUP <3 - Non-stop 140 BPM | `100-handsup-3-non-stop-140-bpm.webp` | 1200x1200 PNG | https://i.ibb.co/X5hMzFX/100-handsup.png |
+| DIE NEUE 107.7 Rock & Pop | `die-neue-107-7-rock-pop.webp` | 512x512 PNG | https://upload.dieneue1077.de/production/static/1796906032575/icons/icon_512.ax1w460g800.png |
+| 90s90s Dance Radio HQ | `90s90s-dance-radio-hq.webp` | 1600x900 WEBP | https://images.90s90s.de/files/2023-09/90s90s_90s90s-dance-radio_1920x1080.jpg |
+| Ballermann Radio | `ballermann-radio.webp` | 1000x1000 PNG | https://www.ballermann-radio.de/wp-content/uploads/2026/08/1000x1000-logo.png |
+| 80s80s BAYERN | `80s80s-bayern.webp` | 600x600 PNG | https://agginfo.quantumcast.cloud/m/rc/branding/e97f4061-784a-4f30-bbcf-a3302e44b9f8/80s80s_bayern_600x600.png |
+| Ballermann Radio Ab 18 | `ballermann-radio-ab-18.webp` | 1000x1000 PNG | https://www.ballermann-radio.de/wp-content/uploads/2024/02/stream-ballermann-radio-ab-18.png |
+| TechnoBase.FM   AAC HD 256k | `technobase-fm-aac-hd-256k.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c2/3c/4a/c23c4a50-a012-9f11-8e29-1037a02ffafb/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/1024x1024bb.jpg |
+| Hirschmilch Radio - Chillout | `hirschmilch-radio-chillout.webp` | 228x228 PNG (upscaled) | https://hirschmilch.de/favicon-228.png |
+| Ballermann Radio Club Style | `ballermann-radio-club-style.webp` | 1000x1000 PNG | https://www.ballermann-radio.de/wp-content/uploads/2024/02/stream-ballermann-radio-clubstyle.png |
+| HR3 | `hr3.webp` | 512x512 PNG | https://www.hr3.de/favicon.min.svg?v=4.54.0 |
+| 80s80s Funk & Soul | `80s80s-rock.webp` | 1024x768 WEBP | https://images.80s80s.de/files/2020-04/80s80s_fallback.jpg?crop=1440%2C1080%2C292%2C0&h=&rect=292%2C0%2C1440%2C1080&w=800&width=1024 |
+| Radio Teddy - Weihnachtslieder | `radio-teddy-livestream.webp` | 554x554 PNG | https://www.radioteddy.de/images/logo.png |
+| WDR 2 | `wdr-2.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/57/bd/12/57bd12de-7b2d-e5e5-9355-b393cd2b7b6a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg |
+| DrGnu - Prog Rock Classics | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| ROCK ANTENNE Xmas Rock | `rock-antenne-heavy-metal.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/81/24/d381242e-12fa-4c1b-d06a-85084fad04ea/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.jpg |
+| Alles Blasmusik | `alles-blasmusik.webp` | 944x942 JPEG | https://bayerwaldradio.com/images/Logos/BWR-Logo.jpg |
+| NDR Schlager | `ndr-schlager.webp` | 256x256 PNG | https://www.ndr.de/resources/assets/resources/images/favicon/favicon.svg |
+| Hit Radio FFH - 80er | `hit-radio-ffh-80er.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e1/e0/29/e1e029e2-99e1-880b-94cf-8f35211403a9/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/1024x1024bb.jpg |
+| Radio Gong 96.3 München - Live | `radio-gong-96-3-munchen-live.webp` | 192x192 PNG (upscaled) | https://www.radiogong.de/x-beliebige/favicons/android-chrome-192x192.png |
+| Sunshine Live - Hardtechno | `sunshine-live-vocal-trance.webp` | 1024x768 WEBP | https://images.sunshine-live.de/files/2022-01/ssl-fallback-webseite.png?crop=1440%2C1080%2C223%2C0&h=&rect=223%2C0%2C1440%2C1080&w=800&width=1024 |
+| Nightride FM - Spacesynth | `nightride-fm-darksynth.webp` | 180x180 PNG (upscaled) | https://nightride.fm/apple-touch-icon.png |
+| Rock Antenne Modern Metal | `rock-antenne-heavy-metal.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/81/24/d381242e-12fa-4c1b-d06a-85084fad04ea/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.jpg |
+| RADIO BOB! BOB's metalcore | `radio-bob-bob-s-metalcore.webp` | 512x512 PNG | https://upload.radiobob.de/production/static/1796906073142/icons/icon_512.8WpccMNcjjc.png |
+| i love radio - US Only Rap&HipHop Radio | `i-love-radio-hip-hop-turnup.webp` | 96x96 PNG (upscaled) | https://ilovemusic.de/favicon.png |
+| Antenne Düsseldorf | `antenne-dusseldorf.webp` | 512x512 PNG | https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/0153-10-28.png |
+| Weihnachtsmusik.fm Lounge Weihnachten | `weihnachtsmusik-fm-american-weihnachten.webp` | 512x512 PNG | https://upload.weihnachtsmusik.fm/production/static/1795182614201/icons/icon_512.9A0800A0000.png |
+| 80s80s Synthiepop | `80s80s-rock.webp` | 1024x768 WEBP | https://images.80s80s.de/files/2020-04/80s80s_fallback.jpg?crop=1440%2C1080%2C292%2C0&h=&rect=292%2C0%2C1440%2C1080&w=800&width=1024 |
+| Bremen Zwei | `bremen-zwei.webp` | 1240x1240 PNG | https://www.bremenzwei.de/static/img/favicons/favicon.svg?v=5 |
+| FFH Hit Radio. AAC 128 kbps | `ffh-hit-radio-aac-128-kbps.webp` | 256x256 PNG | https://www.ffh.de/favicon.ico |
+| 90s90s Soul & RNB | `90s90s-soul-rnb.webp` | 1600x900 WEBP | https://images.90s90s.de/files/2024-02/90s90s_soul_rnb_1920x1080.jpg |
+| BOB! national | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| RADIO BOB - 70er Rock [aac \| 64 kbps] | `radio-bob-bob-s-metalcore.webp` | 512x512 PNG | https://upload.radiobob.de/production/static/1796906073142/icons/icon_512.8WpccMNcjjc.png |
+| FFH+ WEIHNACHTEN | `ffh-hit-radio-aac-128-kbps.webp` | 256x256 PNG | https://www.ffh.de/favicon.ico |
+| FluxFM Electronic Chillout \| 320k MP3 | `fluxfm-electronic-chillout-320k-mp3.webp` | 600x600 PNG | https://fluxmusic.cdn.radiosphere.io/images/3057f808-131c-4bae-a0f5-d06fb6b15da1?type=medium |
+| Sunshine Live - Eurodance | `sunshine-live-eurodance.webp` | 1600x1600 WEBP | https://images.sunshine-live.de/files/2024-09/eurodance_oa_1x1_1.jpg |
+| ROCK ANTENNE Blues rock | `rock-antenne-heavy-metal.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/81/24/d381242e-12fa-4c1b-d06a-85084fad04ea/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.jpg |
+| rbb 24 INFORADIO ( mp3 - mid ) | `inforadio-vom-rbb.webp` | 192x192 PNG (upscaled) | https://www.inforadio.de/content/dam/rbb/rbb/logos/touch/inf-192.png |
+| DeutschlandFunk Nachrichten | `deutschlandfunk-nachrichten.webp` | 192x192 PNG (upscaled) | https://www.deutschlandfunk.de/static/img/deutschlandfunk/icons/favicon-192x192.png |
+| 90s90s Rock (HLS) | `90s90s-techno-hq.webp` | 1024x1024 WEBP | https://images.90s90s.de/files/2019-03/FFD_Logo_schraeg_CMYK_1.png?crop=1200%2C1200%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C1200%2C1200&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| Dark Ambient Radio | `dark-ambient-radio.webp` | 180x180 PNG (upscaled) | https://darkambientradio.de/apple-touch-icon.png |
+| Punkrockers Radio | `punkrockers-radio.webp` | 150x150 PNG (upscaled) | https://www.punkrockers-radio.de/img/punkrockers-radio_play-button.png |
+| psyradio * fm - chillout | `psyradio-fm-progressive.webp` | 300x300 PNG | https://lh6.ggpht.com/dU5W-XpgWgEgtIt3Ho990I9bre5IZTq7AK2ffSt_bXTDTNQ6eUkTG-WqERh6c_EHPb8=w300 |
+| radio SAW Region Magdeburg/Altmark | `radio-saw-region-magdeburg-altmark.webp` | 192x192 PNG (upscaled) | https://www.radiosaw.de/apple-icon.png |
+| MDR Aktuell (low) | `mdr-aktuell-low.webp` | 1920x1080 WEBP | https://images.mdr.de/image/b322350b-537f-447b-b6f7-c32eddc477ed/AAABnjoO_Oo/AAABnSSvrFg/16x9-big/mdr-dachmarke-100.webp?width=1920 |
+| ERF plus | `erf-plus.webp` | 180x180 PNG (upscaled) | https://www.erf.de/apple-touch-icon.png?v=pbzut9eb |
+| Radio Schlagerparadies | `radio-schlagerparadies.webp` | 180x180 PNG (upscaled) | https://schlagerparadies.de/images/rsp_setup/apple-icon-180x180.png |
+| DrGnu - Metallica | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| Hirschmilch Radio - Chilllout | `hirschmilch-radio-chillout.webp` | 228x228 PNG (upscaled) | https://hirschmilch.de/favicon-228.png |
+| Radio Teddy - Kinder Disco | `radio-teddy-livestream.webp` | 554x554 PNG | https://www.radioteddy.de/images/logo.png |
+| RADIO BOB! BOBs Punk | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| Nightride FM | `nightride-fm-darksynth.webp` | 180x180 PNG (upscaled) | https://nightride.fm/apple-touch-icon.png |
+| 80s80s Dark Wave | `80s80s-dark-wave.webp` | 1920x1080 WEBP | https://images.80s80s.de/files/2023-01/80s80s_dark-wave_16x9_0.png?width=2048 |
+| 80s80s Breakdance | `80s80s-breakdance.webp` | 1600x900 WEBP | https://images.80s80s.de/files/2022-09/80s80s_breakdance_16x9.png |
+| antenne 1 | `antenne-1.webp` | 1024x1024 PNG | https://www.antenne1.de/images/logo.png |
+| 9090s Dance | `90s90s-techno-hq.webp` | 1024x1024 WEBP | https://images.90s90s.de/files/2019-03/FFD_Logo_schraeg_CMYK_1.png?crop=1200%2C1200%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C1200%2C1200&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| DW English HD | `dw-english-hd.webp` | 180x180 PNG (upscaled) | https://www.dw.com/images/icons/favicon-180x180.png |
+| RADIO BOB! BOBs 80er Rock | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| DELUXE MUSIC | `deluxe-music.webp` | 512x512 WEBP | https://deluxemusic.de/wp-content/uploads/sites/4/2019/12/cropped-logo_deluxemusic_2019.png |
+| LOFI BEATS | `lofi-beats.webp` | 640x640 PNG | https://assets.laut.fm/58f3dcee7e9ab22f4d971733feb74296?t=_640x640 |
+| HardBase.FM | `hardbase-fm.webp` | 180x180 PNG (upscaled) | https://www.hardbase.fm/media/icons/hb/apple-touch-icon.png |
+| RBB 24 Inforadio | `inforadio-vom-rbb.webp` | 192x192 PNG (upscaled) | https://www.inforadio.de/content/dam/rbb/rbb/logos/touch/inf-192.png |
+| REYFM -#LOFI | `reyfm-lofi.webp` | 512x512 PNG | https://rey.fm/icons/icon-512.png |
+| GAY FM - Pure Dance! | `gay-fm-pure-dance.webp` | 800x273 PNG (upscaled) | https://www.gayfm.de/images/logos/logo.png |
+| Goa Trance Chillout | `goa-trance-chillout.webp` | 300x300 WEBP | https://cdn-radiotime-logos.tunein.com/s117843d.png |
+| RADIO BOB! BOBs Wacken Nonstop (192kbit) | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| sunshine live - Melodic Techno | `sunshine-live-vocal-trance.webp` | 1024x768 WEBP | https://images.sunshine-live.de/files/2022-01/ssl-fallback-webseite.png?crop=1440%2C1080%2C223%2C0&h=&rect=223%2C0%2C1440%2C1080&w=800&width=1024 |
+| Radio Bob Ska Stream | `radio-bob-ska-stream.webp` | 1024x768 WEBP | https://images.radiobob.de/files/2025-04/ska_stream_16-9.jpg?crop=1440%2C1080%2Ccenter%2Cmiddle&h=&rect=center%2Cmiddle%2C1440%2C1080&w=800&width=1024 |
+| Kiss FM Oldschool Hiphop | `kiss-fm-oldschool-hiphop.webp` | 1024x768 WEBP | https://images.kissfm.de/files/2025-09/09-2025_kiss-stream-kombi-grafik-oldschoolhiphop.png?crop=1305%2C979%2C614%2C58&h=&rect=614%2C58%2C1305%2C979&w=800&width=1024 |
+| Best Of Rock.FM AC DC | `best-of-rock-fm-rammstein-mp3-256.webp` | 581x164 PNG | https://www.best-of-rock.fm/assets/logo-wh.svg |
+| Rock Antenne - Hard Rock | `rock-antenne-heavy-metal.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/81/24/d381242e-12fa-4c1b-d06a-85084fad04ea/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.jpg |
+| NDR2 HH | `ndr2-hh.webp` | 1920x1080 WEBP | https://images.ndr.de/image/19dbb61c-880c-4653-a9d6-ef6f9dadcbc9/AAABl4hb08I/AAABnSSvrFg/16x9-big/logo-visual-radio-fallback-100.webp?width=1920 |
+| Rock Antenne Gothic | `rock-antenne-heavy-metal.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/81/24/d381242e-12fa-4c1b-d06a-85084fad04ea/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.jpg |
+| BOB! Best of Rock | `bob-best-of-rock.webp` | 512x512 WEBP | https://images.radiobob.de/files/2025-05/best_of_rock_stream_schrift.jpg |
+| SR2 Kulturradio | `sr2-kulturradio.webp` | 500x281 JPEG (upscaled) | https://www.sr.de/sr/logo_sr_socialmedia_share100~_v-sr__169__500.jpeg |
+| ENERGY Sachsen | `energy-sachsen.webp` | 600x600 WEBP | https://programm.energy.de/assets/images/cache/img_filter__w600/assets/upload/program-manager/2-appImage--36000.webp |
+| RADIO BOB! - Symphonic Metal | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| Sunshine Live Melodic Beats | `sunshine-live-vocal-trance.webp` | 1024x768 WEBP | https://images.sunshine-live.de/files/2022-01/ssl-fallback-webseite.png?crop=1440%2C1080%2C223%2C0&h=&rect=223%2C0%2C1440%2C1080&w=800&width=1024 |
+| Weihnachtsmusik.fm Akustik | `weihnachtsmusik-fm-american-weihnachten.webp` | 512x512 PNG | https://upload.weihnachtsmusik.fm/production/static/1795182614201/icons/icon_512.9A0800A0000.png |
+| Club Charts -  DEEJAY & REMIX Radio @ NON-STOP MUSIC, Ibiza House, Sunset Lounge, Melodic Music, EDM, Deep House, Dance Music, Techno & Hypertechno, Rave Charts, Top 40 Charts, Latin, Reggaeton Music, Moombahton, Urban Hits, HipHop, Party & Clubbing Radio, Trending Charts, RnB, 90s, 90er, Eurodance, Urban, DJ Mixtapes | `club-charts-deejay-remix-radio-non-stop.webp` | 1200x1200 JPEG | https://i.ibb.co/SB5kwmJ/Club-Charts-Logo.jpg |
+| ROCK ANTENNE Soft Rock | `rock-antenne-heavy-metal.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/81/24/d381242e-12fa-4c1b-d06a-85084fad04ea/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.jpg |
+| ERF Jess | `erf-plus.webp` | 180x180 PNG (upscaled) | https://www.erf.de/apple-touch-icon.png?v=pBzut9Eb |
+| Bremen NEXT | `bremen-next.webp` | 1240x1240 PNG | https://www.bremennext.de/static/img/favicons/favicon.svg?v=5 |
+| Top 100 Station | `top-100-station.webp` | 512x512 PNG | https://top100station.de/assets/logo-splatter.png |
+| Melodic House & Techno @ Technolovers.FM (Chillout, Beach, Festival, Sundowner, Relax, Ibiza, Sea, Ocean Music,  126, 128, 124 Beats per Minute , BPM) | `melodic-house-techno-technolovers-fm-chillout-beach.webp` | 1200x1200 JPEG | https://i.ibb.co/mFjn8LB/TL-Melodic-House-Techno-png.jpg |
+| Damar FM | `damar-fm.webp` | 512x512 PNG | https://www.damarfm.com/images/icons/icon-512x512.png |
+| 1000 Melodien | `1000-melodien.webp` | 192x192 PNG (upscaled) | https://1000melodien.de/apple-icon.png |
+| Hirschmilch Radio - Hypnotic | `hirschmilch-radio-hypnotic.webp` | 500x500 WEBP | https://hirschmilch.de/images/channel-track-hypnotic.webp |
+| Schlager Radio- Hör auf dein herz | `schlager-radio-hor-auf-dein-herz.webp` | 1548x1214 WEBP | https://www.schlagerradio.de/wp-content/themes/ella-radio-theme/assets/images/logo-with-slogan.png?v=2 |
+| ROCK ANTENNE 80er Rock (AAC) | `rock-antenne-heavy-metal.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/81/24/d381242e-12fa-4c1b-d06a-85084fad04ea/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.jpg |
+| 90s90s Rave | `90s90s-rave.webp` | 1024x768 WEBP | https://images.90s90s.de/files/2024-02/90s90s_rave_1920x1080.jpg?crop=1440%2C1080%2C240%2C0&h=&rect=240%2C0%2C1440%2C1080&w=800&width=1024 |
+| delta radio HARD ROCK & HEAVY METAL | `delta-radio-hard-rock-heavy-metal.webp` | 1024x768 WEBP | https://images.deltaradio.de/files/2020-10/deltaradio.jpg?crop=1276%2C957%2C0%2C73&h=&rect=0%2C73%2C1276%2C957&w=800&width=1024 |
+| Music of China 中国音乐 | `music-of-china.webp` | 256x231 PNG (upscaled) | https://wongsong.cn/img/wslogo.png |
+| Radio FFN - Bollerwagen | `radio-ffn-bollerwagen.webp` | 223x200 WEBP (upscaled) | https://www.ffn.de/fileadmin/_processed_/b/7/csm_Logo_ffn_34299fe991.webp |
+| NDR Blue | `ndr-schlager.webp` | 256x256 PNG | https://www.ndr.de/resources/assets/resources/images/favicon/favicon.svg |
+| BOB! Metallica | `bob-metallica.webp` | 512x512 WEBP | https://images.radiobob.de/files/2025-05/metallica_stream_schrift.jpg |
+| IloveHardstyle | `i-love-radio-hip-hop-turnup.webp` | 96x96 PNG (upscaled) | https://ilovemusic.de/favicon.png |
+| NoRa Weihnachten | `nora-weihnachten.webp` | 1024x768 WEBP | https://images.norawebstreams.de/files/2020-04/nora_fallback.jpg?crop=1440%2C1080%2Ccenter%2Cmiddle&h=&rect=center%2Cmiddle%2C1440%2C1080&w=800&width=1024 |
+| Radio Regenbogen 102.8 | `radio-regenbogen.webp` | 1024x768 WEBP | https://image.atsw.de/atsw/production/2022-04/jonathan-velasquez-c1ZN57GfDB0-unsplash.jpeg?crop=3769%2C2827%2Ccenter%2Cmiddle&h=&rect=center%2Cmiddle%2C3769%2C2827&w=800&width=1024 |
+| DELUXE LOUNGE RADIO | `deluxe-music.webp` | 512x512 WEBP | https://deluxemusic.de/wp-content/uploads/sites/4/2019/12/cropped-logo_deluxemusic_2019.png |
+| NDR2 MV | `ndr-schlager.webp` | 256x256 PNG | https://www.ndr.de/resources/assets/resources/images/favicon/favicon.svg |
+| 80s80s Italo Disco In The Mix | `80s80s-italo-disco-in-the-mix.webp` | 1024x768 WEBP | https://images.80s80s.de/files/2025-10/80s80s-header-italo-disco-in-the-mix.jpg?crop=1440%2C1080%2C239%2C0&h=&rect=239%2C0%2C1440%2C1080&w=800&width=1024 |
+| 80s80s Italo Hits | `80s80s-italo-hits.webp` | 1024x768 WEBP | https://images.80s80s.de/files/media/image/file/80s80s_italodisco_16x9.jpg?crop=1440%2C1080%2Ccenter%2Cmiddle&h=&rect=center%2Cmiddle%2C1440%2C1080&w=800&width=1024 |
+| Ballermann Radio Classic | `ballermann-radio-classic.webp` | 1000x1000 PNG | https://www.ballermann-radio.de/wp-content/uploads/2024/02/stream-ballermann-radio-classics.png |
+| MDR Jump (AAC) | `mdr-jump-im-osten-zu-hause-und.webp` | 1920x1080 WEBP | https://images.mdr.de/image/b9fe3a54-ad0c-4f20-8ac3-9dca0c95f705/AAABnXRUSRI/AAABnSSvrFg/16x9-big/logo-green-100.webp?width=1920 |
+| HardBase.FM - AAC HD 256k - High Definition | `hardbase-fm.webp` | 180x180 PNG (upscaled) | https://www.hardbase.fm/media/icons/hb/apple-touch-icon.png |
+| Japanradio.de | `japanradio-de.webp` | 512x512 PNG | https://japanradio.de/wp-content/uploads/2020/05/cropped-logomini.png |
+| Radio Hörspieltalk.de | `radio-horspieltalk-de.webp` | 180x180 PNG (upscaled) | https://www.xn--hrspieltalk-rfb.de/images/style-2/apple-touch-icon.png |
+| Sunshine Live - Afro House | `sunshine-live-afro-house.webp` | 1024x768 WEBP | https://images.sunshine-live.de/files/2024-08/afrohouse_1x1_ol.jpg?crop=1944%2C1458%2Ccenter%2Cmiddle&h=&rect=center%2Cmiddle%2C1944%2C1458&w=800&width=1024 |
+| 80s80s Reggae | `80s80s-reggae.webp` | 1024x768 WEBP | https://images.80s80s.de/files/2024-05/80s80s_reggae_16x9.png?crop=1440%2C1080%2C240%2C0&h=&rect=240%2C0%2C1440%2C1080&w=800&width=1024 |
+| RADIO BOB! BOBs Grunge | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| sunshine-live Schranz | `sunshine-live-schranz.webp` | 960x960 PNG | https://www.radioszene.de/wp-content/uploads/2022/01/sunshine-live-rebranding-2022.png |
+| DLF - Die Nachrichten | `deutschlandfunk-nachrichten.webp` | 192x192 PNG (upscaled) | https://www.deutschlandfunk.de/static/img/deutschlandfunk/icons/favicon-192x192.png |
+| Hörtalk Hörspiel Radio | `hortalk-horspiel-radio.webp` | 512x512 PNG | https://www.hoerspielprojekt.de/wp-content/uploads/2018/12/cropped-headphone.png |
+| Berliner Rundfunk | `berliner-rundfunk.webp` | 1024x768 WEBP | https://images.berliner-rundfunk.de/files/2024-03/spree-river-with-rathausbrucke-in-berlin-2023-11-27-05-21-53-utc.jpg?crop=2667%2C2000%2Ccenter%2Cmiddle&h=&rect=center%2Cmiddle%2C2667%2C2000&w=800&width=1024 |
+| KLASSIK 1 | `klassik-1.webp` | 2122x730 PNG | https://www.klassik1.de/images/logos/logo.png |
+| Mabu Beatz Dub Techno | `mabu-beatz-dub-techno.webp` | 192x192 WEBP (upscaled) | https://mabu-beatz-radio.com/wp-content/uploads/2023/06/mabu-beatz-radio-192x192.jpg |
+| Radio 21 | `radio-21.webp` | 512x512 WEBP | https://static.radios.com.br/img/favicon-512x512.png |
+| 1. Liga Konferenz - Sportschau | `1-liga-konferenz-sportschau.webp` | 564x603 PNG | https://www.sportschau.de/resources/assets/image/favicon/favicon.svg |
+| Best Of Rock.FM Metallica (mp3-256) | `best-of-rock-fm-rammstein-mp3-256.webp` | 581x164 PNG | https://www.best-of-rock.fm/assets/logo-wh.svg |
+| Radio BOB Rockabilly | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| BOB Hair Metal | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| FluxFM 2000er \| 320k AAC | `fluxfm-2000er-320k-aac.webp` | 600x600 PNG | https://fluxmusic.cdn.radiosphere.io/images/4baa09a4-bc9d-4f68-93b0-4f3d411d76e5?type=medium |
+| Radio BOB! Stoner Rock | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| ffn Frühstyxradio | `radio-ffn-bollerwagen.webp` | 223x200 WEBP (upscaled) | https://www.ffn.de/fileadmin/_processed_/b/7/csm_Logo_ffn_34299fe991.webp |
+| Klassik Radio | `klassik-radio.webp` | 180x180 PNG (upscaled) | https://klassikradioplus.de/build/images/apple-touch-icon.png |
+| detektor.fm Musik | `detektor-fm-musik.webp` | 1200x630 PNG | https://detektor.fm/wp-content/uploads/misc/dfm_Logo.png |
+| Sunshine Live - Trance | `sunshine-live-vocal-trance.webp` | 1024x768 WEBP | https://images.sunshine-live.de/files/2022-01/ssl-fallback-webseite.png?crop=1440%2C1080%2C223%2C0&h=&rect=223%2C0%2C1440%2C1080&w=800&width=1024 |
+| 90s90s Techno | `90s90s-techno-hq.webp` | 1024x1024 WEBP | https://images.90s90s.de/files/2019-03/FFD_Logo_schraeg_CMYK_1.png?crop=1200%2C1200%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C1200%2C1200&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| Hirschmilch Radio - Progressive | `hirschmilch-radio-chillout.webp` | 228x228 PNG (upscaled) | https://hirschmilch.de/favicon-228.png |
+| Ballermann Radio Top 40 | `ballermann-radio.webp` | 1000x1000 PNG | https://www.ballermann-radio.de/wp-content/uploads/2026/08/1000x1000-logo.png |
+| Energy NRJ Digital | `energy-nrj-digital.webp` | 444x519 PNG | https://www.energy.de/themes/nrj_energy/assets/images/logo/ENERGY_Logo_OnDark.svg |
+| Radio Lippe | `radio-lippe.webp` | 180x180 PNG (upscaled) | https://www.radiolippe.de/icons/apple-icon-180.png |
+| ROCK ANTENNE 70er Rock (MP3) | `rock-antenne-heavy-metal.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/81/24/d381242e-12fa-4c1b-d06a-85084fad04ea/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.jpg |
+| Rock Antenne - Melodic Rock | `rock-antenne-heavy-metal.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/81/24/d381242e-12fa-4c1b-d06a-85084fad04ea/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.jpg |
+| SWR4 Mannheim | `swr4-mannheim.webp` | 1440x1440 WEBP | https://images.swr.de/image/bebb2fd2-4c9d-4b57-ba7d-551a5d4bfd14/AAABjualY-8/AAABknAu9es/1x1-L/logo-220.jpg |
+| 90s90s Chill Out | `90s90s-chill-out.webp` | 1024x768 WEBP | https://images.90s90s.de/files/2025-07/90s90s_chill-out_1920x1080.png?crop=1440%2C1080%2C240%2C0&h=&rect=240%2C0%2C1440%2C1080&w=800&width=1024 |
+| Ahmet Kaya (Zeno) | `ahmet-kaya-zeno.webp` | 1000x1000 PNG | https://zenoimages.s3.us-west-001.backblazeb2.com/agxzfnplbm8tc3RhdHNyMgsSCkF1dGhDbGllbnQYgICQqYqxhQoMCxIOU3RhdGlvblByb2ZpbGUYgICQmZ74nQgMogEEemVubw/images/logo |
+| Michael Jackson | `michael-jackson.webp` | 379x379 PNG | https://pcradio.app/favicon.svg |
+| RADIO BOB! BOBs 90er Rock | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| Radio 91.2 Dortmund | `radio-91-2-dortmund.webp` | 512x512 PNG | https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/014d-10-28.png |
+| 90s90s - Lovesongs | `90s90s-techno-hq.webp` | 1024x1024 WEBP | https://images.90s90s.de/files/2019-03/FFD_Logo_schraeg_CMYK_1.png?crop=1200%2C1200%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C1200%2C1200&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| Best of Bach [AAC] | `best-of-bach-aac.webp` | 3000x3000 JPEG | https://images.ctfassets.net/jkv7j7ridlow/2YzoFtwNbOoDvO1F9937Gr/af30bec831f8a89fc9f1a2e2db9b2f81/Best_of_Bach.jpg |
+| Radio Berg | `radio-berg.webp` | 512x512 PNG | https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/01a8-10-28.png |
+| 89.0 RTL Freaky Friday | `89-0-rtl-freaky-friday.webp` | 480x480 JPEG | https://static.89.0rtl.de/img/338/1282402/900000/o/480/480/ff-final-aktuell-2000.jpg |
+| 80s80s Yacht Rock | `80s80s-rock.webp` | 1024x768 WEBP | https://images.80s80s.de/files/2020-04/80s80s_fallback.jpg?crop=1440%2C1080%2C292%2C0&h=&rect=292%2C0%2C1440%2C1080&w=800&width=1024 |
+| NORA Oldie Stream | `nora-weihnachten.webp` | 1024x768 WEBP | https://images.norawebstreams.de/files/2020-04/nora_fallback.jpg?crop=1440%2C1080%2Ccenter%2Cmiddle&h=&rect=center%2Cmiddle%2C1440%2C1080&w=800&width=1024 |
+| 80s80s Live | `80s80s-live.webp` | 600x600 WEBP | https://cdn-profiles.tunein.com/s310337/images/logog.png?t=1 |
+| Schwarzwaldradio (AAC, New Stream URL as of 2023) | `schwarzwaldradio-aac-new-stream-url-as-of.webp` | 512x512 PNG | https://www.schwarzwaldradio.com/storage/thumbs/512x512/r:1737717688/8co3znykd88qg.png |
+| BigFM Sunset Lounge | `bigfm-sunset-lounge.webp` | 1024x768 WEBP | https://image.atsw.de/atsw/production/2024-07/bigfm-sl-web-clean-1600x1600.jpg?crop=1600%2C1200%2C0%2C102&h=&rect=0%2C102%2C1600%2C1200&w=800&width=1024 |
+| 0nlineradio BACH | `0nlineradio-bach.webp` | 512x512 JPEG | https://i.ibb.co/n1CQpDf/BACH-NEW.jpg |
+| 90s90s Hits \| aac 64k | `90s90s-hits-aac-64k.webp` | 512x512 PNG | https://upload.90s90s.de/production/static/1796905637172/icons/icon_512.cno7CdHz6$i.png |
+| MDR Kultur (low) | `mdr-kultur-low.webp` | 256x256 PNG | https://www.mdr.de/resources/assets/resources/images/favicon/favicon.svg |
+| Bassdrive HTTPS | `bassdrive-https.webp` | 240x240 JPEG (upscaled) | https://www.bassdrive.com/img/product_images/image/featured/bd_silverlogo-31.jpg |
+| Bass-party-club | `bass-party-club.webp` | 512x512 PNG | https://bass-party-club-radio.de/assets/img/favicon-512.png?v=1.0.7 |
+| Radio Zwickau | `radio-zwickau.webp` | 180x180 PNG | https://www.radiozwickau.de/favicon.ico |
+| RADIO BOB - Blues [mp3 \| 192 kbps] | `radio-bob-blues-mp3-192-kbps.webp` | 1024x768 WEBP | https://images.radiobob.de/files/2025-05/blues_homepage.jpg?crop=1440%2C1080%2C240%2C0&h=&rect=240%2C0%2C1440%2C1080&w=800&width=1024 |
+| Best Of Rock.FM X-Mas Rock | `best-of-rock-fm-rammstein-mp3-256.webp` | 581x164 PNG | https://www.best-of-rock.fm/assets/logo-wh.svg |
+| 80s80s Wave | `80s80s-wave.webp` | 1024x768 WEBP | https://images.80s80s.de/files/media/image/file/80s80s_wave_16x9.jpg?crop=1440%2C1080%2Ccenter%2Cmiddle&h=&rect=center%2Cmiddle%2C1440%2C1080&w=800&width=1024 |
+| BDJ Eurodance 90s | `bdj-eurodance-90s.webp` | 449x211 PNG (upscaled) | https://bdjradio.com/media/images/bdj-eurodance-90s-456214.png |
+| Das Radio der von Neil Young Getöteten | `das-radio-der-von-neil-young-getoteten.webp` | 512x512 JPEG | https://dasradiodervonneilyounggetoeteten.de/wp-content/uploads/2015/11/cropped-neal_6.jpg |
+| Dorfkind Radio | `dorfkind-radio.webp` | 512x512 PNG | https://static.mytuner.mobi/media/tvos_radios/859/antenne-thuringen-dorfkindradio.8ca98938.png |
+| radio 3 \| rbb \| HQ | `radio-3-rbb-hq.webp` | 1920x1080 JPEG | https://www.radiodrei.de/content/dam/rbb/rbb/rbb24/2026/2026_10/rbb-reporter/gen-z-protest-brandenburger-tor-berlin.jpg.jpg/img.jpg |
+| Hirschmilch Radio Techno | `hirschmilch-radio-chillout.webp` | 228x228 PNG (upscaled) | https://hirschmilch.de/favicon-228.png |
+| LandesWelle Thüringen Radio | `landeswelle-thuringen-radio.webp` | 1042x1042 PNG | https://www.landeswelle.de/images/favicon.png |
+| Radio BOB! Live | `radio-bob-live.webp` | 600x600 PNG | https://agginfo.quantumcast.cloud/m/rc/branding/4e0fa665-6c43-413d-b797-fa261e34e78d/bob_2000er-rock_600x600.png |
+| FluxFM Chillout Radio \| 320k AAC | `fluxfm-chillout-radio-320k-aac.webp` | 600x600 PNG | https://fluxmusic.cdn.radiosphere.io/images/dd0ef982-be00-4eab-bd45-922c00f39deb?type=medium |
+| Laut.FM Shoegaze | `laut-fm-shoegaze.webp` | 600x600 PNG | https://assets.laut.fm/5dac8ce42e232800f5d54ada7eba842b |
+| RSH Radio Schleswig-Holstein AAC 64 kBit | `rsh-radio-schleswig-holstein-aac-64-kbit.webp` | 1024x768 WEBP | https://images.rsh.de/files/2019-06/rsh_fallback.jpg?crop=1120%2C840%2C370%2C0&h=&rect=370%2C0%2C1120%2C840&w=800&width=1024 |
+| SYNTHWAVE - atomicradio | `synthwave-atomicradio.webp` | 1024x1024 WEBP | https://assets.atomic.radio/web/touchicon.png?width=1024 |
+| Best of Rock FM - Rammstein | `best-of-rock-fm-rammstein.webp` | 116x115 PNG | https://www.best-of-rock.fm/favicon.svg |
+| Radio BOB! 2000er Rock | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| Sportschau live: 1.Bundesliga / Spiel 7 | `1-liga-konferenz-sportschau.webp` | 564x603 PNG | https://www.sportschau.de/resources/assets/image/favicon/favicon.svg |
+| 8080s Live | `8080s-live.webp` | 600x600 PNG | https://agginfo.quantumcast.cloud/m/rc/branding/7c6459a1-3e41-4248-8781-d2165f81b2e8/600x600_80s80s-Prince.png |
+| Munich Vinyl Radio | `munich-vinyl-radio.webp` | 512x513 PNG | https://munichvinylradio.de/assets/logosquare500.png |
+| Radio Heimatmelodie | `radio-heimatmelodie.webp` | 180x180 PNG (upscaled) | https://www.radio-heimatmelodie.de/assets/apple-touch-icon.png?v=3 |
+| Radio Teddy - Kinderlieder | `radio-teddy-livestream.webp` | 554x554 PNG | https://www.radioteddy.de/images/logo.png |
+| Tango Berlin | `tango-berlin.webp` | 512x512 JPEG | https://tango-radio-berlin.de/wp-content/uploads/2019/03/cropped-TangoRadio-Berlin-1.jpg |
+| 8080s deutsch | `80s80s-rock.webp` | 1024x768 WEBP | https://images.80s80s.de/files/2020-04/80s80s_fallback.jpg?crop=1440%2C1080%2C292%2C0&h=&rect=292%2C0%2C1440%2C1080&w=800&width=1024 |
+| DrGnu - Symphonic Metal | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| MDR SPUTNIK - Einfach die beste Musik - Deine Lieblingsmusik | `mdr-sputnik-einfach-die-beste-musik-deine.webp` | 1920x1080 WEBP | https://images.mdr.de/image/55bd42e8-d7b7-4716-b7ba-1640ca5229f3/AAABnSIDigg/AAABnSSvrFg/16x9-big/sputnik-logo-tuerkis-100.webp?width=1920 |
+| Bayerwaldradio.de - Volksmusik pur rund um die Uhr | `bayerwaldradio-de-volksmusik-pur-rund-um-die.webp` | 1073x1201 JPEG | https://www.bayerwaldradio.com/images/Werbung-Logo/Drexler.jpg |
+| Radio BOB - Nu Metal (aac 64) | `radio-bob-nu-metal-mp3-192.webp` | 512x512 WEBP | https://images.radiobob.de/files/2024-01/bob_stream-tile_nu-metal.jpg?width=2048 |
+| DrGnu - Classic Rock | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| Enigma | `michael-jackson.webp` | 379x379 PNG | https://pcradio.app/favicon.svg |
+| DOPEPHONK - atomicradio | `synthwave-atomicradio.webp` | 1024x1024 WEBP | https://assets.atomic.radio/web/touchicon.png?width=1024 |
+| ACOUSTIC - atomicradio | `synthwave-atomicradio.webp` | 1024x1024 WEBP | https://assets.atomic.radio/web/touchicon.png?width=1024 |
+| DW TV | `dw-tv.webp` | 120x120 PNG (upscaled) | https://www.dw.com/images/icons/favicon-120x120.png |
+| Donau3FM | `donau3fm.webp` | 1000x1000 PNG | https://www.donau3fm.de/storage/thumbs/1000x1000/r:1581080951/1217.png |
+| KPOP - atomicradio | `synthwave-atomicradio.webp` | 1024x1024 WEBP | https://assets.atomic.radio/web/touchicon.png?width=1024 |
+| Nightride FM - EBSM | `nightride-fm-darksynth.webp` | 180x180 PNG (upscaled) | https://nightride.fm/apple-touch-icon.png |
+| Rammstein Радио | `michael-jackson.webp` | 379x379 PNG | https://pcradio.app/favicon.svg |
+| Schlager Radio | `schlager-radio-hor-auf-dein-herz.webp` | 1548x1214 WEBP | https://www.schlagerradio.de/wp-content/themes/ella-radio-theme/assets/images/logo-with-slogan.png?v=2 |
+| Maretimo Chill Radio | `maretimo-chill-radio.webp` | 2000x1333 JPEG | https://maretimo-records.com/wp-content/uploads/2022/09/surfing-sea-dj-maretimo-mit-logo.jpg |
+| RADIO BOB! BOBs Gothic Rock | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| Antenne MV Oldies | `80s80s-rock.webp` | 1024x768 WEBP | https://images.80s80s.de/files/2020-04/80s80s_fallback.jpg?crop=1440%2C1080%2C292%2C0&h=&rect=292%2C0%2C1440%2C1080&w=800&width=1024 |
+| Fußball-Bundesliga: Konferenz | `1-liga-konferenz-sportschau.webp` | 564x603 PNG | https://www.sportschau.de/resources/assets/image/favicon/favicon.svg |
+| 1. Liga Spiel 1 - Sportschau | `1-liga-konferenz-sportschau.webp` | 564x603 PNG | https://www.sportschau.de/resources/assets/image/favicon/favicon.svg |
+| 80s80s ROMANTIC ROCK | `80s80s-romantic-rock.webp` | 1024x768 WEBP | https://images.80s80s.de/files/2025-02/80s80s_romanticrock_16x9.jpg?crop=1440%2C1080%2C240%2C0&h=&rect=240%2C0%2C1440%2C1080&w=800&width=1024 |
+| Fritz (mp3 64 kbps) | `fritz-mp3-64-kbps.webp` | 192x192 PNG (upscaled) | https://www.fritz.de/content/dam/rbb/rbb/logos/touch/fritz-192.png |
+| ADBT Radio | `adbt-radio.webp` | 1024x100 GIF (upscaled) | https://adbt.it.cx/pic/coolblue/logo.gif |
+| Sunshine Live - Workout | `sunshine-live-vocal-trance.webp` | 1024x768 WEBP | https://images.sunshine-live.de/files/2022-01/ssl-fallback-webseite.png?crop=1440%2C1080%2C223%2C0&h=&rect=223%2C0%2C1440%2C1080&w=800&width=1024 |
+| Schwany7 Märchen/Kinderradio | `schwany7-marchen-kinderradio.webp` | 1447x1929 JPEG | https://www.schwany.de/blog/files/Schranner-Helmut.jpg |
+| Sportschau Radio Liga2 Konferenz | `1-liga-konferenz-sportschau.webp` | 564x603 PNG | https://www.sportschau.de/resources/assets/image/favicon/favicon.svg |
+| GAMING - atomicradio | `gaming-atomicradio.webp` | 512x512 WEBP | https://assets.atomic.radio/web/favicon.png |
+| Nostalgie Deutschland Eurodance | `nostalgie-deutschland-eurodance.webp` | 200x200 JPEG (upscaled) | https://api.nrjnet.de/assets/images/cache/img_filter__200x200/webradio/nrj-nostalgie-de/images/NOSTALGIE_Eurodance-67ec0a8053eba.jpg |
+| Sunshine Live - Hardcore | `sunshine-live-vocal-trance.webp` | 1024x768 WEBP | https://images.sunshine-live.de/files/2022-01/ssl-fallback-webseite.png?crop=1440%2C1080%2C223%2C0&h=&rect=223%2C0%2C1440%2C1080&w=800&width=1024 |
+| Radio 106.4 TOP FM | `radio-106-4-top-fm.webp` | 512x512 PNG | https://topfm.imsueden.de/storage/thumbs/512x512/r:1677681996/1270.png |
+| TechnoBase.FM - AACplus 40k | `technobase-fm-aac-hd-256k.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c2/3c/4a/c23c4a50-a012-9f11-8e29-1037a02ffafb/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/1024x1024bb.jpg |
+| Schlagerweihnacht | `schlagerweihnacht.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| FluxFM - ChillHop | `fluxfm-chillhop.webp` | 192x192 PNG (upscaled) | https://www.fluxfm.de/assets/favicons/apple-icon.png |
+| Radio Diabolus | `radio-diabolus.webp` | 256x256 PNG | https://radio-diabolus.dk/site/devil.ico |
+| Toms Club 70s | `toms-club-70s.webp` | 512x512 PNG | https://myhitmusic.de/wp-content/uploads/2017/01/cropped-Pro-Radio-FAVICON.png |
+| ROCK ANTENNE Live Rock | `rock-antenne-heavy-metal.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/81/24/d381242e-12fa-4c1b-d06a-85084fad04ea/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.jpg |
+| Andreas’ Nacht – Hörbücher zum Einschlafen | `andreas-nacht-horbucher-zum-einschlafen.webp` | 240x240 PNG (upscaled) | https://andreasnacht.de/assets/img/monogramm-240.png |
+| 1LIVE DJ SESSION | `1live-dj-session.webp` | 1536x1152 JPEG | https://www1.wdr.de/radio/1live/1live-logo-schwarz-100~_v-HintergrundL.jpg |
+| celtic-rock.de | `celtic-rock-de.webp` | 512x512 WEBP | https://i0.wp.com/celtic-rock.de/wp-content/uploads/2015/10/cropped-headset_logo.png?fit=512%2C512&ssl=1 |
+| 180 Grad FM | `180-grad-fm.webp` | 192x192 PNG (upscaled) | https://www.svr-hanse-radio.de/wp-content/uploads/go-x/u/45406e28-d01e-41be-a5bc-cfad1ea5eb73/w192,h192,rtfit,bg,el1,ex1,fpng/image.png?v=1797182689830 |
+| RADIO BOB! BOBs Kuschelrock | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| Trigger.FM Info | `trigger-fm-info.webp` | 512x512 PNG | https://triggerfm.com/icon-512.png |
+| i love radio - party hard | `i-love-radio-hip-hop-turnup.webp` | 96x96 PNG (upscaled) | https://ilovemusic.de/favicon.png |
+| Radio Gong FM Regensburg | `radio-gong-fm-regensburg.webp` | 1000x1000 PNG | https://www.gongfm.de/storage/thumbs/1000x1000/r:1794240915/38z2z94rpzb83.png |
+| RADIO BOB! Rock made in Germany | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| MINIMALRADIO.DE | `minimalradio-de.webp` | 1412x1411 PNG | https://minimalradio.de/wp/wp-content/uploads/2023/02/logo.png |
+| Antenne Sachsen Chemnitz | `antenne-sachsen-chemnitz.webp` | 180x180 PNG (upscaled) | https://assets.bcs-systems.de/img/favicons/antenne-sachsen-favicon.png |
+| 101FM - 80s | `101fm-80s.webp` | 1500x1001 JPEG | https://101fm.de/wp-content/uploads/2023/07/1Q4A5463.jpg |
+| dublab DE | `dublab-de.webp` | 300x314 PNG | https://dublab.de/wp-content/themes/dublab_v3/build/assets/img/logo_dublabDE.png |
+| DrGnu - Death Metal | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| DWG Radio Lyra | `dwg-radio-lyra.webp` | 512x512 PNG | https://radio.dwgradio.net/de/wp-content/uploads/2018/03/cropped-DWGradio-Favicon.png |
+| WRD2 - Aachen und Region | `wrd2-aachen-und-region.webp` | 180x180 PNG (upscaled) | https://www1.wdr.de/resources-v5.122.3/img/favicon/apple-touch-icon.png |
+| Energy Nrj XMAS | `energy-nrj-digital.webp` | 444x519 PNG | https://www.energy.de/themes/nrj_energy/assets/images/logo/ENERGY_Logo_OnDark.svg |
+| Barbaradio | `barbaradio.webp` | 1024x768 WEBP | https://images.barbaradio.de/files/2018-09/default.jpg?crop=5248%2C3936%2C337%2C0&h=&rect=337%2C0%2C5248%2C3936&w=800&width=1024 |
+| electroswingthing | `electroswingthing.webp` | 344x344 PNG | https://electroswingthing.com/wp-content/uploads/2019/06/musicbox_logo.png |
+| Laut.FM Chillharmonie | `laut-fm-chillharmonie.webp` | 300x300 PNG | https://lh3.ggpht.com/a4M_Oyz2Jek1bkcRe8I7v3A8clEOoOI8Y-NiYuuICuw0wOHwaZgMUit4rRgC18mGZMo_=w300 |
+| I Love Bass by HBz | `i-love-radio-hip-hop-turnup.webp` | 96x96 PNG (upscaled) | https://ilovemusic.de/favicon.png |
+| Radio Ballermann | `ballermann-radio.webp` | 1000x1000 PNG | https://www.ballermann-radio.de/wp-content/uploads/2026/08/1000x1000-logo.png |
+| Radio BOB! Christmas Rock | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| H!GH GERMANY - atomicradio | `synthwave-atomicradio.webp` | 1024x1024 WEBP | https://assets.atomic.radio/web/touchicon.png?width=1024 |
+| SWR4 Ulm | `swr4-ulm.webp` | 1440x1440 WEBP | https://images.swr.de/image/fe623c21-934c-4693-8556-d353447eb855/AAABjvAjyjo/AAABknAu9es/1x1-L/logo-swr-aktuell-104.jpg |
+| RADIO BOB! rockt Schleswig-Holstein | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| RADIO BOB! BOBs Mittelalter Rock | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| 90s90s Hits Mid Quality | `90s90s-hits-aac-64k.webp` | 512x512 PNG | https://upload.90s90s.de/production/static/1796905637172/icons/icon_512.cno7CdHz6$i.png |
+| ESC Radio (Eurovision Song Contest Radio) | `esc-radio-eurovision-song-contest-radio.webp` | 128x128 PNG (upscaled) | https://www.escradio.com/wp-content/uploads/2019/05/fav.png |
+| Baroque Sonatas Radio | `schlagerweihnacht.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| Radio F 94.5 | `radio-f-94-5.webp` | 512x512 PNG | https://www.radiof.de/storage/thumbs/512x512/r:1724681814/mwh1oliy10hrm.png |
+| TOGGO Radio – Woozle Mix | `toggo-radio-woozle-mix.webp` | 512x512 PNG | https://www.toggoeltern.de/typo3conf/ext/rb_template/Resources/Public/Icons/favicons/android-chrome-512x512.png |
+| 80s 80s | `80s80s-rock.webp` | 1024x768 WEBP | https://images.80s80s.de/files/2020-04/80s80s_fallback.jpg?crop=1440%2C1080%2C292%2C0&h=&rect=292%2C0%2C1440%2C1080&w=800&width=1024 |
+| Radio Paloma - Partyschlager | `radio-paloma-100-deutscher-schlager.webp` | 512x512 PNG | https://www.radiopaloma.de/storage/thumbs/512x512/r:1720783851/wb743sceh3du5.png |
+| 1A 70er Hits | `1a-70er-hits.webp` | 340x343 PNG | https://www.1a-webradio.de/sites/default/files/logo-webradio.png |
+| Radio Bob! Country | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| FluxFM Techno Underground \| 64k MP3 | `fluxfm-techno-underground-64k-mp3.webp` | 600x600 PNG | https://fluxmusic.cdn.radiosphere.io/images/84bd1f17-aec2-451f-bb1b-55bf741b95cb?type=medium |
+| METAL XMAS | `metal-xmas.webp` | 300x300 PNG | https://www.radio.net/300/lautfm-metal-xmas.png?version=2e2ba3e8240cac09f031a65e1de13c9d |
+| 80s80s Summerhits | `80s80s-summerhits.webp` | 512x512 PNG | https://upload.80s80s.de/production/static/1796397155317/icons/icon_512.ewwAEi8A30w.png |
+| Radio Chemnitz | `radio-chemnitz.webp` | 180x180 PNG (upscaled) | https://static.radiochemnitz.de/_assets/b064a890bbf9c9aa23cf2441594fe780/tpl/slp/favicon/radiochemnitz_favicon.png?1796914322 |
+| 90s90s Reggae | `90s90s-reggae.webp` | 1024x768 WEBP | https://images.90s90s.de/files/2024-05/90s90s_reggae_1920x1080.jpg?crop=1440%2C1080%2C240%2C0&h=&rect=240%2C0%2C1440%2C1080&w=800&width=1024 |
+| Berlin Beach House Radio | `berlin-beach-house-radio.webp` | 192x192 PNG (upscaled) | https://static2.mytuner.mobi/media/tvos_radios/200/berlin-beach-house-radio.cc04c9b2.png |
+| DIE NEUE 107.7 | `die-neue-107-7.webp` | 800x800 WEBP | https://images.dieneue1077.de/files/2025-01/stream_icons_radio_dn1077.png?width=1024&height=1024 |
+| HIT RADIO FFH Nordhessen | `hit-radio-ffh-80er.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e1/e0/29/e1e029e2-99e1-880b-94cf-8f35211403a9/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/1024x1024bb.jpg |
+| ROCK ANTENNE Hair Metal | `rock-antenne-heavy-metal.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/81/24/d381242e-12fa-4c1b-d06a-85084fad04ea/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.jpg |
+| Nightride FM - Horrorsynth | `nightride-fm-darksynth.webp` | 180x180 PNG (upscaled) | https://nightride.fm/apple-touch-icon.png |
+| 90s90s Hits Love Songs | `90s90s-hits-aac-64k.webp` | 512x512 PNG | https://upload.90s90s.de/production/static/1796905637172/icons/icon_512.cno7CdHz6$i.png |
+| N-JOY HQ | `n-joy.webp` | 1920x1080 WEBP | https://images.ndr.de/image/73cff995-7b8e-4c1e-a8ad-8b1d0fb3fedd/AAABkW9IlYg/AAABnSSvrFg/16x9-big/ndrlogo124.webp?width=1920 |
+| 90s90s Sommerhits \| aac 64k | `90s90s-techno-hq.webp` | 1024x1024 WEBP | https://images.90s90s.de/files/2019-03/FFD_Logo_schraeg_CMYK_1.png?crop=1200%2C1200%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C1200%2C1200&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| Radio Energy ( nrj ) | `energy-nrj-digital.webp` | 444x519 PNG | https://www.energy.de/themes/nrj_energy/assets/images/logo/ENERGY_Logo_OnDark.svg |
+| i love radio - mashup | `i-love-radio-mashup.webp` | 145x145 PNG (upscaled) | https://cdn-radiotime-logos.tunein.com/s189305q.png |
+| Rock Antenne Biker Rock | `rock-antenne-heavy-metal.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/81/24/d381242e-12fa-4c1b-d06a-85084fad04ea/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.jpg |
+| RBB Kultur | `radio-3-rbb-hq.webp` | 1920x1080 JPEG | https://www.radiodrei.de/content/dam/rbb/rbb/rbb24/2026/2026_10/rbb-reporter/gen-z-protest-brandenburger-tor-berlin.jpg.jpg/img.jpg |
+| DnBRadio.com - Darkstep Channel (DE Mirror) | `dnbradio-com-darkstep-channel-de-mirror.webp` | 440x440 JPEG | https://i.imgur.com/txk5cnh.jpg |
+| 80s80s In The Mix Low Quality | `80s80s-rock.webp` | 1024x768 WEBP | https://images.80s80s.de/files/2020-04/80s80s_fallback.jpg?crop=1440%2C1080%2C292%2C0&h=&rect=292%2C0%2C1440%2C1080&w=800&width=1024 |
+| FluxFM - Chillout Radio | `fluxfm-chillhop.webp` | 192x192 PNG (upscaled) | https://www.fluxfm.de/assets/favicons/apple-icon.png |
+| Radio HaZZard of Darkness | `radio-hazzard-of-darkness.webp` | 300x300 PNG | https://www.radio.de/300/hazzardofdarkness.png?version=aa0f1f24c09d6f63c1610a1f59444ba3 |
+| RADIO BOB - Chillout Unplugged Songs [mp3 \| 192 kbps] | `radio-bob-chillout-unplugged-songs-mp3-192.webp` | 1024x768 WEBP | https://images.radiobob.de/files/2025-05/unplugged_homepage.jpg?crop=1440%2C1080%2C240%2C0&h=&rect=240%2C0%2C1440%2C1080&w=800&width=1024 |
+| Laut FM Phonk | `schlagerweihnacht.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| Sunshine Live - Ibiza | `sunshine-live-vocal-trance.webp` | 1024x768 WEBP | https://images.sunshine-live.de/files/2022-01/ssl-fallback-webseite.png?crop=1440%2C1080%2C223%2C0&h=&rect=223%2C0%2C1440%2C1080&w=800&width=1024 |
+| SWR3 Rock | `swr3-rock.webp` | 1440x1440 WEBP | https://images.swr.de/image/a3604b34-321b-4deb-876e-c8d25096208f/AAABjuyC4K0/AAABknAu9es/1x1-L/swr-logo-100.jpg |
+| REYFM - #kpop | `reyfm-lofi.webp` | 512x512 PNG | https://rey.fm/icons/icon-512.png |
+| Super Relax FM - Radio.menu | `super-relax-fm-radio-menu.webp` | 512x512 PNG | https://radio.menu/assets/img/en/favicon.svg |
+| GoA World | `goa-world.webp` | 512x512 PNG | https://luzifer.us/wp-content/uploads/2026/02/cropped-Luzifer-us-united-network-goa-marius-1.png |
+| 90s 90s | `90s90s-techno-hq.webp` | 1024x1024 WEBP | https://images.90s90s.de/files/2019-03/FFD_Logo_schraeg_CMYK_1.png?crop=1200%2C1200%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C1200%2C1200&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| SWR 2 | `swr3-rock.webp` | 1440x1440 WEBP | https://images.swr.de/image/a3604b34-321b-4deb-876e-c8d25096208f/AAABjuyC4K0/AAABknAu9es/1x1-L/swr-logo-100.jpg |
+| Star FM Hardrock | `star-fm-hardrock.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3f/44/1d/3f441d9c-2b36-8e95-0ac7-6b1ef0487490/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.jpg |
+| TOGGO Radio – Wachmach Songs | `toggo-radio-woozle-mix.webp` | 512x512 PNG | https://www.toggoeltern.de/typo3conf/ext/rb_template/Resources/Public/Icons/favicons/android-chrome-512x512.png |
+| 80s80s Queen | `80s80s-queen.webp` | 1024x768 WEBP | https://images.80s80s.de/files/2021-11/80s80s_queen_16x9.png?crop=1440%2C1080%2C256%2C0&h=&rect=256%2C0%2C1440%2C1080&w=800&width=1024 |
+| sunshine live - Classic & Vocal House | `sunshine-live-vocal-trance.webp` | 1024x768 WEBP | https://images.sunshine-live.de/files/2022-01/ssl-fallback-webseite.png?crop=1440%2C1080%2C223%2C0&h=&rect=223%2C0%2C1440%2C1080&w=800&width=1024 |
+| NDR 2 - Niedersachsen j | `ndr-2-niedersachsen-j.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/39/b1/a8/39b1a8f4-75f9-c356-b1e2-515a26f67b30/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/1024x1024bb.jpg |
+| Schlagerheilo | `schlagerheilo.webp` | 500x500 PNG | https://www.schlagerheilo.de/images/logo-500.png |
+| Blues Club - Laut.fm | `blues-club-laut-fm.webp` | 225x225 JPEG (upscaled) | https://i.imgur.com/tZpXEqB.jpeg |
+| Antenne MV Oldies & Evergreens | `80s80s-rock.webp` | 1024x768 WEBP | https://images.80s80s.de/files/2020-04/80s80s_fallback.jpg?crop=1440%2C1080%2C292%2C0&h=&rect=292%2C0%2C1440%2C1080&w=800&width=1024 |
+| 80er Pop-Rock | `schlagerweihnacht.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| Barbaradio Strandbar | `barbaradio.webp` | 1024x768 WEBP | https://images.barbaradio.de/files/2018-09/default.jpg?crop=5248%2C3936%2C337%2C0&h=&rect=337%2C0%2C5248%2C3936&w=800&width=1024 |
+| Radio FFN - 80er | `radio-ffn-bollerwagen.webp` | 223x200 WEBP (upscaled) | https://www.ffn.de/fileadmin/_processed_/b/7/csm_Logo_ffn_34299fe991.webp |
+| DrGnu - 80th Rock II | `fluxfm-chillhop.webp` | 192x192 PNG (upscaled) | https://www.fluxfm.de/assets/favicons/apple-icon.png |
+| Sunshine Live - Focus | `sunshine-live-vocal-trance.webp` | 1024x768 WEBP | https://images.sunshine-live.de/files/2022-01/ssl-fallback-webseite.png?crop=1440%2C1080%2C223%2C0&h=&rect=223%2C0%2C1440%2C1080&w=800&width=1024 |
+| SolidCast FLAC | `solidcast-flac.webp` | 512x512 PNG | https://stream.solid-software.net/icon.svg |
+| Radio TEDDY Hessen | `radio-teddy-livestream.webp` | 554x554 PNG | https://www.radioteddy.de/images/logo.png |
+| RTBF Classic 21 - 70's | `rtbf-classic-21-70-s.webp` | 1105x1105 PNG | https://topitflopthat.wordpress.com/wp-content/uploads/2013/04/classic-211.png |
+| Rockland Radio - Kaiserslautern | `rockland-radio-kaiserslautern.webp` | 595x596 PNG | https://www.rockland.de/fileadmin/footer-logos/DSN.svg |
+| Rock Antenne - Deutsch Rock | `rock-antenne-heavy-metal.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/81/24/d381242e-12fa-4c1b-d06a-85084fad04ea/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.jpg |
+| DrGnu - Gothic | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| Radio Arabella Bayern | `radio-arabella-bayern.webp` | 1000x1000 PNG | https://www.arabella-bayern.de/storage/thumbs/1000x1000/r:1648647468/135411.png |
+| FluxFM traumerei \| 64k AAC | `fluxfm-traumerei-64k-aac.webp` | 1600x1600 PNG | https://fluxmusic.cdn.radiosphere.io/images/693e0010-1272-49e4-85f0-c56e3df0d3cd_1761225576?type=large |
+| HITRADAR - atomicradio | `synthwave-atomicradio.webp` | 1024x1024 WEBP | https://assets.atomic.radio/web/touchicon.png?width=1024 |
+| MDR Klassik (AAC) | `mdr-klassik-aac.webp` | 1920x1080 WEBP | https://images.mdr.de/image/2ea3da51-9ca1-4150-92da-8c45f31ce58f/AAABnSMevZA/AAABnSSvrFg/16x9-big/mdr-klassik-programm-mikro-100.webp?width=1920 |
+| DIE NEUE 107.7 Rock | `die-neue-107-7-rock-pop.webp` | 512x512 PNG | https://upload.dieneue1077.de/production/static/1796906032575/icons/icon_512.ax1w460g800.png |
+| i love x-mas | `i-love-radio-hip-hop-turnup.webp` | 96x96 PNG (upscaled) | https://ilovemusic.de/favicon.png |
+| Depeche Mode | `depeche-mode.webp` | 300x300 WEBP | https://cdn-profiles.tunein.com/s318005/images/logod.png?t=639227700990000000 |
+| RSA Sachsen | `rsa-sachsen.webp` | 1024x768 WEBP | https://images.rsa-sachsen.de/files/2020-04/rsa_fallback.jpg?crop=1439%2C1079%2C172%2C0&h=&rect=172%2C0%2C1439%2C1079&w=800&width=1024 |
+| Radio Mixtape | `radio-mixtape.webp` | 1400x1400 PNG | https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/rami-10-5.png |
+| RadioBOB Christmas Rock (64 kbps AAC) | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| Meer Radio 88.0 FM | `meer-radio-88-0-fm.webp` | 591x591 PNG | https://meerradio.de/typo3conf/ext/meerradio/Resources/Public/Images/meerradio_logo_web.png |
+| MDR Sputnik Club | `mdr-kultur-low.webp` | 256x256 PNG | https://www.mdr.de/resources/assets/resources/images/favicon/favicon.svg |
+| XMas | `schlagerweihnacht.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| Star FM - Christmas Rock | `star-fm-hardrock.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3f/44/1d/3f441d9c-2b36-8e95-0ac7-6b1ef0487490/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.jpg |
+| 80s80s Party | `80s80s-rock.webp` | 1024x768 WEBP | https://images.80s80s.de/files/2020-04/80s80s_fallback.jpg?crop=1440%2C1080%2C292%2C0&h=&rect=292%2C0%2C1440%2C1080&w=800&width=1024 |
+| WDR Cosmo - Chill | `wdr-cosmo-chill.webp` | 1536x1152 JPEG | https://www1.wdr.de/mediathek/audio/sendereihen-bilder/chill-channel-100~_v-HintergrundL.jpg |
+| Pop Jazz Radio | `pop-jazz-radio.webp` | 270x270 WEBP (upscaled) | https://i0.wp.com/www.popjazzradio.com/wp-content/uploads/2022/02/cropped-pop-jazz-radio-logo-new.jpg?fit=270%2C270&ssl=1 |
+| Maretimo Latin Radio | `maretimo-chill-radio.webp` | 2000x1333 JPEG | https://maretimo-records.com/wp-content/uploads/2022/09/surfing-sea-dj-maretimo-mit-logo.jpg |
+| 1. Liga Spiel 4 - Sportschau | `1-liga-konferenz-sportschau.webp` | 564x603 PNG | https://www.sportschau.de/resources/assets/image/favicon/favicon.svg |
+| 1A Party Hits | `1a-70er-hits.webp` | 340x343 PNG | https://www.1a-webradio.de/sites/default/files/logo-webradio.png |
+| 1. Liga Spiel 5 - Sportschau | `1-liga-konferenz-sportschau.webp` | 564x603 PNG | https://www.sportschau.de/resources/assets/image/favicon/favicon.svg |
+| Radio Nightclub | `schlagerweihnacht.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| BB Radio Deutsche Hits | `bb-radio-deutsche-hits.webp` | 955x955 PNG | https://www.bbradio.de/images/favicon.png |
+| Radio Bob! Britpop | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| 80s80s DINNERPARTY | `80s80s-dinnerparty.webp` | 1600x900 WEBP | https://images.80s80s.de/files/2022-11/80s80s_dinnerparty_web.png |
+| RADIO BOB! BOBs Singer & Songwriter | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| Radio Horeb (32 kbps) | `radio-horeb-32-kbps.webp` | 180x180 PNG (upscaled) | https://www.horeb.org/apple-touch-icon.png |
+| 90s 90s Millennium | `90s-90s-millennium.webp` | 1024x768 WEBP | https://images.90s90s.de/files/2025-01/90s90s_90s00s_1920x1080.jpg?crop=1440%2C1080%2Ccenter%2Cmiddle&h=&rect=center%2Cmiddle%2C1440%2C1080&w=800&width=1024 |
+| dengeqamishlo | `dengeqamishlo.webp` | 194x194 PNG (upscaled) | https://cdn.onlineradiobox.com/img/favicon-194x194.png |
+| Radio Mülheim | `radio-mulheim.webp` | 512x512 PNG | https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/019e-10-28.png |
+| 80s80s Neo | `80s80s-neo.webp` | 600x600 WEBP | https://cdn-profiles.tunein.com/s321309/images/logog.png?t=1 |
+| FIGHTCLUB - atomicradio | `synthwave-atomicradio.webp` | 1024x1024 WEBP | https://assets.atomic.radio/web/touchicon.png?width=1024 |
+| 1A 90er Hits | `1a-90er-hits.webp` | 340x343 PNG | https://www.1a-webradio.de/sites/all/themes/webradio/btn/logo-90er.png |
+| Rock Antenne - Country Antenne | `rock-antenne-heavy-metal.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/81/24/d381242e-12fa-4c1b-d06a-85084fad04ea/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.jpg |
+| omaneo Instrumental | `omaneo-instrumental.webp` | 600x600 PNG | https://omaneo.de/assets/omaneo-radio-logo-600.png |
+| Indie Experience | `schlagerweihnacht.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| Bugle Call | `bugle-call.webp` | 2600x2600 PNG | https://assets.laut.fm/8888f003f2345e45661e62d5fe35b95b?t=_120x120 |
+| BLACKBEATS.FM | `blackbeats-fm.webp` | 200x200 JPEG (upscaled) | https://blackbeats.fm/favicon.png |
+| Radio Gong 96.3 - Weihnachtshits -om | `radio-gong-96-3-weihnachtshits-om.webp` | 250x250 WEBP (upscaled) | https://www.radiogong.de/08_PROGRAMM/musik/Streams/Gong%20Live%20NEU%20240524/27184912/image-thumb__27184912__streams-slider/gong_kachel_gong_live_600x600.09f0a5a5.webp |
+| A-Z 70s | `dengeqamishlo.webp` | 194x194 PNG (upscaled) | https://cdn.onlineradiobox.com/img/favicon-194x194.png |
+| Nrj Dance | `energy-nrj-digital.webp` | 444x519 PNG | https://www.energy.de/themes/nrj_energy/assets/images/logo/ENERGY_Logo_OnDark.svg |
+| Radio Ginseng | `radio-ginseng.webp` | 420x420 PNG | https://radioginseng.de/wp-content/uploads/2025/05/G-Logo-Avatar.png |
+| FFH Leider Geil | `ffh-leider-geil.webp` | 600x600 WEBP | https://www.ffh.de/fileadmin/fm-dam/ffh.de/pages/musik/webradios/nologo/leidergeil_nologo_600x600.jpg |
+| technobase.fm HD ACC | `technobase-fm-aac-hd-256k.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c2/3c/4a/c23c4a50-a012-9f11-8e29-1037a02ffafb/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/1024x1024bb.jpg |
+| RADIO BOB! Rolling Stones | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| __BREAKZ.FM__ by rautemusik (rm.fm) | `breakz-fm-by-rautemusik-rm-fm.webp` | 512x512 PNG | https://breakz.fm/assets/logo.png |
+| Deutschlandfunk Kultur | `deutschlandfunk-kultur.webp` | 3840x437 PNG | https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Deutschlandfunk_Kultur_Logo_2017.svg/3840px-Deutschlandfunk_Kultur_Logo_2017.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail |
+| NDR 2 - Niedersachsen (mp3) | `ndr-2-niedersachsen-j.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/39/b1/a8/39b1a8f4-75f9-c356-b1e2-515a26f67b30/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/1024x1024bb.jpg |
+| 8080s Wave | `80s80s-wave.webp` | 1024x768 WEBP | https://images.80s80s.de/files/media/image/file/80s80s_wave_16x9.jpg?crop=1440%2C1080%2Ccenter%2Cmiddle&h=&rect=center%2Cmiddle%2C1440%2C1080&w=800&width=1024 |
+| 1000 80 Hits | `1000-80-hits.webp` | 512x512 JPEG | https://www.1000hits80s.eu/wp-content/uploads/2017/10/cropped-1000Hits80s_300x300.jpg |
+| laut.fm - Soft Lounge Cinema | `laut-fm-soft-lounge-cinema.webp` | 564x564 JPEG | https://assets.laut.fm/bf340417915e8c2b40e5eeccc1969e53 |
+| RadioBOB Metallica (64 kbps AAC) | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| 1. Liga Spiel 2 - Sportschau | `1-liga-konferenz-sportschau.webp` | 564x603 PNG | https://www.sportschau.de/resources/assets/image/favicon/favicon.svg |
+| 1. Liga Spiel 3 - Sportschau | `1-liga-konferenz-sportschau.webp` | 564x603 PNG | https://www.sportschau.de/resources/assets/image/favicon/favicon.svg |
+| STR - Space Travel Radio | `str-space-travel-radio.webp` | 256x256 PNG (upscaled) | https://www.spacetravelradio.de/images/str_favicon_256.png |
+| tagesschau24 HD | `tagesschau24-hd.webp` | 512x512 PNG | https://www.ardmediathek.de/favicon.1794841181452.svg |
+| Energy NRJ Summerhits | `energy-nrj-digital.webp` | 444x519 PNG | https://www.energy.de/themes/nrj_energy/assets/images/logo/ENERGY_Logo_OnDark.svg |
+| detektor.fm Wort | `detektor-fm-wort.webp` | 2400x1000 WEBP | https://detektor.fm/wp-content/uploads/2026/04/brand-einsartikelfotomarcus-wolter.jpg |
+| fffn rockt! | `radio-ffn-bollerwagen.webp` | 223x200 WEBP (upscaled) | https://www.ffn.de/fileadmin/_processed_/b/7/csm_Logo_ffn_34299fe991.webp |
+| Country-Road-58,AutoDJ | `country-road-58-autodj.webp` | 990x300 JPEG | https://country-road-58.de/themes/Countryroad/images/header.jpg |
+| FluxFM - Kinder | `fluxfm-chillhop.webp` | 192x192 PNG (upscaled) | https://www.fluxfm.de/assets/favicons/apple-icon.png |
+| Antenne Bad Kreuznach | `antenne-bad-kreuznach.webp` | 512x512 PNG | https://www.antenne-kh.de/wp-content/uploads/2025/06/cropped-Antenne_KH_LOGO-1.png |
+| MDR Klassik MP3 256 | `mdr-klassik-aac.webp` | 1920x1080 WEBP | https://images.mdr.de/image/2ea3da51-9ca1-4150-92da-8c45f31ce58f/AAABnSMevZA/AAABnSSvrFg/16x9-big/mdr-klassik-programm-mikro-100.webp?width=1920 |
+| TRIGGER.FM (PAUL) - Electro/House/Dance | `trigger-fm-info.webp` | 512x512 PNG | https://triggerfm.com/icon-512.png |
+| RADIO BOB! BOBs Death Metal | `radio-bob-bobs-death-metal.webp` | 1024x768 WEBP | https://images.radiobob.de/files/2025-04/death_metal.jpg?crop=1440%2C1080%2Ccenter%2Cmiddle&h=&rect=center%2Cmiddle%2C1440%2C1080&w=800&width=1024 |
+| Antenne Thüringen Radio | `antenne-thuringen-radio.webp` | 512x512 PNG | https://dabplus.live/logo/824dc70684ed47218f636e1fb671c123.png |
+| FluxFM Indie Disco \| 320k AAC | `fluxfm-indie-disco-320k-aac.webp` | 600x600 PNG | https://fluxmusic.cdn.radiosphere.io/images/ba2db4e9-39b0-4309-8bab-6ace2b3dc54d?type=medium |
+| FluxFM Anima Radio \| 320k AAC | `fluxfm-anima-radio-320k-aac.webp` | 600x600 PNG | https://fluxmusic.cdn.radiosphere.io/images/32db08fb-7747-449b-b980-20dbf74bd56c?type=medium |
+| Rock Antenne - Grunge | `rock-antenne-heavy-metal.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/81/24/d381242e-12fa-4c1b-d06a-85084fad04ea/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.jpg |
+| RadioBOB Grunge (64 kbps AAC) | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| 1000 HITS Love | `1000-hits-love.webp` | 512x512 JPEG | https://www.1000hitslove.eu/wp-content/uploads/2017/05/cropped-1000hitslove500x500jpg.jpg |
+| sachsen-anhalt-radio | `sachsen-anhalt-radio.webp` | 1024x1024 PNG | https://sachsen-anhalt-radio.de.cool/logo.png |
+| Early Music | `early-music.webp` | 120x120 PNG (upscaled) | https://assets.laut.fm/d1b1a4510b2a5bdea07fa0878dcf7514?t=_120x120 |
+| Radio Ton Ukraine | `radio-ton-ukraine.webp` | 1000x1000 PNG | https://www.radioton.de/storage/thumbs/1000x1000/r:1693564697/95010.png |
+| HITSHISTORY - atomicradio | `synthwave-atomicradio.webp` | 1024x1024 WEBP | https://assets.atomic.radio/web/touchicon.png?width=1024 |
+| RAVE - atomicradio | `synthwave-atomicradio.webp` | 1024x1024 WEBP | https://assets.atomic.radio/web/touchicon.png?width=1024 |
+| DrGnu - Metal 2 | `fluxfm-chillhop.webp` | 192x192 PNG (upscaled) | https://www.fluxfm.de/assets/favicons/apple-icon.png |
+| RadioBOB Wacken (64 kbps AAC) | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| Top100Station | `top-100-station.webp` | 512x512 PNG | https://top100station.de/assets/logo-splatter.png |
+| 80s80s Techno | `80s80s-summerhits.webp` | 512x512 PNG | https://upload.80s80s.de/production/static/1796397155317/icons/icon_512.ewwAEi8A30w.png |
+| Freie Radios Berlin Brandenburg | `freie-radios-berlin-brandenburg.webp` | 512x512 PNG | https://fr-bb.org/wp-content/uploads/2024/10/cropped-frbb-white.png |
+| Trigger.FM | `trigger-fm-info.webp` | 512x512 PNG | https://triggerfm.com/icon-512.png |
+| Atlantis FM | `atlantis-fm.webp` | 935x414 PNG | https://atlantisfmlanzarote.com/wp-content/uploads/logo-2024.svg |
+| Bigfm Deep & Techhouse Nitrox Dj-Mix | `bigfm-deep-techhouse-nitrox-dj-mix.webp` | 1200x1200 WEBP | https://image.atsw.de/atsw/production/2026-07/bigfm_bayern_ohnelogo_1200x1200.jpg |
+| HR 2 | `hr-2.webp` | 512x512 PNG | https://www.hr2.de/favicon.min.svg?v=4.54.0 |
+| DrGnu - BOB's Livestream | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| Sunshine Live Blue | `sunshine-live-blue.webp` | 1080x1080 WEBP | https://images.sunshine-live.de/files/2023-08/blue.jpg |
+| Radio Bob Rock Oldies Stream | `radio-bob-rock-oldies-stream.webp` | 1600x900 WEBP | https://images.radiobob.de/files/2025-05/rock_oldies_teaser.jpg |
+| 80s80s DEUTSCH | `80s80s-summerhits.webp` | 512x512 PNG | https://upload.80s80s.de/production/static/1796397155317/icons/icon_512.ewwAEi8A30w.png |
+| Radio KW | `radio-kw.webp` | 512x512 PNG | https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/01c1-10-28.png |
+| RPR1 Best 80s | `rpr1-best-80s.webp` | 1024x768 WEBP | https://image.atsw.de/atsw/production/2025-10/1200x1200pxl_80er.jpg?crop=1200%2C900%2Ccenter%2Cmiddle&h=&rect=center%2Cmiddle%2C1200%2C900&w=800&width=1024 |
+| Barba Radio Dinnerparty | `barba-radio-dinnerparty.webp` | 1024x768 WEBP | https://images.barbaradio.de/files/2023-01/BBR_Radiounterseiten_Dinnerparty.png?crop=1440%2C1080%2C240%2C0&h=&rect=240%2C0%2C1440%2C1080&w=800&width=1024 |
+| 54house.fm Disco | `54house-fm-disco.webp` | 1200x630 PNG | https://www.54house.fm/fileadmin/templates/images/logo_54house_big-fb.png |
+| OH.FM | `oh-fm.webp` | 960x472 PNG | https://www.oh-fm.de/wp-content/uploads/2026/07/Kein-Titel-1000-x-1000-px-e1784626909480.png |
+| Radio Orient | `radio-orient.webp` | 1600x1600 JPEG | https://radioorient.de/wp-content/uploads/2024/08/Oriend-Radio-New-Logo-v1.jpg |
+| DrGnu - Rock Party | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| RADIO BOB! BOBs Rock Hits | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| Tekknosucht | `schlagerweihnacht.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| Thrashking Radio | `thrashking-radio.webp` | 145x145 PNG (upscaled) | https://cdn-radiotime-logos.tunein.com/s238458q.png |
+| Star FM - New Metal | `star-fm-hardrock.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3f/44/1d/3f441d9c-2b36-8e95-0ac7-6b1ef0487490/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.jpg |
+| Hitradio Online | `hitradio-online.webp` | 630x630 PNG | https://hitrad.io/wp-content/uploads/fbrfg/favicon.svg |
+| Klassik Radio - Dinner Jazz (AAC) | `klassik-radio.webp` | 180x180 PNG (upscaled) | https://klassikradioplus.de/build/images/apple-touch-icon.png |
+| NDW | `ndw.webp` | 600x600 PNG | https://assets.laut.fm/d17d1513505a2c0740d7013a4a68f5a0?t=_120x120 |
+| i love radio - 2 dance | `i-love-radio-hip-hop-turnup.webp` | 96x96 PNG (upscaled) | https://ilovemusic.de/favicon.png |
+| Scorpions | `michael-jackson.webp` | 379x379 PNG | https://pcradio.app/favicon.svg |
+| FluxFM - 70s – Der 70er Channel | `fluxfm-chillhop.webp` | 192x192 PNG (upscaled) | https://www.fluxfm.de/assets/favicons/apple-icon.png |
+| 1. Liga Spiel 9 - Sportschau | `1-liga-konferenz-sportschau.webp` | 564x603 PNG | https://www.sportschau.de/resources/assets/image/favicon/favicon.svg |
+| 2. Liga Konferenz - Sportschau | `1-liga-konferenz-sportschau.webp` | 564x603 PNG | https://www.sportschau.de/resources/assets/image/favicon/favicon.svg |
+| Christmas by Rautemusik | `christmas-by-rautemusik.webp` | 180x180 PNG (upscaled) | https://christmas-channel.com/img/apple-touch-icon.png |
+| BigTimeFM | `bigtimefm.webp` | 1080x1080 PNG | https://backend.bigtimefm.de/api/nocover.png |
+| MDR Sputnik Rock | `mdr-kultur-low.webp` | 256x256 PNG | https://www.mdr.de/resources/assets/resources/images/favicon/favicon.svg |
+| 54house.fm Clubstream | `54house-fm-disco.webp` | 1200x630 PNG | https://www.54house.fm/fileadmin/templates/images/logo_54house_big-fb.png |
+| Energy NRJ Hits 2000 | `energy-nrj-digital.webp` | 444x519 PNG | https://www.energy.de/themes/nrj_energy/assets/images/logo/ENERGY_Logo_OnDark.svg |
+| FluxFM FluxFM Finest \| 64k MP3 | `fluxfm-fluxfm-finest-64k-mp3.webp` | 600x600 PNG | https://fluxmusic.cdn.radiosphere.io/images/fe494353-9aee-45b4-8814-c4b1941ef7b0?type=medium |
+| FluxFM Electronic Chillout \| 64k AAC | `fluxfm-electronic-chillout-320k-mp3.webp` | 600x600 PNG | https://fluxmusic.cdn.radiosphere.io/images/3057f808-131c-4bae-a0f5-d06fb6b15da1?type=medium |
+| I♥DANCE - Jahrescharts - ILoveMusic | `i-dance-jahrescharts-ilovemusic.webp` | 128x128 PNG (upscaled) | https://ilovemusic.de/typo3conf/ext/ep_channel/Resources/Public/img/favicon.php |
+| LOUNGETUNES | `schlagerweihnacht.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| FluxFM 60s \| 64k AAC | `fluxfm-60s-64k-aac.webp` | 600x600 PNG | https://fluxmusic.cdn.radiosphere.io/images/1cead241-60c3-41c8-8d61-3221e2d0e6aa?type=medium |
+| RT1 2000er | `rt1-2000er.webp` | 512x512 PNG | https://rt1.imsueden.de/storage/thumbs/512x512/r:1678126825/1618.png |
+| FluxFM 60s \| 64k MP3 | `fluxfm-60s-64k-aac.webp` | 600x600 PNG | https://fluxmusic.cdn.radiosphere.io/images/1cead241-60c3-41c8-8d61-3221e2d0e6aa?type=medium |
+| Rock Antenne Symphonic Rock | `rock-antenne-heavy-metal.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/81/24/d381242e-12fa-4c1b-d06a-85084fad04ea/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.jpg |
+| 8080s Neo | `80s80s-rock.webp` | 1024x768 WEBP | https://images.80s80s.de/files/2020-04/80s80s_fallback.jpg?crop=1440%2C1080%2C292%2C0&h=&rect=292%2C0%2C1440%2C1080&w=800&width=1024 |
+| Hirschmilch Radio - Electronic | `hirschmilch-radio-electronic.webp` | 500x500 WEBP | https://hirschmilch.de/images/channel-track-electronic.webp?v=15 |
+| ILoveRadio | `i-love-radio-hip-hop-turnup.webp` | 96x96 PNG (upscaled) | https://ilovemusic.de/favicon.png |
+| FluxFM B-Funk \| 64k MP3 | `fluxfm-b-funk-64k-mp3.webp` | 600x600 PNG | https://fluxmusic.cdn.radiosphere.io/images/4b576518-ad35-407d-a08c-d58e285763d9?type=medium |
+| FluxFM Yoga Sounds \| 64k MP3 | `fluxfm-yoga-sounds-64k-mp3.webp` | 600x600 PNG | https://fluxmusic.cdn.radiosphere.io/images/1de23b18-eaf1-40d2-888d-de2b894ad2c6?type=medium |
+| Radio 21 Aurich | `radio-21-aurich.webp` | 6773x6773 PNG | https://www.radio21.de/fileadmin/footer-logos/The_WOLF_Reduktion_RGB_WH.svg |
+| FluxFM traumerei \| 320k MP3 | `fluxfm-traumerei-64k-aac.webp` | 1600x1600 PNG | https://fluxmusic.cdn.radiosphere.io/images/693e0010-1272-49e4-85f0-c56e3df0d3cd_1761225576?type=large |
+| REMIX - atomicradio | `synthwave-atomicradio.webp` | 1024x1024 WEBP | https://assets.atomic.radio/web/touchicon.png?width=1024 |
+| Radio Energy München 93,3 | `energy-nrj-digital.webp` | 444x519 PNG | https://www.energy.de/themes/nrj_energy/assets/images/logo/ENERGY_Logo_OnDark.svg |
+| DrGnu - Hard Side | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| Radio Lausitz - Weihnachtsradio | `radio-lausitz-weihnachtsradio.webp` | 180x180 PNG | https://www.radiolausitz.de/favicon.ico |
+| SUNSHINE LIVE – Bounce | `sunshine-live-bounce.webp` | 1024x768 WEBP | https://images.sunshine-live.de/files/2025-12/bounce_t.jpg?crop=1944%2C1458%2Ccenter%2Cmiddle&h=&rect=center%2Cmiddle%2C1944%2C1458&w=800&width=1024 |
+| Alles Oberkrain | `alles-blasmusik.webp` | 944x942 JPEG | https://bayerwaldradio.com/images/Logos/BWR-Logo.jpg |
+| XmasFM | `xmasfm.webp` | 512x512 PNG | https://radioapi.de/v1/img/stations/xmasfm.png?v=1796112742 |
+| Iceradio Germany | `iceradio-germany.webp` | 180x180 PNG (upscaled) | https://www.iceradio.net/apple-touch-icon.png |
+| Best Of Rock.FM Deutsch Rock | `best-of-rock-fm-rammstein-mp3-256.webp` | 581x164 PNG | https://www.best-of-rock.fm/assets/logo-wh.svg |
+| Cosmic Radio | `cosmic-radio.webp` | 512x512 PNG | https://www.cosmic-music.com/wp-content/uploads/2026/03/cropped-cosmic-white.png |
+| Radio 90,1 | `radio-90-1.webp` | 512x512 PNG | https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/019b-10-28.png |
+| Best of Bach [MP3] | `best-of-bach-aac.webp` | 3000x3000 JPEG | https://images.ctfassets.net/jkv7j7ridlow/2YzoFtwNbOoDvO1F9937Gr/af30bec831f8a89fc9f1a2e2db9b2f81/Best_of_Bach.jpg |
+| N-TV Audio | `n-tv-audio.webp` | 1384x862 PNG | https://www.n-tv.de/logo.svg |
+| RADIO BOB! BOBs Queen | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| RadioBOB Ozzy | `radio-bob-bob-s-metalcore.webp` | 512x512 PNG | https://upload.radiobob.de/production/static/1796906073142/icons/icon_512.8WpccMNcjjc.png |
+| RadioFunAndMore,RadioFunAndMore | `radiofunandmore-radiofunandmore.webp` | 120x120 PNG (upscaled) | https://radiofunandmore.de/images/bilder/radiologo.png |
+| Vocal Jazz | `vocal-jazz.webp` | 192x192 PNG (upscaled) | https://www.fluxfm.de/assets/favicons/android-icon-192x192.png |
+| Show AgentenRadio | `show-agentenradio.webp` | 512x512 WEBP | https://www.radioking.com/wp-content/uploads/2023/06/cropped-faviconrk.webp |
+| Harmonyfm.de | `harmonyfm-de.webp` | 1200x675 WEBP | https://www.harmonyfm.de/fileadmin/_processed_/8/4/csm_harmony_logo_2018_16x9_c178e77962.png |
+| 80s80s POP STORIES | `80s80s-pop-stories.webp` | 1024x768 WEBP | https://images.80s80s.de/files/2024-03/80s80s-pps_stream_web_0.jpg?crop=1200%2C900%2C390%2C0&h=&rect=390%2C0%2C1200%2C900&w=800&width=1024 |
+| KÖLSCH RADIO | `kolsch-radio.webp` | 195x292 PNG | https://kulthitradio-nrw.s3-cdn.app.welocal.cloud/sources/3117113_zzk0jfdo3sdw4_6apzqmo9jv4bx.svg |
+| RadioBOB AC/DC Collection (64 kbps AAC) | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| Krawallradio | `krawallradio.webp` | 192x192 PNG (upscaled) | https://krawallradio.com/icons/android-chrome-192x192.png |
+| RADIO BOB - Blues [aac \| 64 kbps] | `radio-bob-blues-mp3-192-kbps.webp` | 1024x768 WEBP | https://images.radiobob.de/files/2025-05/blues_homepage.jpg?crop=1440%2C1080%2C240%2C0&h=&rect=240%2C0%2C1440%2C1080&w=800&width=1024 |
+| Soulfunky Radio | `soulfunky-radio.webp` | 710x137 PNG (upscaled) | https://www.soulfunky.de/images/logo.png |
+| 1A Rock Songs | `1a-70er-hits.webp` | 340x343 PNG | https://www.1a-webradio.de/sites/default/files/logo-webradio.png |
+| i love radio - hits history | `i-love-radio-hip-hop-turnup.webp` | 96x96 PNG (upscaled) | https://ilovemusic.de/favicon.png |
+| bigFM EDM & Progressive | `bigfm-deep-techhouse-nitrox-dj-mix.webp` | 1200x1200 WEBP | https://image.atsw.de/atsw/production/2026-07/bigfm_bayern_ohnelogo_1200x1200.jpg |
+| MDR Schlagerwelt Sachsen | `mdr-aktuell-low.webp` | 1920x1080 WEBP | https://images.mdr.de/image/b322350b-537f-447b-b6f7-c32eddc477ed/AAABnjoO_Oo/AAABnSSvrFg/16x9-big/mdr-dachmarke-100.webp?width=1920 |
+| Radio Cafe Zimmermann | `radio-cafe-zimmermann.webp` | 200x233 PNG (upscaled) | https://www.radio-cafezimmermann.de/typo3temp/assets/_processed_/4/c/csm_logo_rcz_034f9c3bf0.png |
+| Chillout Archiv | `schlagerweihnacht.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| Acid Jazz Radio | `acid-jazz-radio.webp` | 200x104 PNG (upscaled) | https://www.acid-jazz-radio.de/pics/logo_laut.png |
+| 1. Liga Spiel 6 - Sportschau | `1-liga-konferenz-sportschau.webp` | 564x603 PNG | https://www.sportschau.de/resources/assets/image/favicon/favicon.svg |
+| I love Hip Hop | `i-love-radio-hip-hop-turnup.webp` | 96x96 PNG (upscaled) | https://ilovemusic.de/favicon.png |
+| Depeche Mode Universe | `depeche-mode.webp` | 300x300 WEBP | https://cdn-profiles.tunein.com/s318005/images/logod.png?t=639227700990000000 |
+| Symphonische Blasmusik | `symphonische-blasmusik.webp` | 600x338 PNG | https://assets.laut.fm/18636fa4d4460dcfd2f425af93f3c119?t=_120x120 |
+| Best Of Rock.FM Zurück in die 80er | `best-of-rock-fm-rammstein-mp3-256.webp` | 581x164 PNG | https://www.best-of-rock.fm/assets/logo-wh.svg |
+| 90s90s Dinnerparty \| aac 64k | `90s90s-techno-hq.webp` | 1024x1024 WEBP | https://images.90s90s.de/files/2019-03/FFD_Logo_schraeg_CMYK_1.png?crop=1200%2C1200%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C1200%2C1200&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| Bayern 2 (HQ) | `bayern-2-hq.webp` | 512x512 PNG | https://www.br.de/static/img/bereich/radio/bayern2/b2_favicon.png?version=2 |
+| Rare Guitar Radio | `rare-guitar-radio.webp` | 250x169 JPEG (upscaled) | https://www.rareguitar.de/wp-content/uploads/2023/01/Rareguitar-Logo-Relic-scaled-e1674730883620.jpg |
+| FFH WORKOUT | `ffh-workout.webp` | 600x600 WEBP | https://static.ffh.de/fileadmin/fm-dam/ffh.de/pages/musik/webradios/nologo/workout_nologo_600x600.jpg |
+| delta radio UNPLUGGED [mp3 \| 192 kbps] | `delta-radio-unplugged-mp3-192-kbps.webp` | 1024x768 WEBP | https://images.deltaradio.de/files/2025-05/unplugged_0.png?crop=1333%2C1000%2Ccenter%2Cmiddle&h=&rect=center%2Cmiddle%2C1333%2C1000&w=800&width=1024 |
+| Deutschrock | `deutschrock.webp` | 2000x2000 WEBP | https://deutschrock.eu/assets/media/deutschrock/upload-logo-34413f6653d3225fa6db.webp |
+| Radio Gong 96.3 München - Kulthits | `radio-gong-96-3-munchen-live.webp` | 192x192 PNG (upscaled) | https://www.radiogong.de/x-beliebige/favicons/android-chrome-192x192.png |
+| Rock Antenne - Rockabilly | `rock-antenne-heavy-metal.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/81/24/d381242e-12fa-4c1b-d06a-85084fad04ea/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.jpg |
+| nice MIX | `nice-mix.webp` | 1620x1080 PNG | https://nice-radiotv.de/wp-content/uploads/2017/01/nice-Mix-Player-Logo.png |
+| RADIO BOB! - BOBs Deutsch Rock | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| harmony.fm Schlager Radio | `harmony-fm-schlager-radio.webp` | 600x600 WEBP | https://www.harmonyfm.de/fileadmin/_processed_/c/c/csm_harmony_schlager_600x600_nologo_e52ff22ab0.jpg |
+| Rock Antenne - Party Rock | `rock-antenne-heavy-metal.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/81/24/d381242e-12fa-4c1b-d06a-85084fad04ea/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.jpg |
+| Rockland Radio (Ludwigshafen) | `rockland-radio-kaiserslautern.webp` | 595x596 PNG | https://www.rockland.de/fileadmin/footer-logos/DSN.svg |
+| bermuda.funk | `bermuda-funk.webp` | 192x192 PNG (upscaled) | https://bermudafunk.org/typo3conf/ext/rsm_base/Resources/Public/Favicons/android-icon-192x192.png |
+| Energy (Saxony) | `energy-nrj-digital.webp` | 444x519 PNG | https://www.energy.de/themes/nrj_energy/assets/images/logo/ENERGY_Logo_OnDark.svg |
+| DW Español | `dw-english-hd.webp` | 180x180 PNG (upscaled) | https://www.dw.com/images/icons/favicon-180x180.png |
+| RadioMonster.FM - Evergreens | `radiomonster-fm-evergreens.webp` | 2000x2000 PNG | https://www.radiomonster.fm/wp-content/uploads/2020/12/radiomonster_evergreens_2000px.png |
+| münchen.tv | `munchen-tv.webp` | 512x512 PNG | https://www.muenchen.tv/storage/thumbs/512x512/r:1789734032/2jgunmrql7qsu.png |
+| ENERGY K-pop | `energy-nrj-digital.webp` | 444x519 PNG | https://www.energy.de/themes/nrj_energy/assets/images/logo/ENERGY_Logo_OnDark.svg |
+| FluxFM Electronic Chillout \| 64k MP3 | `fluxfm-electronic-chillout-320k-mp3.webp` | 600x600 PNG | https://fluxmusic.cdn.radiosphere.io/images/3057f808-131c-4bae-a0f5-d06fb6b15da1?type=medium |
+| Radio Horeb 128k | `radio-horeb-32-kbps.webp` | 180x180 PNG (upscaled) | https://www.horeb.org/apple-touch-icon.png |
+| FluxFM Listen To Berlin \| 320k MP3 | `vocal-jazz.webp` | 192x192 PNG (upscaled) | https://www.fluxfm.de/assets/favicons/android-icon-192x192.png |
+| Charivari Relax | `charivari-relax.webp` | 1000x1000 PNG | https://www.charivari.com/storage/thumbs/1000x1000/r:1794242665/bdvapd50myczm.png |
+| Antenne Thueringen | `antenne-thueringen.webp` | 100x100 WEBP (upscaled) | https://www.antennethueringen.de/img/Logo-Thueringer-HC_1599.jpg |
+| Rock antenne soft Rock (64) | `rock-antenne-heavy-metal.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/81/24/d381242e-12fa-4c1b-d06a-85084fad04ea/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.jpg |
+| FluxFM 2000er \| 320k MP3 | `fluxfm-2000er-320k-aac.webp` | 600x600 PNG | https://fluxmusic.cdn.radiosphere.io/images/4baa09a4-bc9d-4f68-93b0-4f3d411d76e5?type=medium |
+| FluxFM Anima Radio \| 320k MP3 | `fluxfm-anima-radio-320k-aac.webp` | 600x600 PNG | https://fluxmusic.cdn.radiosphere.io/images/32db08fb-7747-449b-b980-20dbf74bd56c?type=medium |
+| FluxFM Yoga Sounds \| 64k AAC | `fluxfm-yoga-sounds-64k-mp3.webp` | 600x600 PNG | https://fluxmusic.cdn.radiosphere.io/images/1de23b18-eaf1-40d2-888d-de2b894ad2c6?type=medium |
+| RadioBOB Southern Rock (64 kbps AAC) | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| Top20 Radio | `top20-radio.webp` | 225x225 JPEG (upscaled) | https://top20radio.tv/wp-content/uploads/chart-logo1.jpg |
+| FluxFM Chillout Radio \| 64k AAC | `fluxfm-chillout-radio-320k-aac.webp` | 600x600 PNG | https://fluxmusic.cdn.radiosphere.io/images/dd0ef982-be00-4eab-bd45-922c00f39deb?type=medium |
+| FluxFM traumerei \| 64k MP3 | `fluxfm-traumerei-64k-aac.webp` | 1600x1600 PNG | https://fluxmusic.cdn.radiosphere.io/images/693e0010-1272-49e4-85f0-c56e3df0d3cd_1761225576?type=large |
+| Classic Rock | `antenne-thueringen.webp` | 100x100 WEBP (upscaled) | https://www.antennethueringen.de/img/Logo-Thueringer-HC_1599.jpg |
+| SWR1 Webradio: X-Mas | `swr1-webradio-x-mas.webp` | 2048x2048 PNG | https://api.ardmediathek.de/image-service/images/urn%3Aard%3Aimage%3Afcd6835b90ee9466?ch=68092944462c6eb1&w=2048 |
+| Hitradio RTL | `hitradio-rtl.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/86/f9/f4/86f9f4a6-4227-4518-d2a2-e14a50d80f7d/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.jpg |
+| RadioBOB Metal (64 kbps AAC) | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| 80s80s Games | `80s80s-games.webp` | 1024x768 WEBP | https://images.80s80s.de/files/2026-10/80s80s_games_header.jpg?crop=1440%2C1080%2C239%2C0&h=&rect=239%2C0%2C1440%2C1080&w=800&width=1024 |
+| Schwany Heimatwelle | `schwany7-marchen-kinderradio.webp` | 1447x1929 JPEG | https://www.schwany.de/blog/files/Schranner-Helmut.jpg |
+| a.tv Augsburg | `a-tv-augsburg.webp` | 1000x738 JPEG | https://www.augsburg.tv/storage/thumbs/1000x1000/r:1610381101/118591.jpg |
+| Star FM - New Rock | `star-fm-hardrock.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3f/44/1d/3f441d9c-2b36-8e95-0ac7-6b1ef0487490/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.jpg |
+| I Love Rock Radio - I Love Music | `i-love-radio-hip-hop-turnup.webp` | 96x96 PNG (upscaled) | https://ilovemusic.de/favicon.png |
+| RadioSelection | `radioselection.webp` | 510x510 PNG | https://radioselection.de/wp-content/uploads/2018/12/WP-ICON.png |
+| RadioBOB Metalcore (64 kbps AAC) | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| bigFM SES | `bigfm-deep-techhouse-nitrox-dj-mix.webp` | 1200x1200 WEBP | https://image.atsw.de/atsw/production/2026-07/bigfm_bayern_ohnelogo_1200x1200.jpg |
+| 1A 80er Hits | `1a-80er-hits.webp` | 340x343 PNG | https://www.1a-webradio.de/sites/all/themes/webradio/btn/logo-80er.png |
+| Star FM - Alternative Rock | `star-fm-hardrock.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3f/44/1d/3f441d9c-2b36-8e95-0ac7-6b1ef0487490/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.jpg |
+| Radio 700 | `radio-700.webp` | 256x256 PNG | https://radio700.eu/favicon.ico?favicon.1b-bervycxxqp.ico |
+| Darklupu Laut.fm | `darklupu-laut-fm.webp` | 120x120 PNG (upscaled) | https://assets.laut.fm/c95ce26fabefbc82567fc83b5770189f?t=_120x120 |
+| ReyFM - Original | `reyfm-lofi.webp` | 512x512 PNG | https://rey.fm/icons/icon-512.png |
+| Radio Teddy - Deutschpop Nonstop | `radio-teddy-livestream.webp` | 554x554 PNG | https://www.radioteddy.de/images/logo.png |
+| 90s90s Sommerhits | `90s90s-sommerhits.webp` | 1600x900 WEBP | https://images.90s90s.de/files/2024-02/90s90s_sommerhits_1920x1080.jpg |
+| Metal Hammer | `metal-hammer.webp` | 600x600 PNG | https://assets.laut.fm/3641622a81ec067eb7c3508ffde0e069?t=_120x120 |
+| Radio Fratz | `radio-fratz.webp` | 512x512 PNG | https://radio-fratz.de/wp-content/uploads/2026/05/cropped-lono_old_tr.png |
+| RTLplus Indie Classics | `rtlplus-indie-classics.webp` | 152x152 PNG (upscaled) | https://plus.rtl.de/assets/images/icons/touch/apple-touch-icon-ipad-retina.png |
+| DnBRadio.com - Main Channel (DE Mirror) | `dnbradio-com-darkstep-channel-de-mirror.webp` | 440x440 JPEG | https://i.imgur.com/txk5cnh.jpg |
+| Radio 38 | `radio-38.webp` | 512x512 PNG | https://www.radio38.de/wp-content/uploads/2026/11/radio38-senderlogo-512-20261124.png |
+| Fußball-Bundesliga 2: Konferenz | `1-liga-konferenz-sportschau.webp` | 564x603 PNG | https://www.sportschau.de/resources/assets/image/favicon/favicon.svg |
+| Radio21 Osnabrück | `radio-21-aurich.webp` | 6773x6773 PNG | https://www.radio21.de/fileadmin/footer-logos/The_WOLF_Reduktion_RGB_WH.svg |
+| Absolut Hot Clubnight | `absolut-hot-clubnight.webp` | 500x500 PNG | https://absolutradio.de/favicon/favicon.svg |
+| 1. Liga Spiel 8 - Sportschau | `1-liga-konferenz-sportschau.webp` | 564x603 PNG | https://www.sportschau.de/resources/assets/image/favicon/favicon.svg |
+| 60ies Bar-Lounge | `klassik-radio.webp` | 180x180 PNG (upscaled) | https://klassikradioplus.de/build/images/apple-touch-icon.png |
+| RADIO BOB - Roadtrip | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| 2. Liga Spiel 3 - Sportschau | `1-liga-konferenz-sportschau.webp` | 564x603 PNG | https://www.sportschau.de/resources/assets/image/favicon/favicon.svg |
+| Radio Matchbox | `radio-matchbox.webp` | 16997x3066 PNG | https://radio-matchbox.de/wp-content/uploads/2024/07/RadioMatchbox-Logo-schwarz-quer-1.png |
+| Star FM Maximum Rock \| National | `star-fm-hardrock.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3f/44/1d/3f441d9c-2b36-8e95-0ac7-6b1ef0487490/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.jpg |
+| 2. Liga Spiel 8 - Sportschau | `1-liga-konferenz-sportschau.webp` | 564x603 PNG | https://www.sportschau.de/resources/assets/image/favicon/favicon.svg |
+| REYFM - #xmas | `reyfm-lofi.webp` | 512x512 PNG | https://rey.fm/icons/icon-512.png |
+| Fußball-Bundesliga: Spiel 1 | `1-liga-konferenz-sportschau.webp` | 564x603 PNG | https://www.sportschau.de/resources/assets/image/favicon/favicon.svg |
+| Gong FM Regensburg | `radio-gong-fm-regensburg.webp` | 1000x1000 PNG | https://www.gongfm.de/storage/thumbs/1000x1000/r:1794240915/38z2z94rpzb83.png |
+| Radio HBR | `radio-hbr.webp` | 512x512 PNG | https://heukelbach.org/wp-content/uploads/2025/05/cropped-heukelbach-bildmarke-favicon-1.png |
+| Radio BisedoShqip | `radio-bisedoshqip.webp` | 499x499 PNG | https://bisedoshqip.de/wp-content/uploads/2026/04/cropped-bisedo_logo_clean_500x500.png |
+| ToXoRs minimalRADIO | `toxors-minimalradio.webp` | 300x213 PNG (upscaled) | https://toxor.de/podcast/images/o2_1o_2o25.png |
+| RadioBOB Rockparty (64 kbps AAC) | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| 1-Fantasy Augsburg | `1-fantasy-augsburg.webp` | 512x512 PNG | https://www.fantasy.de/storage/thumbs/512x512/r:1796981670/k34miaqlghhq8.png |
+| Schwany 4 Blasmusik | `schwany7-marchen-kinderradio.webp` | 1447x1929 JPEG | https://www.schwany.de/blog/files/Schranner-Helmut.jpg |
+| DrGnu - 20th Century Rock | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| volXmusik.de | `volxmusik-de.webp` | 256x256 PNG | https://volxmusik.de/favicon.ico |
+| 0R_soft_rock | `0r-soft-rock.webp` | 512x512 JPEG | https://i.ibb.co/SJFG3bt/soft-rock.jpg |
+| AYMEVA Chill | `aymeva-chill.webp` | 1500x1500 JPEG | https://live.aymeva.com/api/station/aymeva/art/3c4cde50216c5ff3ea1c6d00 |
+| I Love 2 Dance | `i-love-radio-hip-hop-turnup.webp` | 96x96 PNG (upscaled) | https://ilovemusic.de/favicon.png |
+| Klassik Radio Schiller-DJ | `klassik-radio-schiller-dj.webp` | 256x256 PNG | https://www.klassikradio.de/favicon.ico |
+| NRG Homeoffice | `energy-nrj-digital.webp` | 444x519 PNG | https://www.energy.de/themes/nrj_energy/assets/images/logo/ENERGY_Logo_OnDark.svg |
+| Flux FM 90er | `vocal-jazz.webp` | 192x192 PNG (upscaled) | https://www.fluxfm.de/assets/favicons/android-icon-192x192.png |
+| Radio 80s80s Maxi | `radio-80s80s-maxi.webp` | 1024x768 WEBP | https://images.80s80s.de/files/2021-06/80s80s_maxis_16x9.jpg?crop=1440%2C1080%2Ccenter%2Cmiddle&h=&rect=center%2Cmiddle%2C1440%2C1080&w=800&width=1024 |
+| Stahlradio | `stahlradio.webp` | 512x512 PNG | https://www.stahlradio.com/wp2/wp-content/uploads/2020/07/cropped-stahlradio-logo-2018.png |
+| DW Español (LD) | `dw-english-hd.webp` | 180x180 PNG (upscaled) | https://www.dw.com/images/icons/favicon-180x180.png |
+| Radio Fantasy Classix | `1-fantasy-augsburg.webp` | 512x512 PNG | https://www.fantasy.de/storage/thumbs/512x512/r:1796981670/k34miaqlghhq8.png |
+| Antenne-Berlin-FM | `antenne-berlin-fm.webp` | 480x140 PNG | https://www.antenneberlin-fm.de/assets/logo.svg |
+| 101FM - Oldies | `101fm-80s.webp` | 1500x1001 JPEG | https://101fm.de/wp-content/uploads/2023/07/1Q4A5463.jpg |
+| Apollo radio | `apollo-radio.webp` | 512x512 JPEG | https://www.apollo-radio.com/wp-content/uploads/2024/10/cropped-Design-sans-titre-3.jpg |
+| Absolut AI | `absolut-ai.webp` | 600x600 JPEG | https://assets.radioplayer.org/276/2761397/600/600/lk16kpfw.jpeg |
+| Radio TEDDY Bremen | `radio-teddy-livestream.webp` | 554x554 PNG | https://www.radioteddy.de/images/logo.png |
+| FluxFM Radio Alternative \| 64k MP3 | `fluxfm-radio-alternative-64k-mp3.webp` | 600x600 PNG | https://fluxmusic.cdn.radiosphere.io/images/570d1f0a-8000-496a-b10a-fc187e085cb7?type=medium |
+| Radio TEDDY Hamburg | `radio-teddy-livestream.webp` | 554x554 PNG | https://www.radioteddy.de/images/logo.png |
+| FluxFM Anima Radio \| 64k AAC | `fluxfm-anima-radio-320k-aac.webp` | 600x600 PNG | https://fluxmusic.cdn.radiosphere.io/images/32db08fb-7747-449b-b980-20dbf74bd56c?type=medium |
+| Radio Teddy - Rolf Zuckowski | `radio-teddy-livestream.webp` | 554x554 PNG | https://www.radioteddy.de/images/logo.png |
+| PTO - Piratenteam Ostfriesland | `pto-piratenteam-ostfriesland.webp` | 500x500 JPEG | https://piratenteam-ostfriesland.de/infusions/nivo_slider_panel/images/slides/Pluemers-Gaststaette-Logo-281x300.jpg |
+| Arabella Kuschelpop | `arabella-kuschelpop.webp` | 1000x1000 PNG | https://www.radioarabella.de/storage/thumbs/1000x1000/r:1648646135/558273.png |
+| Hit Radio FFH - Party | `hit-radio-ffh-80er.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e1/e0/29/e1e029e2-99e1-880b-94cf-8f35211403a9/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/1024x1024bb.jpg |
+| Trigger.FM MAX (SD Stream) | `trigger-fm-info.webp` | 512x512 PNG | https://triggerfm.com/icon-512.png |
+| BigFM Balkan | `bigfm-deep-techhouse-nitrox-dj-mix.webp` | 1200x1200 WEBP | https://image.atsw.de/atsw/production/2026-07/bigfm_bayern_ohnelogo_1200x1200.jpg |
+| Jack FM | `jack-fm.webp` | 645x500 PNG | https://www.jackfm.de/images/index/revolution-slider/logo-jackfm.png |
+| Bibel TV HD | `bibel-tv-hd.webp` | 2048x1965 WEBP | https://btv-web-assets.imgix.net/logo-famliensiegel.png?w=2048 |
+| Laut.FM \| Nightcore | `schlagerweihnacht.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| radio firebirds | `radio-firebirds.webp` | 2000x2000 JPEG | https://www.radiofirebirds.com/assets/plugins/luna_player/coverv2.jpg |
+| ilovemusic: ilovegreatesthits | `i-love-radio-hip-hop-turnup.webp` | 96x96 PNG (upscaled) | https://ilovemusic.de/favicon.png |
+| euer-radio (www.Euer - Radio.DE) | `euer-radio-www-euer-radio-de.webp` | 1920x1600 PNG | https://www.euer-radio.de/images/Logo6.Erde.png |
+| 95.5 Charivari Lounge | `95-5-charivari-lounge.webp` | 800x800 PNG | https://www.charivari.de/wp-content/uploads/2025/01/logo-955-charivari-800x800-1.png |
+| Sunshine Live - Female Power | `sunshine-live-vocal-trance.webp` | 1024x768 WEBP | https://images.sunshine-live.de/files/2022-01/ssl-fallback-webseite.png?crop=1440%2C1080%2C223%2C0&h=&rect=223%2C0%2C1440%2C1080&w=800&width=1024 |
+| DrGnu - Best of Rock | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| Harmony 80er Wave Pop | `harmony-80er-wave-pop.webp` | 600x600 WEBP | https://www.harmonyfm.de/fileadmin/fm-dam/harmonyfm.de/pages/musik/webradios/2023/wave_pop/harmony_wavepop_600x600_nologo.jpg |
+| Absolute Hot | `absolute-hot.webp` | 1134x709 PNG | http://baustelle.odn.de/ODN-Logo.png |
+| Radio Galaxy Rosenheim | `radio-galaxy-rosenheim.webp` | 256x256 PNG | https://www.radio-galaxy.com/media/templates/site/cassiopeia_cassiopeia_galaxy2024/images/favicon.ico |
+| radio SAW Region Harz/Niedersachsen | `radio-saw-region-magdeburg-altmark.webp` | 192x192 PNG (upscaled) | https://www.radiosaw.de/apple-icon.png |
+| Radio Bob. Metalcore | `radio-bob-metalcore.webp` | 1024x768 WEBP | https://images.radiobob.de/files/2019-12/internet.png?crop=1440%2C1080%2Ccenter%2Cmiddle&h=&rect=center%2Cmiddle%2C1440%2C1080&w=800&width=1024 |
+| Donau 3 FM | `donau3fm.webp` | 1000x1000 PNG | https://www.donau3fm.de/storage/thumbs/1000x1000/r:1581080951/1217.png |
+| Electronic Improvisation | `vocal-jazz.webp` | 192x192 PNG (upscaled) | https://www.fluxfm.de/assets/favicons/android-icon-192x192.png |
+| 95.5 Charivari | `95-5-charivari.webp` | 2000x864 PNG | https://www.charivari.de/wp-content/uploads/images/logo-955-charivari-weisse-subline.svg |
+| Lebkuchen Radio | `christmas-radio.webp` | 1200x1200 JPEG | https://lebkuchen-radio.de/img/logo-1200.jpg |
+| WDR COSMO - Neu in Cosmo | `wdr-cosmo-neu-in-cosmo.webp` | 1536x1152 JPEG | https://www1.wdr.de/mediathek/audio/sendereihen-bilder/neu-in-cosmo-channel-100~_v-HintergrundL.jpg |
+| SecretFields Radio | `secretfields-radio.webp` | 1313x1313 PNG | https://secretfields.de/wp-content/themes/secretfields/assets/img/icon.svg?v=2 |
+| Brillux Radio | `brillux-radio.webp` | 128x128 JPEG (upscaled) | https://www.brillux.radio/static/favicon/favicon-128x128.jpg |
+| RADIO BOB! Guitar Heroes | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| 1A 2000er Hits | `1a-2000er-hits.webp` | 340x343 PNG | https://www.1a-webradio.de/sites/all/themes/webradio/btn/logo-2000er.png |
+| planet radio mit mehr Deutschrap | `planet-radio-mit-mehr-deutschrap.webp` | 1200x675 WEBP | https://www.planetradio.de/fileadmin/_processed_/9/a/csm_planet_logo_16x9_7cb921ed76.png |
+| startrek | `startrek.webp` | 180x180 WEBP (upscaled) | https://www.radio.net/assets/fav/apple-touch-icon.png |
+| 101FM - 90s | `101fm-90s.webp` | 630x630 JPEG | http://is4.mzstatic.com/image/thumb/Purple5/v4/37/65/d4/3765d408-7cb4-477d-9332-4be06cf86310/source/1200x630bb.jpg |
+| Acidjazz | `acid-jazz-radio.webp` | 200x104 PNG (upscaled) | https://www.acid-jazz-radio.de/pics/logo_laut.png |
+| 1A Neuheiten | `1a-neuheiten.webp` | 340x343 PNG | https://www.1a-webradio.de/sites/all/themes/webradio/btn/logo-neuheiten.png |
+| RBB 88.8 Hohe Qualität | `rbb-88-8-hohe-qualitat.webp` | 2048x2048 JPEG | https://api.ardmediathek.de/image-service/images/urn%3Aard%3Aimage%3Ab0d2c2557aa1bdcc?ch=b8c4a78a77a39538&w=2048 |
+| Celtic Sounds | `celtic-sounds.webp` | 600x171 PNG (upscaled) | https://assets.laut.fm/f8262cbec051ecf275108ba5ac9f4395?t=_120x120 |
+| DrGnu - Rock Hits | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| Tru | `tru.webp` | 144x144 PNG (upscaled) | https://www.truyoungradio.de/index_htm_files/tileicon.png |
+| Schwany Herzklang | `schwany7-marchen-kinderradio.webp` | 1447x1929 JPEG | https://www.schwany.de/blog/files/Schranner-Helmut.jpg |
+| Rockland Radio - MA/LU | `rockland-radio-kaiserslautern.webp` | 595x596 PNG | https://www.rockland.de/fileadmin/footer-logos/DSN.svg |
+| DrGnu - Metal 1 | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| Radio BOB! Iron Maden | `radio-bob-iron-maden.webp` | 128x128 PNG (upscaled) | https://www.radioplayer.de/apple-touch-icon.png |
+| 2. Liga Spiel 1 - Sportschau | `1-liga-konferenz-sportschau.webp` | 564x603 PNG | https://www.sportschau.de/resources/assets/image/favicon/favicon.svg |
+| RADIO BOB! - Rockparty | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| 2. Liga Spiel 2 - Sportschau | `1-liga-konferenz-sportschau.webp` | 564x603 PNG | https://www.sportschau.de/resources/assets/image/favicon/favicon.svg |
+| radio TOP 40 - Charts | `radio-top-40-charts.webp` | 100x100 JPEG (upscaled) | https://www.radiotop40.de/img/Logo-Basektball-Loewen_20250813-100159_759.jpg |
+| 2. Liga Spiel 4 - Sportschau | `1-liga-konferenz-sportschau.webp` | 564x603 PNG | https://www.sportschau.de/resources/assets/image/favicon/favicon.svg |
+| Inselradio Föhr | `inselradio-fohr.webp` | 512x512 PNG | https://inselradiofoehr.media/wp-content/uploads/2024/01/Logo-512-x-512.png |
+| 2. Liga Spiel 6 - Sportschau | `1-liga-konferenz-sportschau.webp` | 564x603 PNG | https://www.sportschau.de/resources/assets/image/favicon/favicon.svg |
+| Radio Horeb 48k | `radio-horeb-32-kbps.webp` | 180x180 PNG (upscaled) | https://www.horeb.org/apple-touch-icon.png |
+| ARD-alpha HD | `ard-alpha-hd.webp` | 512x512 PNG | https://www.ardalpha.de/static/img/bereich/extra/ard-alpha/ard_alpha_favicon.png |
+| 2. Liga Spiel 9 - Sportschau | `1-liga-konferenz-sportschau.webp` | 564x603 PNG | https://www.sportschau.de/resources/assets/image/favicon/favicon.svg |
+| RadioBOB 80er Rock (64 kbps AAC) | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| Hit Radio FFH - Deutsch Pur | `hit-radio-ffh-80er.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e1/e0/29/e1e029e2-99e1-880b-94cf-8f35211403a9/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/1024x1024bb.jpg |
+| DIE NEUE 107.7 80er-Radio | `die-neue-107-7-rock-pop.webp` | 512x512 PNG | https://upload.dieneue1077.de/production/static/1796906032575/icons/icon_512.ax1w460g800.png |
+| Radio TEDDY Bayern | `radio-teddy-livestream.webp` | 554x554 PNG | https://www.radioteddy.de/images/logo.png |
+| SWR1 Rheinland/Pfalz | `swr3-rock.webp` | 1440x1440 WEBP | https://images.swr.de/image/a3604b34-321b-4deb-876e-c8d25096208f/AAABjuyC4K0/AAABknAu9es/1x1-L/swr-logo-100.jpg |
+| Antenne Sylt | `antenne-sylt.webp` | 596x596 PNG | https://www.antenne-sylt.de/fileadmin/footer-logos/Rockland-Radio_White_Glyphe_Kontur.svg |
+| Star FM - 90s Rock | `star-fm-hardrock.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3f/44/1d/3f441d9c-2b36-8e95-0ac7-6b1ef0487490/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.jpg |
+| NRG Reggae | `energy-nrj-digital.webp` | 444x519 PNG | https://www.energy.de/themes/nrj_energy/assets/images/logo/ENERGY_Logo_OnDark.svg |
+| FluxFM - Melides Art Radio | `fluxfm-melides-art-radio.webp` | 600x600 WEBP | https://fluxmusic.cdn.radiosphere.io/images/e5df6741-a8a8-40f0-aa5e-ae1c874bc0f2_1639409357.webp.90?type=medium&blocking=false |
+| Radio TEDDY Südwest | `radio-teddy-livestream.webp` | 554x554 PNG | https://www.radioteddy.de/images/logo.png |
+| DrGnu - Country | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| Hörspielprojekt Bielefeld | `hortalk-horspiel-radio.webp` | 512x512 PNG | https://www.hoerspielprojekt.de/wp-content/uploads/2018/12/cropped-headphone.png |
+| Hit Radio FFH - 80er (AAC+) | `hit-radio-ffh-80er.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e1/e0/29/e1e029e2-99e1-880b-94cf-8f35211403a9/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/1024x1024bb.jpg |
+| I love radio -  Top 40 dance and DJs | `i-love-radio-hip-hop-turnup.webp` | 96x96 PNG (upscaled) | https://ilovemusic.de/favicon.png |
+| I Love Radio - Chillout Beats | `i-love-radio-hip-hop-turnup.webp` | 96x96 PNG (upscaled) | https://ilovemusic.de/favicon.png |
+| Radio Ruesselsheim | `radio-ruesselsheim.webp` | 192x192 PNG (upscaled) | https://radio-r.de/images/radio-r/favicon.png |
+| Star FM Classic Rock | `star-fm-hardrock.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3f/44/1d/3f441d9c-2b36-8e95-0ac7-6b1ef0487490/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.jpg |
+| 2 Bclub | `2-bclub.webp` | 120x120 PNG (upscaled) | https://assets.laut.fm/6fedeb4825c0e6fab167c29d9cecee43?t=_120x120 |
+| Ohne Worte | `schlagerweihnacht.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| Radio BOB College Rock | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| RadioBOB Queen (64 kbps AAC) | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| omaneo Podcast | `omaneo-instrumental.webp` | 600x600 PNG | https://omaneo.de/assets/omaneo-radio-logo-600.png |
+| baden.fm OnAir | `baden-fm-onair.webp` | 512x512 PNG | https://www.baden.fm/storage/thumbs/512x512/r:1708940888/1851810.png |
+| Fußball-Bundesliga: Spiel 9 | `1-liga-konferenz-sportschau.webp` | 564x603 PNG | https://www.sportschau.de/resources/assets/image/favicon/favicon.svg |
+| FluxFM FluxFM Finest \| 64k AAC | `fluxfm-fluxfm-finest-64k-mp3.webp` | 600x600 PNG | https://fluxmusic.cdn.radiosphere.io/images/fe494353-9aee-45b4-8814-c4b1941ef7b0?type=medium |
+| RADIO BOB! Wacken Radio | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| Vinyl XL | `schlagerweihnacht.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| omaneo Kaffeewissen (français) | `omaneo-instrumental.webp` | 600x600 PNG | https://omaneo.de/assets/omaneo-radio-logo-600.png |
+| FluxFM Listen To Berlin \| 64k MP3 | `vocal-jazz.webp` | 192x192 PNG (upscaled) | https://www.fluxfm.de/assets/favicons/android-icon-192x192.png |
+| ENERGY Nürnberg | `energy-nrj-digital.webp` | 444x519 PNG | https://www.energy.de/themes/nrj_energy/assets/images/logo/ENERGY_Logo_OnDark.svg |
+| 80er-Revival | `80er-revival.webp` | 512x512 PNG | https://80er-online.de/wp-content/uploads/2024/07/cropped-512x512Banner.png |
+| Soundsystem Synthetic Radio | `schlagerweihnacht.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| MDR Sputnik Roboton | `mdr-kultur-low.webp` | 256x256 PNG | https://www.mdr.de/resources/assets/resources/images/favicon/favicon.svg |
+| Radio Ellinadiko | `radio-ellinadiko.webp` | 160x160 JPEG (upscaled) | https://resources.live24.gr/resources/images/stations/340585aa-b32c-41ea-aa1f-4e74b4877556.jpg |
+| RADIO BOB! BOBs Festivalsommer | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| MDR Kultur: Konzert MP3 256 | `mdr-kultur-low.webp` | 256x256 PNG | https://www.mdr.de/resources/assets/resources/images/favicon/favicon.svg |
+| FluxFM Anima Radio \| 64k MP3 | `fluxfm-anima-radio-320k-aac.webp` | 600x600 PNG | https://fluxmusic.cdn.radiosphere.io/images/32db08fb-7747-449b-b980-20dbf74bd56c?type=medium |
+| arberwaldradio | `arberwaldradio.webp` | 200x101 JPEG (upscaled) | https://www.arberwoidradio.com/.cm4all/mediadb/Startseite%20Grafiken/Sonderinformationen/.Logo%20neu%202016%20mit%20email%20%20gut.jpg/picture-200 |
+| Rock Antenne Hamburg | `rock-antenne-heavy-metal.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/81/24/d381242e-12fa-4c1b-d06a-85084fad04ea/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.jpg |
+| FluxFM Chillout Radio \| 64k MP3 | `fluxfm-chillout-radio-320k-aac.webp` | 600x600 PNG | https://fluxmusic.cdn.radiosphere.io/images/dd0ef982-be00-4eab-bd45-922c00f39deb?type=medium |
+| Fußball-Bundesliga: Spiel 5 | `1-liga-konferenz-sportschau.webp` | 564x603 PNG | https://www.sportschau.de/resources/assets/image/favicon/favicon.svg |
+| Pop & Wave  (Laut.FM) | `schlagerweihnacht.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| BACK IN TIME | `back-in-time.webp` | 640x640 PNG | https://assets.laut.fm/18cfbddc71bce526c80a0bc814408ff7?t=_640x640 |
+| Energy Deutschrap | `energy-nrj-digital.webp` | 444x519 PNG | https://www.energy.de/themes/nrj_energy/assets/images/logo/ENERGY_Logo_OnDark.svg |
+| RADIO BOB Stoner Rock 64kbps | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| sunshine live - radioclub | `sunshine-live-vocal-trance.webp` | 1024x768 WEBP | https://images.sunshine-live.de/files/2022-01/ssl-fallback-webseite.png?crop=1440%2C1080%2C223%2C0&h=&rect=223%2C0%2C1440%2C1080&w=800&width=1024 |
+| FluxFM - 60s – Der 60er Channel | `fluxfm-chillhop.webp` | 192x192 PNG (upscaled) | https://www.fluxfm.de/assets/favicons/apple-icon.png |
+| sunshine live - Avicii | `sunshine-live-vocal-trance.webp` | 1024x768 WEBP | https://images.sunshine-live.de/files/2022-01/ssl-fallback-webseite.png?crop=1440%2C1080%2C223%2C0&h=&rect=223%2C0%2C1440%2C1080&w=800&width=1024 |
+| MixFM Gran Canaria | `mixfm-gran-canaria.webp` | 2000x2000 PNG | https://mixradio.eu/wp-content/uploads/2025/07/Logo-Mix-Radio-Neu_transparent.png |
+| Radio Thonah | `radio-thonah.webp` | 120x120 PNG (upscaled) | https://assets.laut.fm/1fdd6224476437bc9d933b4d23cf3cde?t=_120x120 |
+| RADIO BOB! EMO | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| Radio Feierwerk 92,4 MHz | `radio-feierwerk-92-4-mhz.webp` | 180x180 PNG (upscaled) | https://www.feierwerk.de/apple-touch-icon.png |
+| WDR Cosmo - Concerts | `wrd2-aachen-und-region.webp` | 180x180 PNG (upscaled) | https://www1.wdr.de/radio/cosmo/resources-v5.184.1/img/favicon/apple-touch-icon.png |
+| egoFM Baden-Wuerttemberg | `egofm-baden-wuerttemberg.webp` | 17128x5707 PNG | https://www.egofm.de/images/site/logo_white.svg |
+| AGF Radio | `agf-radio.webp` | 1000x1000 WEBP | https://www.agf-radio.com/images/agf_logo.webp |
+| DIE NIEUE 107.7 Oldies | `die-neue-107-7-rock-pop.webp` | 512x512 PNG | https://upload.dieneue1077.de/production/static/1796906032575/icons/icon_512.ax1w460g800.png |
+| I Love Hits History | `i-love-radio-hip-hop-turnup.webp` | 96x96 PNG (upscaled) | https://ilovemusic.de/favicon.png |
+| Radio F new | `radio-f-94-5.webp` | 512x512 PNG | https://www.radiof.de/storage/thumbs/512x512/r:1724681814/mwh1oliy10hrm.png |
+| R.SA Beatles | `r-sa-beatles.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0b/a9/70/0ba97041-2ad9-98f4-a578-b89f2c53062d/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.jpg |
+| DrGnu - 80th Rock | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| Feierfreund Autoscooter -om | `feierfreund-autoscooter-om.webp` | 1920x1080 WEBP | https://images.feierfreund.de/files/2020-04/feierfreund_fallback.jpg?width=2048 |
+| RADIO FAAZ | `radio-faaz.webp` | 494x303 PNG | https://u.jimcdn.com/cms/o/s2b5bb3bcc3909d4b/userlayout/img/logo-faaz.png?t=1777933648 |
+| Truckerladen | `schlagerweihnacht.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| I Love Radio 2010 Throwback | `i-love-radio-hip-hop-turnup.webp` | 96x96 PNG (upscaled) | https://ilovemusic.de/favicon.png |
+| Life Radio Non Stop Music | `life-radio-non-stop-music.webp` | 800x759 PNG | https://www.liferadio.at/wp-content/themes/radio-life-radio/assets/logo-gross.png |
+| Radio Emergency | `radio-emergency.webp` | 152x152 PNG (upscaled) | https://radio-emergency.de/apple-touch-icon-precomposed.png |
+| MDR Sputnik (AAC) | `mdr-sputnik-einfach-die-beste-musik-deine.webp` | 1920x1080 WEBP | https://images.mdr.de/image/55bd42e8-d7b7-4716-b7ba-1640ca5229f3/AAABnSIDigg/AAABnSSvrFg/16x9-big/sputnik-logo-tuerkis-100.webp?width=1920 |
+| Radio 21 Leer | `radio-21-aurich.webp` | 6773x6773 PNG | https://www.radio21.de/fileadmin/footer-logos/The_WOLF_Reduktion_RGB_WH.svg |
+| I love groove | `i-love-radio-hip-hop-turnup.webp` | 96x96 PNG (upscaled) | https://ilovemusic.de/favicon.png |
+| Brony Radio Germany (Mobile Stream) | `brony-radio-germany-mobile-stream.webp` | 128x128 PNG | https://www.bronyradiogermany.com/wp-content/themes/brg/favicon.ico |
+| ESC Radio | `esc-radio-eurovision-song-contest-radio.webp` | 128x128 PNG (upscaled) | https://www.escradio.com/wp-content/uploads/2019/05/fav.png |
+| Viking | `schlagerweihnacht.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| 1 oldies | `schlagerweihnacht.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| Радио Для Взрослых | `station.webp` | 96x96 PNG (upscaled) | https://myradio24.com/img/favicon.png |
+| Radio Bob! Nu Metal | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| Welle Nord | `schlagerweihnacht.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| RadioBOB Rock Hits (64 kbps AAC) | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| HAMBURG ZWEI | `hamburg-zwei.webp` | 800x800 JPEG | https://www.hamburg.oldie-antenne.de/img/649/1435098/769000/Img_1_1/800/simulcast1 |
+| Radio Ton - Ostwürttemberg | `radio-ton-ukraine.webp` | 1000x1000 PNG | https://www.radioton.de/storage/thumbs/1000x1000/r:1693564697/95010.png |
+| Radio TEDDY Sachsen | `radio-teddy-livestream.webp` | 554x554 PNG | https://www.radioteddy.de/images/logo.png |
+| Radiomonster.FM - 2000s | `radiomonster-fm-2000s.webp` | 512x512 WEBP | https://www.radiomonster.fm/wp-content/uploads/2024/07/cropped-webradio_radiomonster_logo_transparent.webp |
+| Jazzthing | `jazzthing.webp` | 1200x628 JPEG | https://www.jazzthing.de/drei/wp-content/themes/jt3fuenf/img/logo.jpg |
+| Rockantenne Lagerfeuer Rock | `rockantenne-lagerfeuer-rock.webp` | 600x600 JPEG | https://www.rockantenne.de/media/cache/3/version/172254/80er90er-oldie-logo-digital-quadrat-ohne-outline-2000x2000-v1.png/c957ea785e29792f.jpg |
+| REYFM - #Dance | `reyfm-lofi.webp` | 512x512 PNG | https://rey.fm/icons/icon-512.png |
+| WDR3-jazz | `wdr3-jazz.webp` | 1536x1152 JPEG | https://www1.wdr.de/radio/wdr3/programm/sendungen/wdr3-jazz-world/wdr-3-jazz-108~_v-HintergrundL.jpg |
+| Kika | `kika.webp` | 1920x1080 WEBP | https://www.kika.de/bilder/startseite-104_v-tlarge169_w-1920_zc-a4147743.jpg |
+| Hitradio RTL Sachsen - Top 40 | `hitradio-rtl.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/86/f9/f4/86f9f4a6-4227-4518-d2a2-e14a50d80f7d/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.jpg |
+| Radio Ton - Wetter | `radio-ton-ukraine.webp` | 1000x1000 PNG | https://www.radioton.de/storage/thumbs/1000x1000/r:1693564697/95010.png |
+| 440Hz Radio | `440hz-radio.webp` | 459x459 PNG | https://440hz-radio.de/apple-touch-icon.png |
+| RADIO BOB - Newcomer | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| BDJ Radio - 80s & 90s | `bdj-radio-80s-90s.webp` | 449x211 PNG (upscaled) | https://bdjradio.com/media/images/bdj-80s90s-456214.png |
+| Alternative Radio | `alternative-radio.webp` | 500x500 JPEG | https://m.media-amazon.com/images/I/51hQAwIpHCL._UXNaN_FMjpg_QL85_.jpg |
+| 101FM - Schlager | `101fm-90s.webp` | 630x630 JPEG | http://is4.mzstatic.com/image/thumb/Purple5/v4/37/65/d4/3765d408-7cb4-477d-9332-4be06cf86310/source/1200x630bb.jpg |
+| RADIO BOB - Southern Rock [aac \| 64 kbps] | `radio-bob-southern-rock-aac-64-kbps.webp` | 1024x768 WEBP | https://images.radiobob.de/files/2025-04/southern_rock_stream_16-9.jpg?crop=1440%2C1080%2Ccenter%2Cmiddle&h=&rect=center%2Cmiddle%2C1440%2C1080&w=800&width=1024 |
+| MDR Klassic | `mdr-kultur-low.webp` | 256x256 PNG | https://www.mdr.de/resources/assets/resources/images/favicon/favicon.svg |
+| Ostseeplatt | `ostseeplatt.webp` | 300x285 JPEG (upscaled) | https://assets.laut.fm/bdcb2123599005092ded4ea884943e5f |
+| Harmony kultnight 80er 90er | `harmonyfm-de.webp` | 1200x675 WEBP | https://www.harmonyfm.de/fileadmin/_processed_/8/4/csm_harmony_logo_2018_16x9_c178e77962.png |
+| Schlagermania | `schlagermania.webp` | 4001x2250 PNG | https://www.schlagermania.info/dateien_upload/Hitantenne%20Logo%20II.png |
+| BOBs Prog-Rock | `bobs-prog-rock.webp` | 512x512 WEBP | https://images.radiobob.de/files/2025-05/prock_rock_stream_schrift.jpg?width=1024&height=1024 |
+| FFH Lounge | `ffh-hit-radio-aac-128-kbps.webp` | 256x256 PNG | https://www.ffh.de/favicon.ico |
+| RADIO BOB! Electro Rock | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| TONEARTRADIO CHILL IN THE MIX | `toneartradio-chill-in-the-mix.webp` | 500x500 JPEG | https://www.toneart-radio.de/images/icons/toneart_radio_chill_in_the_mix_radio_de.jpg |
+| Radio Cafe Zimmermann (AAC 48) | `radio-cafe-zimmermann-aac-48.webp` | 184x184 PNG (upscaled) | https://www.phonostar.de/images/auto_created/Radio_Cafe_Zimmermann184x184.png |
+| RADIO BOB - Chillout Unplugged Songs [aac \| 64 kbps] | `radio-bob-chillout-unplugged-songs-mp3-192.webp` | 1024x768 WEBP | https://images.radiobob.de/files/2025-05/unplugged_homepage.jpg?crop=1440%2C1080%2C240%2C0&h=&rect=240%2C0%2C1440%2C1080&w=800&width=1024 |
+| 2. Liga Spiel 5 - Sportschau | `1-liga-konferenz-sportschau.webp` | 564x603 PNG | https://www.sportschau.de/resources/assets/image/favicon/favicon.svg |
+| DrGnu - 70th Rock | `fluxfm-chillhop.webp` | 192x192 PNG (upscaled) | https://www.fluxfm.de/assets/favicons/apple-icon.png |
+| 2. Liga Spiel 7 - Sportschau | `1-liga-konferenz-sportschau.webp` | 564x603 PNG | https://www.sportschau.de/resources/assets/image/favicon/favicon.svg |
+| Klassik Radio Barock (free) | `klassik-radio-barock-free.webp` | 600x600 PNG | https://assets.radioplayer.org/276/2761590/600/600/mr913hv9.png |
+| Piratensender GRV Powerplay,AutoDJ | `piratensender-grv-powerplay-autodj.webp` | 600x300 PNG | https://piratensendergrvpowerplay.de/themes/LH_Dragon/files/Willkommen_in_unserem_Webradio.png |
+| ROCKANTENNE Alternative (64 kbps AAC) | `rockantenne-lagerfeuer-rock.webp` | 600x600 JPEG | https://www.rockantenne.de/media/cache/3/version/172254/80er90er-oldie-logo-digital-quadrat-ohne-outline-2000x2000-v1.png/c957ea785e29792f.jpg |
+| i love radio -  chill | `i-love-radio-chill.webp` | 145x145 PNG (upscaled) | https://cdn-radiotime-logos.tunein.com/s189303q.png |
+| HEAVY.RADIO -- Punkrock | `heavy-radio-punkrock.webp` | 650x130 PNG (upscaled) | https://heavy.radio/assets/logo.png |
+| Halloween Hit Radio | `halloween-hit-radio.webp` | 512x512 WEBP | https://halloween-hit-radio.com/wp-content/uploads/2026/03/h-h-r-logo906faviconwebsite512-512-groesse.png |
+| Shake!FM | `shake-fm.webp` | 600x600 WEBP | https://image.atsw.de/atsw/production/2025-04/shake_fm_600x600.jpg |
+| RadioBOB Gothic Rock (64 kbps AAC) | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| Radio PARALAX - Chiptune- & Videogame Remixes - Mobile Stream | `radio-paralax-chiptune-videogame-remixes-mobile-stream.webp` | 512x512 PNG | https://www.radio-paralax.de/wp-content/uploads/2018/06/cropped-RP-Mobile.png |
+| ROCK ANTENNE Sound of Summer | `rock-antenne-heavy-metal.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/81/24/d381242e-12fa-4c1b-d06a-85084fad04ea/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.jpg |
+| 90\|00 - Genau deine Musik. | `90-00-genau-deine-musik.webp` | 1024x1024 PNG | https://neunzignullnull.de/wp-content/uploads/2026/01/90-00-transparent.png |
+| Radio fresh80s | `radio-fresh80s.webp` | 512x512 PNG | https://www.fresh80s.de/wp-content/uploads/2018/01/cropped-1500x800_transparent-2.png |
+| REYFM - #Deutschrap Gold | `reyfm-deutschrap-gold.webp` | 544x184 PNG (upscaled) | https://www.google.com/images/branding/googlelogo/2x/googlelogo_color_272x92dp.png |
+| Radio Teddy - Kita Kabelsalat | `radio-teddy-livestream.webp` | 554x554 PNG | https://www.radioteddy.de/images/logo.png |
+| Harmony National | `harmonyfm-de.webp` | 1200x675 WEBP | https://www.harmonyfm.de/fileadmin/_processed_/8/4/csm_harmony_logo_2018_16x9_c178e77962.png |
+| OLaura | `olaura.webp` | 512x512 PNG | https://olaura.de/wp-content/uploads/2022/11/cropped-Favicon3-1.png |
+| PowerPlant Classic Rock Radio | `powerplant-classic-rock-radio.webp` | 150x150 JPEG (upscaled) | https://powerplantradio.org/classicrock/m//images/logo.jpg |
+| Brony Radio Germany (Mane Stream) | `brony-radio-germany-mobile-stream.webp` | 128x128 PNG | https://www.bronyradiogermany.com/wp-content/themes/brg/favicon.ico |
+| NORA 80er Stream | `nora-weihnachten.webp` | 1024x768 WEBP | https://images.norawebstreams.de/files/2020-04/nora_fallback.jpg?crop=1440%2C1080%2Ccenter%2Cmiddle&h=&rect=center%2Cmiddle%2C1440%2C1080&w=800&width=1024 |
+| Electro Radio | `electro-radio.webp` | 1200x1200 PNG | https://electroradio.fm/wp-content/uploads/2025/08/beatport_logo.png |
+| Radio Back in Itime | `radio-back-in-itime.webp` | 500x503 WEBP | https://le-cdn.website-editor.net/s/04b5fe00bd1b4aac97417392b1ec949a/dms3rep/multi/opt/Senderlogo+BiT+2024+LautFM-1920w.jpg?Expires=1799182930&Signature=q3Nw3SHlAiOJX3HEJ7YmqZDvTZcVr1L9w6pTosNNVneeT7UXoL6L7a1XHb1O0SQT6JOmWnmPvs0Ix1YzMkoqndPj1C2bO-0emdMqVfQs7BbcxWYsE1qSI6lOKqGe~KDKmP~TtKj1yy9WfZ-b7z5lP1-XD8n8Vx1donSAaZdqMO3OtHaTictaVMkbbAcRXwlTwJGUXwYSQkQV38GX4ENbCwWKURFJUuyfTkKc8jWCtKFXAryzi5EwLdvAzboikOvX0lMYEMHM9cP53M~qF542ERZgHjtrgwzqLx~mTYtw2IsUb8WBEF0zeyB0RoQCrul9Mi9aWGZ1HfCD2D8HV8Ty~w__&Key-Pair-Id=K2NXBXLF010TJW |
+| Bayernwald | `bayerwaldradio-de-volksmusik-pur-rund-um-die.webp` | 1073x1201 JPEG | https://www.bayerwaldradio.com/images/Werbung-Logo/Drexler.jpg |
+| RadioBOB Harte Saite (64 kbps AAC) | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| WDR COSMO - Dance | `wdr-cosmo-dance.webp` | 1536x1152 JPEG | https://www1.wdr.de/mediathek/audio/sendereihen-bilder/dance-102~_v-HintergrundL.jpg |
+| Star FM - Festival Radio | `star-fm-hardrock.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3f/44/1d/3f441d9c-2b36-8e95-0ac7-6b1ef0487490/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.jpg |
+| Anmacha 24 | `anmacha-24.webp` | 640x640 PNG | https://assets.laut.fm/69eab2ae8fcffe3036be4046680b0fb2?t=_640x640 |
+| 90s90s In The Mix \| aac 64k | `90s90s-techno-hq.webp` | 1024x1024 WEBP | https://images.90s90s.de/files/2019-03/FFD_Logo_schraeg_CMYK_1.png?crop=1200%2C1200%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C1200%2C1200&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| MDR Jump (low) | `mdr-jump-im-osten-zu-hause-und.webp` | 1920x1080 WEBP | https://images.mdr.de/image/b9fe3a54-ad0c-4f20-8ac3-9dca0c95f705/AAABnXRUSRI/AAABnSSvrFg/16x9-big/logo-green-100.webp?width=1920 |
+| Satzentrale | `satzentrale.webp` | 225x225 PNG | https://www.satzentrale.de/favicon.ico |
+| Ostrock und Ostpop | `ostrock-und-ostpop.webp` | 1024x768 WEBP | https://images.berliner-rundfunk.de/files/2025-02/02-2025_brf-stream-kombi-grafik-ostrock-pop.png?crop=1431%2C1073%2C409%2C0&h=&rect=409%2C0%2C1431%2C1073&w=800&width=1024 |
+| FluxFM Listen To Berlin \| 64k AAC | `vocal-jazz.webp` | 192x192 PNG (upscaled) | https://www.fluxfm.de/assets/favicons/android-icon-192x192.png |
+| omaneo Kaffeewissen (español) | `omaneo-instrumental.webp` | 600x600 PNG | https://omaneo.de/assets/omaneo-radio-logo-600.png |
+| Dress FM | `dress-fm.webp` | 256x256 PNG (upscaled) | https://www.newyorker.de/apple-touch-icon-256px.png |
+| Campusradio Karlsruhe | `campusradio-karlsruhe.webp` | 1024x1024 PNG | https://www.campusradio-karlsruhe.de/wp-content/uploads/2025/07/Campus-Report-Logo.png |
+| Fußball-Bundesliga 2: Spiel 9 | `1-liga-konferenz-sportschau.webp` | 564x603 PNG | https://www.sportschau.de/resources/assets/image/favicon/favicon.svg |
+| 91.7 ODERWELLE | `91-7-oderwelle.webp` | 512x512 JPEG | https://oderwelle.de/wp-content/uploads/2020/06/cropped-ow-cover-917-neu-scaled-1.jpg |
+| Gold FM Evergreens | `gold-fm-evergreens.webp` | 199x120 PNG (upscaled) | https://www.goldfm.de/assets/images/goldfm-logo.png |
+| Space Radio | `schlagerweihnacht.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| FluxFM Indie Disco \| 64k MP3 | `fluxfm-indie-disco-320k-aac.webp` | 600x600 PNG | https://fluxmusic.cdn.radiosphere.io/images/ba2db4e9-39b0-4309-8bab-6ace2b3dc54d?type=medium |
+| Fußball-Bundesliga 2: Spiel 5 | `1-liga-konferenz-sportschau.webp` | 564x603 PNG | https://www.sportschau.de/resources/assets/image/favicon/favicon.svg |
+| Sportschau Paderborn - KSC 17.07.2022 | `1-liga-konferenz-sportschau.webp` | 564x603 PNG | https://www.sportschau.de/resources/assets/image/favicon/favicon.svg |
+| DrGnu - 90th Rock | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| Radio Gong 96.3 München - Party Gong | `radio-gong-96-3-munchen-live.webp` | 192x192 PNG (upscaled) | https://www.radiogong.de/x-beliebige/favicons/android-chrome-192x192.png |
+| ANTENNEBAYERN Lovesongs (64 kbps AAC) | `antennebayern-lovesongs-64-kbps-aac.webp` | 1260x1260 JPEG | https://www.antenne.de/media/cache/3/version/5/streamlogo_antenne_aby-v1.jpg/62d86d4f8f5af06a.jpg |
+| Fußball-Bundesliga 2: Spiel 3 | `1-liga-konferenz-sportschau.webp` | 564x603 PNG | https://www.sportschau.de/resources/assets/image/favicon/favicon.svg |
+| Radio Ton - 80er | `radio-ton-ukraine.webp` | 1000x1000 PNG | https://www.radioton.de/storage/thumbs/1000x1000/r:1693564697/95010.png |
+| Laut FM Madonna | `schlagerweihnacht.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| Tangoparabailar | `schlagerweihnacht.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| 102.2 Радио Эссен | `102-2.webp` | 512x512 PNG | https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/015f-10-28.png |
+| Radio Lippewelle Hamm | `radio-lippewelle-hamm.webp` | 1400x1400 PNG | https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/016f-10-5.png |
+| Brony Radio Germany | `brony-radio-germany-mobile-stream.webp` | 128x128 PNG | https://www.bronyradiogermany.com/wp-content/themes/brg/favicon.ico |
+| Fußball-Bundesliga 2: Spiel 1 | `1-liga-konferenz-sportschau.webp` | 564x603 PNG | https://www.sportschau.de/resources/assets/image/favicon/favicon.svg |
+| Radio TEDDY Mecklenburg-Vorpommern | `radio-teddy-livestream.webp` | 554x554 PNG | https://www.radioteddy.de/images/logo.png |
+| technobase.fm low | `technobase-fm-aac-hd-256k.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c2/3c/4a/c23c4a50-a012-9f11-8e29-1037a02ffafb/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/1024x1024bb.jpg |
+| FluxFM traumerei \| 320k AAC | `fluxfm-traumerei-64k-aac.webp` | 1600x1600 PNG | https://fluxmusic.cdn.radiosphere.io/images/693e0010-1272-49e4-85f0-c56e3df0d3cd_1761225576?type=large |
+| Laut.FM super radio | `laut-fm-chillharmonie.webp` | 300x300 PNG | https://lh3.ggpht.com/a4M_Oyz2Jek1bkcRe8I7v3A8clEOoOI8Y-NiYuuICuw0wOHwaZgMUit4rRgC18mGZMo_=w300 |
+| mlp.radio | `mlp-radio.webp` | 700x700 JPEG | https://dash.mlp.radio/api/station/mlpfm/art/bfdc8652c304c7eb56eb4a6c-1713970477.jpg |
+| Radio Taddy - Classics | `radio-teddy-livestream.webp` | 554x554 PNG | https://www.radioteddy.de/images/logo.png |
+| bonnFM | `bonnfm.webp` | 262x300 WEBP (upscaled) | https://i0.wp.com/bonn.fm/wp-content/uploads/2021/06/cropped-bonnfm-logo-kopfhoerer-farbig.png?resize=262%2C300&ssl=1 |
+| 100.5 Euregiohits | `100-5-euregiohits.webp` | 192x192 PNG (upscaled) | https://dashitradio.de/frontend/favicon/android-icon-192x192.png |
+| Hockey-Radio | `hockey-radio.webp` | 2523x1090 PNG | https://www.hockey-radio.com/logo-1.svg |
+| Boybands | `schlagerweihnacht.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| Schwany 5 Oberkrain | `schwany7-marchen-kinderradio.webp` | 1447x1929 JPEG | https://www.schwany.de/blog/files/Schranner-Helmut.jpg |
+| Trigger.FM PAUL (HD Stream) | `trigger-fm-info.webp` | 512x512 PNG | https://triggerfm.com/icon-512.png |
+| Backlink Broadcast | `backlink-broadcast.webp` | 2474x2500 PNG | https://andonlabs.com/images/logos/openai.png |
+| Energy Pop | `energy-nrj-digital.webp` | 444x519 PNG | https://www.energy.de/themes/nrj_energy/assets/images/logo/ENERGY_Logo_OnDark.svg |
+| DrGnu - X-Mas Rock | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| Superfly HipHop | `superfly-hiphop.webp` | 180x180 PNG (upscaled) | https://superfly.fm/apple-touch-icon.png |
+| Livestream Bibellesung Ukrainisch | `livestream-bibellesung-ukrainisch.webp` | 1912x1912 PNG | https://www.sw-radio.com/favicon.svg |
+| 101FM - Main | `101fm-80s.webp` | 1500x1001 JPEG | https://101fm.de/wp-content/uploads/2023/07/1Q4A5463.jpg |
+| FluxFM - Hard Rock | `fluxfm-chillhop.webp` | 192x192 PNG (upscaled) | https://www.fluxfm.de/assets/favicons/apple-icon.png |
+| kick!fm | `kick-fm.webp` | 600x600 PNG | https://www.kickfm.eu/wp-content/uploads/2021/01/kickfm_logo_600x600.png |
+| Hit Radio FFH aac 48 | `hit-radio-ffh-80er.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e1/e0/29/e1e029e2-99e1-880b-94cf-8f35211403a9/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/1024x1024bb.jpg |
+| 80s80s WGT | `80s80s-wgt.webp` | 1024x768 WEBP | https://images.80s80s.de/files/2024-04/wgt.jpg?crop=1440%2C1080%2C240%2C0&h=&rect=240%2C0%2C1440%2C1080&w=800&width=1024 |
+| Nordseewelle 2 | `nordseewelle-2.webp` | 600x600 JPEG | https://agginfo.quantumcast.cloud/media/nordseewelle/live/600x600_LOGO-Radio-NSW.jpg |
+| Hit Radio FFH - Rock | `hit-radio-ffh-80er.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e1/e0/29/e1e029e2-99e1-880b-94cf-8f35211403a9/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/1024x1024bb.jpg |
+| St. Martini Bremen | `st-martini-bremen.webp` | 256x256 PNG (upscaled) | https://cdn.prod.website-files.com/6682a70ef9b6b647d1245c56/67ecd1b5f9ac585c2b9c4a5c_icon.png |
+| R.SA - 1.000 80er | `r-sa-beatles.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0b/a9/70/0ba97041-2ad9-98f4-a578-b89f2c53062d/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.jpg |
+| ANTENNEBAYERN Hitmix (64 kbps AAC) | `antennebayern-lovesongs-64-kbps-aac.webp` | 1260x1260 JPEG | https://www.antenne.de/media/cache/3/version/5/streamlogo_antenne_aby-v1.jpg/62d86d4f8f5af06a.jpg |
+| Radio BOB! Grunge | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| Radio One | `radio-one.webp` | 512x512 WEBP | https://www.radio-one.at/wp-content/uploads/2020/06/cropped-001-RO-one-and-only.png |
+| Radio BOB! Southern Rock | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| Traumtanz Nacht Fm | `schlagerweihnacht.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| DIE NEUE 107.7 90er-Radio | `die-neue-107-7-rock-pop.webp` | 512x512 PNG | https://upload.dieneue1077.de/production/static/1796906032575/icons/icon_512.ax1w460g800.png |
+| Energy Hit music only | `energy-nrj-digital.webp` | 444x519 PNG | https://www.energy.de/themes/nrj_energy/assets/images/logo/ENERGY_Logo_OnDark.svg |
+| Rockantenne 80-er | `rockantenne-80-er.webp` | 600x600 JPEG | https://www.rockantenne.de/media/cache/3/version/577/streamlogo_70er-rock_ra-v1.jpg/838628ad141bae66.jpg |
+| Schwany 3 Die Echte Volksmusik | `schwany-3-die-echte-volksmusik.webp` | 320x240 WEBP (upscaled) | https://www.schwany.de/images/Hoamatwelle-Logo-320-x-240-px.webp |
+| Radio Gold | `radio-gold.webp` | 512x512 PNG | https://www.radiogold.de/wp-content/uploads/2024/01/radio-gold-favicon.png |
+| RADIO BOB - Queen-Stream | `radio-bob-queen-stream.webp` | 600x600 PNG | https://agginfo.quantumcast.cloud/m/rc/branding/f974334b-eb05-4be8-b146-ccc34a3773b0/bob_queen_600x600.png |
+| Hit Radio FFH - 90er (MP3) | `hit-radio-ffh-80er.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e1/e0/29/e1e029e2-99e1-880b-94cf-8f35211403a9/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/1024x1024bb.jpg |
+| Bayernwelle Suedost | `bayernwelle-suedost.webp` | 512x512 PNG | https://www.bayernwelle.de/storage/thumbs/512x512/r:1738086062/ptu4kkjol56nc.png |
+| Zappa Stream Radio | `zappa-stream-radio.webp` | 2560x2072 JPEG | https://www.norbert.de/wp-content/uploads/2025/10/Selfie-scaled.jpg |
+| InTheMixRadio | `inthemixradio.webp` | 1000x1000 JPEG | https://inthemixradio.de/wp-content/uploads/2024/11/PhilB-Dec2023-BW-WithLogo1000.jpg |
+| Fußball-Bundesliga: Spiel 2 | `1-liga-konferenz-sportschau.webp` | 564x603 PNG | https://www.sportschau.de/resources/assets/image/favicon/favicon.svg |
+| Nrg Lounge | `energy-nrj-digital.webp` | 444x519 PNG | https://www.energy.de/themes/nrj_energy/assets/images/logo/ENERGY_Logo_OnDark.svg |
+| Radiomonster.FM - Rock | `radiomonster-fm-2000s.webp` | 512x512 WEBP | https://www.radiomonster.fm/wp-content/uploads/2024/07/cropped-webradio_radiomonster_logo_transparent.webp |
+| Radio Schlagergarage | `radio-schlagergarage.webp` | 235x235 PNG | https://schlagergarage.webnode.page/favicon.svg |
+| RadioBOB Classic Rock (64 kbps AAC) | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| Europa Radio | `europa-radio.webp` | 1600x900 JPEG | https://www.europapark.de/sites/default/files/logos/EUROPA-RADIO.jpg |
+| Schwany  Souvenir 2 | `schwany7-marchen-kinderradio.webp` | 1447x1929 JPEG | https://www.schwany.de/blog/files/Schranner-Helmut.jpg |
+| Laut.FM Raus | `laut-fm-chillharmonie.webp` | 300x300 PNG | https://lh3.ggpht.com/a4M_Oyz2Jek1bkcRe8I7v3A8clEOoOI8Y-NiYuuICuw0wOHwaZgMUit4rRgC18mGZMo_=w300 |
+| Radio Dunkle Welle | `radio-dunkle-welle.webp` | 512x512 JPEG | https://dunklewelle.eu/wp-content/uploads/2020/11/cropped-favicon.jpg |
+| planet radio (black beats) | `planet-radio-mit-mehr-deutschrap.webp` | 1200x675 WEBP | https://www.planetradio.de/fileadmin/_processed_/9/a/csm_planet_logo_16x9_7cb921ed76.png |
+| ICE RADIO WALDKRAIBURG 1 Mix Spezial | `ice-radio-waldkraiburg-1-mix-spezial.webp` | 1536x1024 PNG | https://www.irwradio.de/assets/images/irw-logo-2026-menu.png |
+| Star FM - Rock Ballads | `star-fm-hardrock.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3f/44/1d/3f441d9c-2b36-8e95-0ac7-6b1ef0487490/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.jpg |
+| CAMPFM ONLINE | `campfm-online.webp` | 1700x1500 PNG | https://hurricane.de/fileadmin/user_upload/Festivals/Sponsoren_neu/2027/1C_WHITE/Footer_Logo_Telekom_2027.svg |
+| Web Radio Germany | `schlagerweihnacht.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| Jazz Ambience | `vocal-jazz.webp` | 192x192 PNG (upscaled) | https://www.fluxfm.de/assets/favicons/android-icon-192x192.png |
+| Radio TEDDY Thüringen | `radio-teddy-livestream.webp` | 554x554 PNG | https://www.radioteddy.de/images/logo.png |
+| 101FM - Charts | `101fm-90s.webp` | 630x630 JPEG | http://is4.mzstatic.com/image/thumb/Purple5/v4/37/65/d4/3765d408-7cb4-477d-9332-4be06cf86310/source/1200x630bb.jpg |
+| Houstime.fm 48kbits | `housetime-fm.webp` | 180x180 PNG (upscaled) | https://www.housetime.fm/media/icons/ht/apple-touch-icon.png |
+| Delta Radio Rock und Heavy Metal | `delta-radio-hard-rock-heavy-metal.webp` | 1024x768 WEBP | https://images.deltaradio.de/files/2020-10/deltaradio.jpg?crop=1276%2C957%2C0%2C73&h=&rect=0%2C73%2C1276%2C957&w=800&width=1024 |
+| World Radio Network North America (WRN) | `world-radio-network-north-america-wrn.webp` | 196x250 PNG (upscaled) | https://www.encompass.tv/wp-content/themes/encompassmarketing/library/images/favicon.png |
+| Laut.FM Classic Rock | `laut-fm-chillharmonie.webp` | 300x300 PNG | https://lh3.ggpht.com/a4M_Oyz2Jek1bkcRe8I7v3A8clEOoOI8Y-NiYuuICuw0wOHwaZgMUit4rRgC18mGZMo_=w300 |
+| Pasatempo Radio | `pasatempo-radio.webp` | 800x800 PNG | https://pasatemporadio.com/wp-content/uploads/2023/12/passatempo-logo-1080x1080-1-e1703074281174.png |
+| radio 3 \| rbb \| MQ | `radio-3-rbb-hq.webp` | 1920x1080 JPEG | https://www.radiodrei.de/content/dam/rbb/rbb/rbb24/2026/2026_10/rbb-reporter/gen-z-protest-brandenburger-tor-berlin.jpg.jpg/img.jpg |
+| Gothiccommunitystation | `schlagerweihnacht.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| Radio FFN - Hits* | `radio-ffn-hits.webp` | 1972x1771 PNG | https://i.ibb.co/h28n6TR/Logo-ffn-Hits.png |
+| MBG Harsewinkel Gottesdienst | `mbg-harsewinkel-gottesdienst.webp` | 512x512 PNG | https://www.mbg-hsw.de/wp-content/uploads/2024/12/cropped-Bethaus_Logo_icon.png |
+| Schlagerliebe Radio | `radio-bob-iron-maden.webp` | 128x128 PNG (upscaled) | https://www.radioplayer.de/apple-touch-icon.png |
+| Radio ffn - Dance Only | `radio-ffn-dance-only.webp` | 1972x1771 PNG | https://player.ffn.de/assets/channels/ffn_Logo_Play_Dance_only_srgb.png |
+| SATzentrale - Das Radio | `satzentrale.webp` | 225x225 PNG | https://www.satzentrale.de/favicon.ico |
+| Ballermann® Radio – Top 30 | `ballermann-radio.webp` | 1000x1000 PNG | https://www.ballermann-radio.de/wp-content/uploads/2026/08/1000x1000-logo.png |
+| UNSER RADIO | `unser-radio.webp` | 512x512 PNG | https://www.unserradio.de/storage/thumbs/512x512/r:1671113505/5446.png |
+| RADIO BOB - Death Metal (aac-64) | `radio-bob-death-metal-aac-64.webp` | 600x600 PNG | https://agginfo.quantumcast.cloud/m/rc/branding/27f4178e-cb99-45ae-b17c-f27d592d78ab/bob_death-metal_600x600.png |
+| German American Radio | `german-american-radio.webp` | 178x116 JPEG (upscaled) | https://www.germanamericanradio.com/uploads/2/5/3/5/25355864/gar-logo_2_orig.jpg |
+| Radio 21 Cuxhaven | `radio-21-aurich.webp` | 6773x6773 PNG | https://www.radio21.de/fileadmin/footer-logos/The_WOLF_Reduktion_RGB_WH.svg |
+| bigFM Worldbeats | `bigfm-worldbeats.webp` | 1024x768 WEBP | https://image.atsw.de/atsw/production/2024-07/bigfm-wb-web-clean-1600x1600.jpg?crop=1600%2C1200%2C0%2C116&h=&rect=0%2C116%2C1600%2C1200&w=800&width=1024 |
+| Feierfreund - Chart Party | `feierfreund-chart-party.webp` | 1024x1024 WEBP | https://images.feierfreund.de/files/2020-04/90s90s_logo_schwarz-auf-gruen_1000x1000.jpg?crop=4167%2C4167%2C0%2C0&rect=0%2C0%2C4167%2C4167&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| Jazzradio Schwqrzenstein | `jazzradio-schwqrzenstein.webp` | 600x600 WEBP | https://fluxmusic.cdn.radiosphere.io/images/7a11e323-8be3-41a9-be0a-70ae3ceeea74_1634204353.webp.90?type=medium&blocking=false |
+| Fußball-Bundesliga: Spiel 3 | `1-liga-konferenz-sportschau.webp` | 564x603 PNG | https://www.sportschau.de/resources/assets/image/favicon/favicon.svg |
+| Radio Ton - News | `radio-ton-ukraine.webp` | 1000x1000 PNG | https://www.radioton.de/storage/thumbs/1000x1000/r:1693564697/95010.png |
+| i love radio - harder music | `i-love-radio-hip-hop-turnup.webp` | 96x96 PNG (upscaled) | https://ilovemusic.de/favicon.png |
+| joern | `joern.webp` | 994x558 JPEG | https://www.br.de/radio/bayern1/bayern-1-logo-2018-100~_v-img__16__9__xl_-d31c35f8186ebeb80b0cd843a7c267a0e0c81647.jpg?version=196da |
+| RadioBOB Singer & Songwriter (64 kbps AAC) | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| Holy Forever Radio | `holy-forever-radio.webp` | 180x180 PNG (upscaled) | https://holyforever-radio.com/apple-touch-icon.png |
+| RadioMonsterFM - Tophits | `radiomonsterfm-tophits.webp` | 300x300 PNG | https://www.radio.de/300/radiomonsterfmtophits.png?version=984bf1a6758f8839c381422165404131277c1556 |
+| Radio Energy Best Hits | `energy-nrj-digital.webp` | 444x519 PNG | https://www.energy.de/themes/nrj_energy/assets/images/logo/ENERGY_Logo_OnDark.svg |
+| FriesenRadio | `friesenradio.webp` | 152x152 PNG (upscaled) | https://www.friesenradio.de/wp-content/uploads/2021/04/apple-icon-152x152-1.png |
+| RadioBOB Mittelalter-Rock (64 kbps AAC) | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| Antenne Saar | `sr2-kulturradio.webp` | 500x281 JPEG (upscaled) | https://www.sr.de/sr/logo_sr_socialmedia_share100~_v-sr__169__500.jpeg |
+| Sound Magic Radio | `sound-magic-radio.webp` | 250x250 WEBP (upscaled) | https://myonlineradio.de/public/uploads/radio_img/sound-magic-radio/play_250_250.webp |
+| Schwany Radio Bläss | `schwany7-marchen-kinderradio.webp` | 1447x1929 JPEG | https://www.schwany.de/blog/files/Schranner-Helmut.jpg |
+| Schow Song Radio Krislesarde | `schow-song-radio-krislesarde.webp` | 640x640 JPEG | https://assets.laut.fm/a975bf6512964d668b9a33ca61eff8b3?t=_640x640 |
+| Radio Marabu | `radio-marabu.webp` | 2000x2000 JPEG | https://radio-marabu.de/wordpress/wp-content/uploads/2022/02/Blau.jpg |
+| Radio Siebenbürgen | `radio-siebenburgen.webp` | 512x512 PNG | https://radio-siebenbuergen.de/wp-content/uploads/2023/03/cropped-logo_1.1.png |
+| RadioBOB Best Of Rock (64 kbps AAC) | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| Fiesta Mania Radio | `fiesta-mania-radio.webp` | 250x250 WEBP (upscaled) | https://myonlineradio.de/public/uploads/radio_img/fiesta-mania-radio/play_250_250.webp |
+| FFH Relax | `ffh-hit-radio-aac-128-kbps.webp` | 256x256 PNG | https://www.ffh.de/favicon.ico |
+| DEEREDRADIO RED ZONE | `deeredradio-red-zone.webp` | 512x512 PNG | https://tsimg.cloud/64380-03776/profile_w512-h512-fnone.png |
+| RadioEins Cottbus | `radioeins-rbb-56-kbit-s.webp` | 192x192 PNG (upscaled) | https://www.radioeins.de/content/dam/rbb/rbb/logos/touch/rad-192.png |
+| Absolut Coffemusic | `absolut-coffemusic.webp` | 2126x2126 WEBP | https://cms.antenne-deutschland.de/api/media/file/AbsolutClassics_Logo_Kreis.webp?v=1794414593831 |
+| Radio Heimatmelodie (64kb) | `radio-heimatmelodie.webp` | 180x180 PNG (upscaled) | https://www.radio-heimatmelodie.de/assets/apple-touch-icon.png?v=3 |
+| Ajar Security | `ajar-security.webp` | 1254x1254 PNG | https://zingu.ai/site/zingu-logo.png |
+| Groundwork Startups | `ajar-security.webp` | 1254x1254 PNG | https://zingu.ai/site/zingu-logo.png |
+| Radio InPulz | `radio-inpulz.webp` | 2609x2609 PNG | https://radioinpulz.de/wp-content/uploads/2024/01/cropped-Logo_Radio_2024_redesign_2610x20610.png |
+| RPR1. Workout | `rpr1-workout.webp` | 1024x768 WEBP | https://image.atsw.de/atsw/production/2026-07/rpr1_dab_1200x1200.jpg?crop=1200%2C900%2C0%2C42&h=&rect=0%2C42%2C1200%2C900&w=800&width=1024 |
+| radioeins m3u | `radioeins-rbb-56-kbit-s.webp` | 192x192 PNG (upscaled) | https://www.radioeins.de/content/dam/rbb/rbb/logos/touch/rad-192.png |
+| Musical Radio | `musical-radio.webp` | 180x180 PNG (upscaled) | https://musicalradio.de/images/seitenelemente/favicon180.png |
+| RADIO BOB! Ska | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| Antenne Niedersachsen Greatest Hits | `antenne-niedersachsen-greatest-hits.webp` | 300x300 WEBP | https://cdn-profiles.tunein.com/s307691/images/logod.jpg |
+| egoFM FLASH (aac) | `egofm-baden-wuerttemberg.webp` | 17128x5707 PNG | https://www.egofm.de/images/site/logo_white.svg |
+| Radio Nachtflug | `radio-nachtflug.webp` | 1070x1036 PNG | https://www.radio-nachtflug.de/images/rnf/logo/radio-nachtflug-logo_one_object_black-background.png |
+| laut.fm - No Stairway | `schlagerweihnacht.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| Club FM | `club-fm.webp` | 1000x1000 PNG | https://www.clubfm.de/storage/thumbs/1000x1000/r:1702213123/3g44xmm5mvka0.png |
+| Hit Radio FFH - 90er (AAC+) | `hit-radio-ffh-80er.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e1/e0/29/e1e029e2-99e1-880b-94cf-8f35211403a9/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/1024x1024bb.jpg |
+| RadioBOB Alternative Rock (64 kbps AAC) | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| Game FM - Rap | `game-fm-rap.webp` | 640x640 PNG | https://assets.laut.fm/9570eeeefb4d6f422e94abbe9956a84d |
+| Energy NRJ Deutschrap | `energy-nrj-digital.webp` | 444x519 PNG | https://www.energy.de/themes/nrj_energy/assets/images/logo/ENERGY_Logo_OnDark.svg |
+| Monacensis | `monacensis.webp` | 192x192 PNG (upscaled) | https://nicsell.com/assets/img/favicons/android-chrome-192x192.png |
+| Kibo.FM | `kibo-fm.webp` | 192x192 PNG (upscaled) | https://kibo.fm/assets/img/icons/android-icon-192x192.png |
+| Radio Ton - Heilbronn Ludwigsburg | `radio-ton-ukraine.webp` | 1000x1000 PNG | https://www.radioton.de/storage/thumbs/1000x1000/r:1693564697/95010.png |
+| Schwany 6 Mundart | `schwany7-marchen-kinderradio.webp` | 1447x1929 JPEG | https://www.schwany.de/blog/files/Schranner-Helmut.jpg |
+| RADIO BOB! BOBs Southern Rock | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| Radio TEDDY NRW | `radio-teddy-livestream.webp` | 554x554 PNG | https://www.radioteddy.de/images/logo.png |
+| Mashup Radio | `i-love-radio-hip-hop-turnup.webp` | 96x96 PNG (upscaled) | https://ilovemusic.de/favicon.png |
+| ANTENNEBAYERN Radio Fresh (64 kbps AAC) | `antennebayern-lovesongs-64-kbps-aac.webp` | 1260x1260 JPEG | https://www.antenne.de/media/cache/3/version/5/streamlogo_antenne_aby-v1.jpg/62d86d4f8f5af06a.jpg |
+| Radio Charivari Regensburg | `95-5-charivari-lounge.webp` | 800x800 PNG | https://www.charivari.de/wp-content/uploads/2025/01/logo-955-charivari-800x800-1.png |
+| RadioBOB Kuschelrock (64 kbps AAC) | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| FluxFM Hamburg | `fluxfm-chillhop.webp` | 192x192 PNG (upscaled) | https://www.fluxfm.de/assets/favicons/apple-icon.png |
+| Radio Leipzig Freitagnacht | `radio-leipzig-freitagnacht.webp` | 180x180 PNG | https://assets.bcs-systems.de/img/favicons/radio-leipzig-favicon.svg |
+| XJAZZ! - Electronic Improvisation | `xjazz-electronic-improvisation.webp` | 600x600 PNG | https://cdn.radiosphere.io/images/bacd5d49-1249-4b82-8549-a5bb743c06ec?type=medium |
+| XJAZZ! - Voices | `xjazz-voices.webp` | 600x600 WEBP | https://cdn.radiosphere.io/images/3479b4ac-aa10-4e92-897a-18b67072798e_1651063407.webp.90?type=medium |
+| Slonskyradio | `slonskyradio.webp` | 512x512 PNG | https://slonskyradio.eu/wp-content/uploads/2023/11/cropped-slonskyradio-favicon.png |
+| i love radio - top 100 charts | `i-love-radio-hip-hop-turnup.webp` | 96x96 PNG (upscaled) | https://ilovemusic.de/favicon.png |
+| BreathFM Mainstream | `breathfm-mainstream.webp` | 671x671 WEBP | https://breathfm.de/_next/image?url=%2Fbreathfm-logo-transparent.webp&w=640&q=75 |
+| Laut.fm - After Hours | `schlagerweihnacht.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| Peli One - Urban Music Radio | `peli-one-urban-music-radio.webp` | 512x512 PNG | https://pelioneradio.de/wp-content/uploads/2021/03/PELI-ONE-Logo-2025-Farbe-ohne-Domain-512-x-512-72dpi-ok.png |
+| Fußball-Bundesliga: Spiel 8 | `1-liga-konferenz-sportschau.webp` | 564x603 PNG | https://www.sportschau.de/resources/assets/image/favicon/favicon.svg |
+| Fußball-Bundesliga: Spiel 4 | `1-liga-konferenz-sportschau.webp` | 564x603 PNG | https://www.sportschau.de/resources/assets/image/favicon/favicon.svg |
+| WunschRadio FM | `musical-radio.webp` | 180x180 PNG (upscaled) | https://wunschradio.de/images/seitenelemente/favicon180.png |
+| RadioBOB 90er Rock (64 kbps AAC) | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| Berliner Rundfunk - Rick De Lisle | `berliner-rundfunk.webp` | 1024x768 WEBP | https://images.berliner-rundfunk.de/files/2024-03/spree-river-with-rathausbrucke-in-berlin-2023-11-27-05-21-53-utc.jpg?crop=2667%2C2000%2Ccenter%2Cmiddle&h=&rect=center%2Cmiddle%2C2667%2C2000&w=800&width=1024 |
+| RadioBOB Deutsch Rock (64 kbps AAC) | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| Radio Segenswelle Russisch | `livestream-bibellesung-ukrainisch.webp` | 1912x1912 PNG | https://www.sw-radio.com/favicon.svg |
+| Breakz.FM | `breakz-fm-by-rautemusik-rm-fm.webp` | 512x512 PNG | https://breakz.fm/assets/logo.png |
+| energy 93 | `energy-93.webp` | 512x512 PNG | https://s0.wp.com/i/webclip.png |
+| Hit Radio FFH - Lounge | `hit-radio-ffh-80er.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e1/e0/29/e1e029e2-99e1-880b-94cf-8f35211403a9/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/1024x1024bb.jpg |
+| Radio Ohrwurm | `radio-ohrwurm.webp` | 1200x430 PNG | https://www.radioohrwurm.de/images/style/titan_edit_v2_16/header.png |
+| laut.fm - Country FM24 | `laut-fm-country-fm24.webp` | 190x190 PNG (upscaled) | https://country-fm24.com/images/logo_country_fm24_200x200.png |
+| MBGW Live-Stream | `mbgw-live-stream.webp` | 1920x203 WEBP (upscaled) | https://le-cdn.website-editor.net/s/b97499afc705441aa1e3297dd9366eb4/dms3rep/multi/opt/mbgw-logo-1920w.webp?Expires=1799618788&Signature=MV3zgaquC840zwoFhjIRBmbNhZe5RdFco0xuuHvaW2kS9PGsh37X~xysPEa-L2xLYFsNtF1U8XbfolGQD6oyRpt8kOBKJ15Do-bZyyMIjcpbQ9SVOXwjz0Z-LTe3RgsaPnuN7b8v542SBnfMxctng8b40sNjXQBnCyaDCyWQx1nOxQ8WLjrbpS0kdSte8NUiHfBVypqXNECwbz0yZtKJdaDO0G8CXkrzN9saerB2gZlaJalU2t4G48F9OnKlpqt7O9-5FK1eGQQnCh2pT4DHPcBocQGXR8Sl1Qo6pOLGsTRnoV6Q5XqSCdCTsvF2wheZQE1rUz5xp0IfnWkngz4mSw__&Key-Pair-Id=K2NXBXLF010TJW |
+| Livestream Bibellesung Spanisch | `livestream-bibellesung-ukrainisch.webp` | 1912x1912 PNG | https://www.sw-radio.com/favicon.svg |
+| LernRadio | `lernradio.webp` | 100x100 PNG | https://lernradio.de/site-logo.svg |
+| STAR FM Blues Rock | `star-fm-hardrock.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3f/44/1d/3f441d9c-2b36-8e95-0ac7-6b1ef0487490/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.jpg |
+| Digital X Radio | `digital-x-radio.webp` | 512x512 PNG | https://digitalxradio.de/wp-content/uploads/2020/10/cropped-apple-icon-180x180-1.png |
+| RadioAktuell | `radioaktuell.webp` | 512x512 PNG | https://www.radioaktuell.de/wp-content/uploads/2025/10/cropped-Favicon_radioAKTUELL_neu2025.png |
+| lounge plus | `lounge-plus.webp` | 512x512 PNG | https://www.loungeplus.de/favicon.svg |
+| CampusFM | `campusfm.webp` | 3252x871 PNG | https://www.campusfm.info/_nuxt/CFM-logo-upper.BNO0f0no.png |
+| Accept | `michael-jackson.webp` | 379x379 PNG | https://pcradio.app/favicon.svg |
+| FluxFM - Hot R’n’B | `fluxfm-chillhop.webp` | 192x192 PNG (upscaled) | https://www.fluxfm.de/assets/favicons/apple-icon.png |
+| AtlantisFM | `atlantis-fm.webp` | 935x414 PNG | https://atlantisfmlanzarote.com/wp-content/uploads/logo-2024.svg |
+| Wunderwelle | `schlagerweihnacht.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| ILoveMashup | `i-love-radio-hip-hop-turnup.webp` | 96x96 PNG (upscaled) | https://ilovemusic.de/favicon.png |
+| Radio DarkFire | `radio-darkfire.webp` | 909x812 PNG | https://radio-darkfire.com/wp-content/uploads/2021/02/Logo-GLUTSUCHT-im-Quadraht.png |
+| RadioMV Deutsch | `radiomv-deutsch.webp` | 192x192 WEBP (upscaled) | https://de.radiomv.com/wp-content/uploads/2023/02/android-chrome-192x192-1.png |
+| Ohrfunk.de | `ohrfunk-de.webp` | 528x189 PNG (upscaled) | https://ohrfunk.de/wp-content/uploads/2017/08/ohrfunk-logo.png |
+| Hrvatski Radio Frankfurt | `hrvatski-radio-frankfurt.webp` | 180x180 PNG (upscaled) | https://hrvatskiradiofrankfurt.app/apple-touch-icon.png |
+| radio B2 - STAR*SAT RADIO | `radio-b2-star-sat-radio.webp` | 512x512 JPEG | https://www.starsat.de/wp-content/uploads/2024/01/Favicon.jpg |
+| WDR COSMO - Italia | `wdr-cosmo-italia.webp` | 1536x1152 JPEG | https://www1.wdr.de/mediathek/audio/sendereihen-bilder/soulfood-channel-100~_v-HintergrundL.jpg |
+| I love my party | `i-love-radio-hip-hop-turnup.webp` | 96x96 PNG (upscaled) | https://ilovemusic.de/favicon.png |
+| Radiofloh | `radiofloh.webp` | 640x640 PNG | https://assets.laut.fm/a9bbb966f16584a0222c2ebd70217d6f?t=_640x640 |
+| Radio ThomCarst - Live | `radio-thomcarst-live.webp` | 1024x1024 JPEG | https://schurakin.tail5693f8.ts.net/logo.jpg |
+| Power Radio | `power-radio.webp` | 1200x630 PNG | https://www.power-radio.de/static/core/brand/share-card.3df405a3fe4e.png |
+| FluxFM Listen To Berlin \| 320k AAC | `vocal-jazz.webp` | 192x192 PNG (upscaled) | https://www.fluxfm.de/assets/favicons/android-icon-192x192.png |
+| hoerspielprojekt.de | `hortalk-horspiel-radio.webp` | 512x512 PNG | https://www.hoerspielprojekt.de/wp-content/uploads/2018/12/cropped-headphone.png |
+| FFH iTunes Top 40. AAC 128 kbps | `ffh-hit-radio-aac-128-kbps.webp` | 256x256 PNG | https://www.ffh.de/favicon.ico |
+| Sound Arena | `schlagerweihnacht.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| Radio Teddy - TEDDY Cool | `radio-teddy-livestream.webp` | 554x554 PNG | https://www.radioteddy.de/images/logo.png |
+| DrGnu - Soft Rock | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| Radio Ton - Kuschel Songs | `radio-ton-ukraine.webp` | 1000x1000 PNG | https://www.radioton.de/storage/thumbs/1000x1000/r:1693564697/95010.png |
+| Shl | `shl.webp` | 192x192 PNG (upscaled) | http://www.apostolat-of-the-two-hearts-of-love-of-jesus-and-mary.com/apple-touch-icon.png |
+| Soundmix Radio | `schlagerweihnacht.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| MDR Sputnik Soundcheck | `mdr-kultur-low.webp` | 256x256 PNG | https://www.mdr.de/resources/assets/resources/images/favicon/favicon.svg |
+| radio santec | `radio-santec.webp` | 512x512 PNG | https://radio-santec.com/wp-content/uploads/2024/01/cropped-RadioSantecLogo_512.png |
+| ROCK ANTENNE Young Stars | `rock-antenne-heavy-metal.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/81/24/d381242e-12fa-4c1b-d06a-85084fad04ea/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.jpg |
+| kibeats | `kibeats.webp` | 192x192 PNG (upscaled) | https://kibeats.com/favicon/icon-192x192.png |
+| Radio 7 Dance Party | `radio-7-dance-party.webp` | 1024x768 WEBP | https://images.radio7.de/files/media/image/file/radio7_0.jpg?crop=1440%2C1080%2Ccenter%2Cmiddle&h=&rect=center%2Cmiddle%2C1440%2C1080&w=800&width=1024 |
+| Kristina Beck-Short | `mdr-klassik-aac.webp` | 1920x1080 WEBP | https://images.mdr.de/image/2ea3da51-9ca1-4150-92da-8c45f31ce58f/AAABnSMevZA/AAABnSSvrFg/16x9-big/mdr-klassik-programm-mikro-100.webp?width=1920 |
+| RadioMV Deutsch Neues Testament | `radiomv-deutsch.webp` | 192x192 WEBP (upscaled) | https://de.radiomv.com/wp-content/uploads/2023/02/android-chrome-192x192-1.png |
+| Radio Segenswelle Deutsch | `livestream-bibellesung-ukrainisch.webp` | 1912x1912 PNG | https://www.sw-radio.com/favicon.svg |
+| Southern Rock Radio | `dengeqamishlo.webp` | 194x194 PNG (upscaled) | https://cdn.onlineradiobox.com/img/favicon-194x194.png |
+| Superfly Beach | `superfly-hiphop.webp` | 180x180 PNG (upscaled) | https://superfly.fm/apple-touch-icon.png |
+| ANTENNEBAYERN Schlagersahne (64 kbps AAC) | `antennebayern-lovesongs-64-kbps-aac.webp` | 1260x1260 JPEG | https://www.antenne.de/media/cache/3/version/5/streamlogo_antenne_aby-v1.jpg/62d86d4f8f5af06a.jpg |
+| Radio BON national | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| Antenne Peine | `antenne-peine.webp` | 200x200 PNG (upscaled) | https://community.antenne-peine.de/images/style-2/pageLogoMobile-e129a00f.png |
+| FFH Happy Hits | `ffh-hit-radio-aac-128-kbps.webp` | 256x256 PNG | https://www.ffh.de/favicon.ico |
+| Radio FFN - Peppermint | `radio-ffn-bollerwagen.webp` | 223x200 WEBP (upscaled) | https://www.ffn.de/fileadmin/_processed_/b/7/csm_Logo_ffn_34299fe991.webp |
+| Roger Radio | `roger-radio.webp` | 313x314 PNG | https://theholyroger.com/uploads/site_favicon.png |
+| RADIO BOB - Rock am Ring | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| /opus | `solidcast-flac.webp` | 512x512 PNG | https://stream.solid-software.net/icon.svg |
+| Trigger.FM PONY (HD Stream) | `trigger-fm-info.webp` | 512x512 PNG | https://triggerfm.com/icon-512.png |
+| Starclub-Radio | `starclub-radio.webp` | 250x250 JPEG (upscaled) | https://starclub-radio.de/images/picture04.jpg |
+| RadioMV Deutsch Altes Testament | `radiomv-deutsch.webp` | 192x192 WEBP (upscaled) | https://de.radiomv.com/wp-content/uploads/2023/02/android-chrome-192x192-1.png |
+| RadioBOB! Folk Rock | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| Radio Preston Air | `radio-preston-air.webp` | 1500x1500 WEBP | https://le-cdn.website-editor.net/s/bca8c380b0b64b17950b656053446f48/dms3rep/multi/opt/rpa-logo-sticker-1500x1500-dark-1920w.png?Expires=1799363561&Signature=XRupXuFrW11hlpACGVcpwZN~MxJkV4fHL1-HKpWdLsSCJ3asdqJMCvxqFqgdAGTGYEFcJ-EXZkVHnRdcoBrJTLi8E3cfWUslhDJUy7wawgGEdWGM9rxA~VmT-YqVduKn8eSOIc4d3mDdcCFONrYw45ozTd3fbJxtpwHJzBA58qY9Vd30IqUv6LfYgaXcMhPkD9C3ezFjvTx5e7oBJ4JS5nquT35rnJBs2DIJiLqrerwOJuz2uKbnQI1M-KRyEH9dpu-X9ipI~2pPlANj2YLDCS3Gg4bIhBhwcYcxPBhTza3pESjPDKgGgtkEIrwibkh6FGFRdTEnuDOqrstQTx9K3Q__&Key-Pair-Id=K2NXBXLF010TJW |
+| i love radio - puentez live | `i-love-radio-hip-hop-turnup.webp` | 96x96 PNG (upscaled) | https://ilovemusic.de/favicon.png |
+| Radio Team 2000 | `radio-team-2000.webp` | 778x624 JPEG | https://www.villaurbana.net/team/wp-content/uploads/2016/07/team-2000-stream-ok.jpg |
+| Radio Gong München 96,3 | `radio-gong-96-3-munchen-live.webp` | 192x192 PNG (upscaled) | https://www.radiogong.de/x-beliebige/favicons/android-chrome-192x192.png |
+| Alsterradio | `alsterradio.webp` | 800x450 PNG | https://www.alsterradio.de/images/alsterradio_Logo_RGB_450x800px_freigestellt.png |
+| Rockland Radio - MA/LU \| aac-64 | `rockland-radio-kaiserslautern.webp` | 595x596 PNG | https://www.rockland.de/fileadmin/footer-logos/DSN.svg |
+| TheRadio.CC [Ogg Vorbis] | `theradio-cc-ogg-vorbis.webp` | 319x110 PNG (upscaled) | https://theradio.cc/wp-content/uploads/2014/01/copy-copy-logowhite.png |
+| DIGGA.FM | `digga-fm.webp` | 176x176 PNG (upscaled) | https://fility.com/wp-content/uploads/2020/05/fility-logo-a2.png |
+| egoFM CHILLOUT (aac) | `egofm-baden-wuerttemberg.webp` | 17128x5707 PNG | https://www.egofm.de/images/site/logo_white.svg |
+| Rockantenne Melodic Rock | `rockantenne-80-er.webp` | 600x600 JPEG | https://www.rockantenne.de/media/cache/3/version/577/streamlogo_70er-rock_ra-v1.jpg/838628ad141bae66.jpg |
+| Jugendradio von laut.fm -om | `jugendradio-von-laut-fm-om.webp` | 600x600 PNG | https://assets.laut.fm/8e3188df1bb61b24c249a450b928ce77?t=_640x640 |
+| Jamz69 | `jamz69.webp` | 720x166 JPEG (upscaled) | http://www.burningrockers.com/images/LOGO_TOP.jpg |
+| Livestream EBG Wiesbaden | `livestream-ebg-wiesbaden.webp` | 1877x1877 PNG | https://bethaus.de/wp-content/uploads/2020/07/Bethaus-Logo_variation.png |
+| Trigger.FM PAUL (SD Stream) | `trigger-fm-info.webp` | 512x512 PNG | https://triggerfm.com/icon-512.png |
+| Laut.FM Jukebox | `laut-fm-chillharmonie.webp` | 300x300 PNG | https://lh3.ggpht.com/a4M_Oyz2Jek1bkcRe8I7v3A8clEOoOI8Y-NiYuuICuw0wOHwaZgMUit4rRgC18mGZMo_=w300 |
+| Trigger.FM PAUL (Mobile Stream) | `trigger-fm-info.webp` | 512x512 PNG | https://triggerfm.com/icon-512.png |
+| Crazy Poisons Radio | `crazy-poisons-radio.webp` | 200x200 GIF (upscaled) | https://www.crazypoisonsradio.biz/w_p_grafikkatalog/Grafik/Teamsitz/Logos_HP/lighthouse-200.gif |
+| Tonella FM | `tonella-fm.webp` | 512x512 PNG | https://tonellafm.de/icon-512.png?v=20261206 |
+| LoungePlus | `lounge-plus.webp` | 512x512 PNG | https://www.loungeplus.de/favicon.svg |
+| Schwany  Souvenir 1 | `schwany7-marchen-kinderradio.webp` | 1447x1929 JPEG | https://www.schwany.de/blog/files/Schranner-Helmut.jpg |
+| Radio Hybrid | `radio-hybrid.webp` | 1254x1254 PNG | https://www.radio-hybrid.de/assets/portraits/persano/PERSANO_Masterlogo_International_Management.png |
+| 320.fm | `320-fm.webp` | 360x360 PNG | https://320.fm/radio-update/website/assets/320fm-favicon.svg |
+| Dark Work Radio | `dark-work-radio.webp` | 600x328 PNG | https://assets.laut.fm/379e774b6004339817a7ff282435d155?t=_120x120 |
+| die-neue-zeit | `die-neue-zeit.webp` | 96x96 PNG (upscaled) | https://www.die-neue-zeit.tv/theme/images/favicon.png |
+| technobeat | `schlagerweihnacht.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| Radio Ton - Baden-Württemberg | `radio-ton-ukraine.webp` | 1000x1000 PNG | https://www.radioton.de/storage/thumbs/1000x1000/r:1693564697/95010.png |
+| herrmerktradio | `herrmerktradio.webp` | 200x200 JPEG (upscaled) | https://secure.gravatar.com/blavatar/e6e5a92e7f86f35a22297b7ae9453419?s=200&ts=1552760367 |
+| Deutschrap-Deluxe von laut.fm | `schlagerweihnacht.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| Naturmacher Radio | `naturmacher-radio.webp` | 1024x1024 PNG | https://workloom.de/media/radio/logo1024.png |
+| Laut.fm \| Elektroradio | `laut-fm-elektroradio.webp` | 120x120 PNG (upscaled) | https://assets.laut.fm/e837bb137d5e31a048d55632f3f84394?t=_120x120 |
+| ROCK ANTENNE NRW | `rock-antenne-heavy-metal.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/81/24/d381242e-12fa-4c1b-d06a-85084fad04ea/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.jpg |
+| Fußball-Bundesliga 2: Spiel 6 | `1-liga-konferenz-sportschau.webp` | 564x603 PNG | https://www.sportschau.de/resources/assets/image/favicon/favicon.svg |
+| MDR Sputnik Club (AAC) | `mdr-kultur-low.webp` | 256x256 PNG | https://www.mdr.de/resources/assets/resources/images/favicon/favicon.svg |
+| REYFM - #chillout | `reyfm-lofi.webp` | 512x512 PNG | https://rey.fm/icons/icon-512.png |
+| Star FM - 80s Rock | `star-fm-hardrock.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3f/44/1d/3f441d9c-2b36-8e95-0ac7-6b1ef0487490/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.jpg |
+| Ich hasse Sport - Barbaradio - 64 kbps aac | `ich-hasse-sport-barbaradio-64-kbps-aac.webp` | 1024x768 WEBP | https://images.barbaradio.de/files/2023-01/BBR_Radiounterseiten_IchHasseSport.png?crop=1440%2C1080%2C260%2C0&h=&rect=260%2C0%2C1440%2C1080&w=800&width=1024 |
+| BHeins 95.3 FM | `bheins-95-3-fm.webp` | 1465x1500 PNG | https://bheins.de/wp-content/uploads/2022/12/pirschheide_medienpartner_logo.png |
+| Radio Horeb | `radio-horeb-32-kbps.webp` | 180x180 PNG (upscaled) | https://www.horeb.org/apple-touch-icon.png |
+| The Rocking Dutchman | `schlagerweihnacht.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| Rockland Radio - MA/LU \| mp3-128 | `rockland-radio-kaiserslautern.webp` | 595x596 PNG | https://www.rockland.de/fileadmin/footer-logos/DSN.svg |
+| ICE RADIO WALDKRAIBURG 2 +++  Bahnbrechende Schlager aus 60 Jahren +++ Deutschsprachig und Mundart Hits aus Deutschland - Österreich - Schweiz | `ice-radio-waldkraiburg-1-mix-spezial.webp` | 1536x1024 PNG | https://www.irwradio.de/assets/images/irw-logo-2026-menu.png |
+| STAR*SAT Radio | `radio-b2-star-sat-radio.webp` | 512x512 JPEG | https://www.starsat.de/wp-content/uploads/2024/01/Favicon.jpg |
+| Tom Sounds | `schlagerweihnacht.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| Radio70 | `radio70.webp` | 1024x455 JPEG | https://radio70.de/rock.jpg |
+| Top20Radio | `top20-radio.webp` | 225x225 JPEG (upscaled) | https://top20radio.tv/wp-content/uploads/chart-logo1.jpg |
+| Fußball-Bundesliga: Spiel 6 | `1-liga-konferenz-sportschau.webp` | 564x603 PNG | https://www.sportschau.de/resources/assets/image/favicon/favicon.svg |
+| RADIO LOHRO | `radio-lohro.webp` | 741x642 PNG | https://www.lohro.de/wp-content/uploads/2020/06/lohro_logo-2020_orange_black.svg |
+| Radio Lausitz - 80er Kulthits | `radio-leipzig-freitagnacht.webp` | 180x180 PNG | https://assets.bcs-systems.de/img/favicons/radio-lausitz-favicon.svg |
+| Doualaradio | `schlagerweihnacht.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| TheRadio.CC [MP3] | `theradio-cc-ogg-vorbis.webp` | 319x110 PNG (upscaled) | https://theradio.cc/wp-content/uploads/2014/01/copy-copy-logowhite.png |
+| Deep Pressure Music | `deep-pressure-music.webp` | 200x100 PNG (upscaled) | http://deeppressuremusic.com/wp-content/uploads/dpm_logo.png |
+| Trucksim | `schlagerweihnacht.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| Radio Regenbogen Modern Rock | `radio-regenbogen.webp` | 1024x768 WEBP | https://image.atsw.de/atsw/production/2022-04/jonathan-velasquez-c1ZN57GfDB0-unsplash.jpeg?crop=3769%2C2827%2Ccenter%2Cmiddle&h=&rect=center%2Cmiddle%2C3769%2C2827&w=800&width=1024 |
+| planet more music radio | `planet-more-music-radio.webp` | 600x600 WEBP | https://www.planetradio.de/fileadmin/fm-dam/planetradio.de/pages/musik/webradios/cover_2026/planet_simulcast/planet_600x600.jpg |
+| DrGnu - Deutsch Rock | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| Fußball-Bundesliga: Spiel 7 | `1-liga-konferenz-sportschau.webp` | 564x603 PNG | https://www.sportschau.de/resources/assets/image/favicon/favicon.svg |
+| Laut.fm Sothits Radio | `laut-fm-sothits-radio.webp` | 1280x720 JPEG | https://assets.laut.fm/a65d1f60aba2f3527f0248c8af6c82b1?t=_120x120 |
+| LAUT.FM Bremen City Nights | `schlagerweihnacht.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| Radio Ton - Schwabisch Hall Hohenlohe | `radio-ton-ukraine.webp` | 1000x1000 PNG | https://www.radioton.de/storage/thumbs/1000x1000/r:1693564697/95010.png |
+| Radio Wellenrausch | `radio-wellenrausch.webp` | 512x512 PNG | https://radiowellenrausch.de/wp-content/uploads/2026/01/cropped-Gruppe-3134-1.png |
+| ROCKANTENNE Munich City Nights (64 kbps AAC) | `rockantenne-lagerfeuer-rock.webp` | 600x600 JPEG | https://www.rockantenne.de/media/cache/3/version/172254/80er90er-oldie-logo-digital-quadrat-ohne-outline-2000x2000-v1.png/c957ea785e29792f.jpg |
+| Kuschelrock | `kuschelrock.webp` | 1500x1500 WEBP | https://softrock.ch/assets/media/softrock/upload-favicon-e0191d278f5ffa3a2dd3.webp |
+| SW-Radio Plautdietsch | `livestream-bibellesung-ukrainisch.webp` | 1912x1912 PNG | https://www.sw-radio.com/favicon.svg |
+| Predigtkonverenz SW-Radio vom 30.05-02-06-2018 | `livestream-bibellesung-ukrainisch.webp` | 1912x1912 PNG | https://www.sw-radio.com/favicon.svg |
+| Rádió Bözsike Hamburg | `radio-bozsike-hamburg.webp` | 512x512 PNG | https://dabplus.live/logo/e8ba378c4e724bfdb1b35f8d209d0913.png |
+| Brexit - Laut.FM | `brexit-laut-fm.webp` | 2979x2988 JPEG | https://upload.wikimedia.org/wikipedia/commons/d/d4/BREXIT.jpg |
+| MDR Klassik (low) | `mdr-klassik-aac.webp` | 1920x1080 WEBP | https://images.mdr.de/image/2ea3da51-9ca1-4150-92da-8c45f31ce58f/AAABnSMevZA/AAABnSSvrFg/16x9-big/mdr-klassik-programm-mikro-100.webp?width=1920 |
+| Feierfreund - 100% Eskalation | `feierfreund-100-eskalation.webp` | 1024x768 WEBP | https://images.feierfreund.de/files/2020-05/ff_eskalation_1920x1080.png?crop=1440%2C1080%2C236%2C0&h=&rect=236%2C0%2C1440%2C1080&w=800&width=1024 |
+| 90s90s - Radio DAB national Simulcast | `90s90s-radio-dab-national-simulcast.webp` | 1024x768 WEBP | https://images.90s90s.de/files/2025-08/90s90s_90s90s-dab_16x9_2x.png?crop=2880%2C2160%2Ccenter%2Cmiddle&h=&rect=center%2Cmiddle%2C2880%2C2160&w=800&width=1024 |
+| Fußfball-Bundesliga 2: Spiel 2 | `1-liga-konferenz-sportschau.webp` | 564x603 PNG | https://www.sportschau.de/resources/assets/image/favicon/favicon.svg |
+| MDR Sputnik Rock (AAC) | `mdr-kultur-low.webp` | 256x256 PNG | https://www.mdr.de/resources/assets/resources/images/favicon/favicon.svg |
+| Radio No Rest | `radio-no-rest.webp` | 1254x1254 PNG | https://www.no-rest.de/wp-content/themes/twentyfourteen/assets/portal/m4ylogo3.png |
+| i love radio - greatest hits | `i-love-radio-hip-hop-turnup.webp` | 96x96 PNG (upscaled) | https://ilovemusic.de/favicon.png |
+| radioGAGA - AI Radio | `radiogaga-ai-radio.webp` | 192x192 PNG (upscaled) | https://radiogaga.ai/favicon-192.png |
+| Hit Radio FFH - Soundtrack | `hit-radio-ffh-80er.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e1/e0/29/e1e029e2-99e1-880b-94cf-8f35211403a9/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/1024x1024bb.jpg |
+| Radio Heimatmelodie (24kb) | `radio-heimatmelodie.webp` | 180x180 PNG (upscaled) | https://www.radio-heimatmelodie.de/assets/apple-touch-icon.png?v=3 |
+| RDD Radio | `rdd-radio.webp` | 151x151 JPEG (upscaled) | https://powerplantradio.org/rddradio/m/images/logo.jpg |
+| PRIDE1 | `pride1.webp` | 160x160 PNG (upscaled) | https://pride1.de/images/joomlart/logos/pride1-logo-2023.png |
+| SW-Radio Deutsch (32kbps) | `livestream-bibellesung-ukrainisch.webp` | 1912x1912 PNG | https://www.sw-radio.com/favicon.svg |
+| Yorkmaster Jazzmixx | `schlagerweihnacht.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| FluxFM - JägerMusic Radio | `fluxfm-chillhop.webp` | 192x192 PNG (upscaled) | https://www.fluxfm.de/assets/favicons/apple-icon.png |
+| REYFM - #Hits2K | `reyfm-lofi.webp` | 512x512 PNG | https://rey.fm/icons/icon-512.png |
+| HIT RADIO FFH Mittelhessen | `hit-radio-ffh-80er.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e1/e0/29/e1e029e2-99e1-880b-94cf-8f35211403a9/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/1024x1024bb.jpg |
+| ILOVEDANCE HISTORY \| Dancefloor Anthems & All-time-Classics | `ilovedance-history-dancefloor-anthems-all-time-classic.webp` | 440x440 JPEG | https://ilovemusic.de/fileadmin/user_upload/ilm2025_ilovedancehistory1_440x440.jpg |
+| EDM Radio | `schlagerweihnacht.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| Radio BOB! 70er Rock | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| MDR Sputnik (low) | `mdr-sputnik-einfach-die-beste-musik-deine.webp` | 1920x1080 WEBP | https://images.mdr.de/image/55bd42e8-d7b7-4716-b7ba-1640ca5229f3/AAABnSIDigg/AAABnSSvrFg/16x9-big/sputnik-logo-tuerkis-100.webp?width=1920 |
+| Radio Dinkelwelle 2 | `radio-dinkelwelle-2.webp` | 512x512 PNG | https://dinkelwelle.de/wp-content/uploads/2016/05/cropped-dinkel_radio.png |
+| Livestream Bibellesung Russisch | `livestream-bibellesung-ukrainisch.webp` | 1912x1912 PNG | https://www.sw-radio.com/favicon.svg |
+| EWTN Europe | `ewtn-europe.webp` | 474x474 JPEG | https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse3.mm.bing.net%2Fth%3Fid%3DOIP.iAiuluqG4llFa0G1ADO_rAHaHa%26pid%3DApi&f=1&ipt=525d5f4566963067b34ae57819dafd6a41aadf08505bb04683f52ceb5d2368ae&ipo=images |
+| Miuzeknonstop Radio | `miuzeknonstop-radio.webp` | 512x512 JPEG | https://miuzek.ddns.net/wp-content/uploads/2025/01/cropped-miuzek.jpg |
+| Zoo-Fm | `schlagerweihnacht.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| Sunshine Live (aac 64 kbps) | `sunshine-live-vocal-trance.webp` | 1024x768 WEBP | https://images.sunshine-live.de/files/2022-01/ssl-fallback-webseite.png?crop=1440%2C1080%2C223%2C0&h=&rect=223%2C0%2C1440%2C1080&w=800&width=1024 |
+| ROCKANTENNE Young Stars (64 kbps AAC) | `rockantenne-lagerfeuer-rock.webp` | 600x600 JPEG | https://www.rockantenne.de/media/cache/3/version/172254/80er90er-oldie-logo-digital-quadrat-ohne-outline-2000x2000-v1.png/c957ea785e29792f.jpg |
+| RADIO BOB! The BossHoss Rockshow | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| antenne 1 Soft & Lazy | `antenne-1.webp` | 1024x1024 PNG | https://www.antenne1.de/images/logo.png |
+| RADIO BOB! Fury in the Slaughterhouse | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| TrendFM Den Haag | `trendfm-den-haag.webp` | 512x512 WEBP | https://trendfm.nu/wp-content/uploads/2026/05/tfmFAVICONzwart-mei26.png |
+| The Rock! Radio Helgoland | `the-rock-radio-helgoland.webp` | 594x1049 PNG | https://radiohelgoland.de/img/logo-anna.png |
+| RADIO BOB! KISS | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| Sunray FM | `sunray-fm.webp` | 512x512 JPEG | https://sunray-fm.de/wp-content/uploads/2024/03/cropped-105281365_3267587656625649_1341961589056147472_n.jpg |
+| Antenne Bayern Halli Galli Gaudi | `antenne-bayern-halli-galli-gaudi.webp` | 2000x2000 JPEG | https://www.antenne.de//media/cache/3/version/7365/streamlogo_halligalligaudi_aby-v1.jpg/92681ca2a920f15a.jpg |
+| RPR1. Chillout zone | `rpr1-workout.webp` | 1024x768 WEBP | https://image.atsw.de/atsw/production/2026-07/rpr1_dab_1200x1200.jpg?crop=1200%2C900%2C0%2C42&h=&rect=0%2C42%2C1200%2C900&w=800&width=1024 |
+| MDR Sputnik Roboton (low) | `mdr-kultur-low.webp` | 256x256 PNG | https://www.mdr.de/resources/assets/resources/images/favicon/favicon.svg |
+| Livestream Freikirche Heidenoldendorf | `livestream-freikirche-heidenoldendorf.webp` | 512x512 PNG | https://www.freikirche-hd.de/wp-content/themes/freikirche-hd/assets/favicon/icon-512.png |
+| DrGnu - AD/DC | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| Radio Gong 96.3 - Chill -om | `radio-gong-96-3-chill-om.webp` | 250x250 WEBP (upscaled) | https://www.radiogong.de/08_PROGRAMM/musik/Streams/NEU_Oktober_2022/2676629/image-thumb__2676629__streams-slider/CHILL.d52e3685.webp |
+| riotradio | `riotradio.webp` | 113x100 PNG (upscaled) | https://riotradio.de/bilder/Bluesky_Logo.png |
+| Exclusive - Scorpions | `exclusive-scorpions.webp` | 180x180 PNG (upscaled) | https://you.radio/apple-touch-icon.png |
+| Laut.FM Alineum Radio | `laut-fm-chillharmonie.webp` | 300x300 PNG | https://lh3.ggpht.com/a4M_Oyz2Jek1bkcRe8I7v3A8clEOoOI8Y-NiYuuICuw0wOHwaZgMUit4rRgC18mGZMo_=w300 |
+| I Love Workout | `i-love-workout.webp` | 440x440 JPEG | https://ilovemusic.de/fileadmin/user_upload/ilm2024_iloveworkout1x1_05_440x440.jpg |
+| Radio Q | `radio-q.webp` | 512x512 PNG | https://www.radioq.de/wp-content/uploads/2020/04/cropped-Website-Icon-Q-2-1.png |
+| Radio BOB! BOBs Best of Rock - AlphaElwedritsch | `radio-bob-bobs-best-of-rock-alphaelwedritsch.webp` | 1024x768 WEBP | https://images.radiobob.de/files/2025-05/best_of_rock_homepage.jpg?crop=1440%2C1080%2C240%2C0&h=&rect=240%2C0%2C1440%2C1080&w=800&width=1024 |
+| Eltronic | `eltronic.webp` | 640x640 JPEG | https://assets.laut.fm/b61de210109e2897d854cad0925bb787 |
+| Radio Metanastis | `radio-metanastis.webp` | 160x145 PNG (upscaled) | https://resources.live24.gr/resources/images/stations/5a16789f-d4cb-4083-ac13-4bce9865080a.png |
+| Bernys Dünenradio | `bernys-dunenradio.webp` | 200x200 PNG (upscaled) | https://impro.usercontent.one/appid/oneComWsb/domain/duenenradio.de/media/duenenradio.de/onewebmedia/logo.png?etag=W%2F%22138c-5f8de8e9%22&sourceContentType=image%2Fpng&quality=85 |
+| BigFM AAC | `bigfm-aac.webp` | 1024x1024 WEBP | https://image.atsw.de/atsw/production/2024-12/1200x1200_px.jpg?width=1024&height=1024 |
+| Livestream Bibellesung Deutsch | `livestream-bibellesung-ukrainisch.webp` | 1912x1912 PNG | https://www.sw-radio.com/favicon.svg |
+| The Lead Biotech | `ajar-security.webp` | 1254x1254 PNG | https://zingu.ai/site/zingu-logo.png |
+| Fußball-Bundesliga 2: Spiel 8 | `1-liga-konferenz-sportschau.webp` | 564x603 PNG | https://www.sportschau.de/resources/assets/image/favicon/favicon.svg |
+| Radio T - Chemnitz | `radio-t-chemnitz.webp` | 729x442 PNG | https://2022.radiot-chemnitz.de/images/static/Logo-WfS.png |
+| Club Radio Mix | `club-radio-mix.webp` | 300x300 PNG | https://clubradiomix.com/img/logo-white.png |
+| CARAVAN.fm | `caravan-fm.webp` | 192x192 PNG (upscaled) | https://caravan.fm/assets/favicons/apple-icon.png |
+| Radio Bob! Woodstock | `radio-bob-live.webp` | 600x600 PNG | https://agginfo.quantumcast.cloud/m/rc/branding/4e0fa665-6c43-413d-b797-fa261e34e78d/bob_2000er-rock_600x600.png |
+| RNI | `satzentrale.webp` | 225x225 PNG | https://www.satzentrale.de/favicon.ico |
+| i love radio - the dj by DJ MAG | `i-love-radio-hip-hop-turnup.webp` | 96x96 PNG (upscaled) | https://ilovemusic.de/favicon.png |
+| TONEARTRADIO DJ IN THE MIX | `toneartradio-dj-in-the-mix.webp` | 500x500 JPEG | https://www.toneart-radio.de/images/icons/toneart-radio-dj-in-the-mix.jpg |
+| Fußball-Bundesliga 2: Spiel 4 | `1-liga-konferenz-sportschau.webp` | 564x603 PNG | https://www.sportschau.de/resources/assets/image/favicon/favicon.svg |
+| Fußball-Bundesliga 2: Spiel 7 | `1-liga-konferenz-sportschau.webp` | 564x603 PNG | https://www.sportschau.de/resources/assets/image/favicon/favicon.svg |
+| i love radio - bass | `i-love-radio-bass.webp` | 145x145 PNG (upscaled) | https://cdn-radiotime-logos.tunein.com/s167726q.png |
+| Rock Antenne - Lagerfeuer Rock | `rock-antenne-heavy-metal.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/81/24/d381242e-12fa-4c1b-d06a-85084fad04ea/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.jpg |
+| Livestream Freikirche Hohenloh | `livestream-freikirche-hohenloh.webp` | 307x307 PNG | https://freikirche-hl.de/wp-content/uploads/2020/04/Kreuz_Freikirchen_HL.png |
+| MDR Sputnik Roboton (AAC) | `mdr-kultur-low.webp` | 256x256 PNG | https://www.mdr.de/resources/assets/resources/images/favicon/favicon.svg |
+| Radio Nova | `radio-nova.webp` | 512x512 PNG | https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/discord-round-color-icon.svg |
+| Antenne 1 Sommerhits | `antenne-1.webp` | 1024x1024 PNG | https://www.antenne1.de/images/logo.png |
+| Hit Radio FFH - Soundtrack (AAC+) | `hit-radio-ffh-80er.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e1/e0/29/e1e029e2-99e1-880b-94cf-8f35211403a9/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/1024x1024bb.jpg |
+| iloveradio - top 100 charts | `i-love-radio-hip-hop-turnup.webp` | 96x96 PNG (upscaled) | https://ilovemusic.de/favicon.png |
+| DSDR Radio - Die Stimme der Revolution | `dsdr-radio-die-stimme-der-revolution.webp` | 512x512 PNG | https://dsdr.stream/wp-content/uploads/2026/11/dsdr-icon-512.png |
+| SW-Radio Plautdietsch (32kbps) | `livestream-bibellesung-ukrainisch.webp` | 1912x1912 PNG | https://www.sw-radio.com/favicon.svg |
+| Radio-Sunshine | `radio-sunshine.webp` | 1024x1024 PNG | https://radio-sunshine.de/wp-content/uploads/2026/05/cropped-logo-orange-transparent.png |
+| Bigbeat Radio | `bigbeat-radio.webp` | 128x128 PNG (upscaled) | https://bigbeat-radio.de/wp-content/plugins/under-construction-page/themes/images/favicon.png |
+| MDR Sputnik Popkult | `mdr-kultur-low.webp` | 256x256 PNG | https://www.mdr.de/resources/assets/resources/images/favicon/favicon.svg |
+| MDR Sputnik Club (low) | `mdr-kultur-low.webp` | 256x256 PNG | https://www.mdr.de/resources/assets/resources/images/favicon/favicon.svg |
+| Modul303 | `modul303.webp` | 1280x398 PNG | https://www.modul303.com/wp-content/uploads/2026/12/cropped-modul303-weihnachts-logo.png |
+| Fred Film Radio(Deutsch) | `fred-film-radio-deutsch.webp` | 600x600 JPEG | https://www.fred.fm/wp-content/uploads/2023/06/CH1_rosso_600x600.jpg |
+| Laut.fm - The best of 80s & 90s | `schlagerweihnacht.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| RadiumFM Berlin | `radiumfm-berlin.webp` | 512x512 PNG | https://radiumfm.com/favicon.svg |
+| Ich hasse Sport - Barbaradio - 192 kbps mp3 | `ich-hasse-sport-barbaradio-192-kbps-mp3.webp` | 1600x851 WEBP | https://images.barbaradio.de/files/2018-10/ich-hasse-sport-doodle.jpg |
+| Radio M1 | `radio-m1.webp` | 307x308 JPEG | https://www.radio-m1.com/images/m1-fx-logo.JPG |
+| Radio Horeb (127 kbps) | `radio-horeb-32-kbps.webp` | 180x180 PNG (upscaled) | https://www.horeb.org/apple-touch-icon.png |
+| HEAVY.RADIO -- Old Stuff | `heavy-radio-punkrock.webp` | 650x130 PNG (upscaled) | https://heavy.radio/assets/logo.png |
+| HEAVY.RADIO -- Mittelalter | `heavy-radio-punkrock.webp` | 650x130 PNG (upscaled) | https://heavy.radio/assets/logo.png |
+| Radio Teddy - Classics | `radio-teddy-livestream.webp` | 554x554 PNG | https://www.radioteddy.de/images/logo.png |
+| HitRadio RTL 80kb | `hitradio-rtl.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/86/f9/f4/86f9f4a6-4227-4518-d2a2-e14a50d80f7d/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.jpg |
+| Radio BOB! Wacken Nonstop | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| REYFM - #Deutschrap | `reyfm-lofi.webp` | 512x512 PNG | https://rey.fm/icons/icon-512.png |
+| I love mashup | `i-love-radio-hip-hop-turnup.webp` | 96x96 PNG (upscaled) | https://ilovemusic.de/favicon.png |
+| DEUTSCHES MUSIK RADIO | `deutsches-musik-radio.webp` | 1254x1254 PNG | https://www.deutschesmusikradio.de/assets/dmr-logo.png |
+| i love radio - popstars | `i-love-radio-hip-hop-turnup.webp` | 96x96 PNG (upscaled) | https://ilovemusic.de/favicon.png |
+| ANTENNEBAYERN Relax (64 kbps AAC) | `antennebayern-lovesongs-64-kbps-aac.webp` | 1260x1260 JPEG | https://www.antenne.de/media/cache/3/version/5/streamlogo_antenne_aby-v1.jpg/62d86d4f8f5af06a.jpg |
+| FFH Top 1000 | `ffh-top-1000.webp` | 600x600 WEBP | https://static.ffh.de/fileadmin/fm-dam/ffh.de/pages/musik/webradios/nologo/top1000_600x600_nologo_01.jpg |
+| Schlager Top 100 | `schlagerweihnacht.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| Ruffneck Smille | `ruffneck-smille.webp` | 120x120 JPEG (upscaled) | https://assets.laut.fm/b542a9bc43da2edcec23dd4d7f71e3f6?t=_120x120 |
+| ICE RADIO WALDKRAIBURG 3 Dolce Vita mit Italienischen Hits | `ice-radio-waldkraiburg-1-mix-spezial.webp` | 1536x1024 PNG | https://www.irwradio.de/assets/images/irw-logo-2026-menu.png |
+| Radio Attl | `radio-attl.webp` | 512x512 JPEG | https://www.stiftung.attl.de/wp-content/uploads/2019/03/cropped-Logo_quadratisch.jpg |
+| REYFM - #Hip-Hop | `reyfm-lofi.webp` | 512x512 PNG | https://rey.fm/icons/icon-512.png |
+| ARD Schla­gerwelt Malle Banger | `ard-schla-gerwelt-malle-banger.webp` | 2048x2048 PNG | https://api.ardmediathek.de/image-service/images/urn%3Aard%3Aimage%3A9941bbc406e9fdc5?ch=56638b2994f25638&w=2048 |
+| Gemeinde Gottes in Pforzheim | `gemeinde-gottes-in-pforzheim.webp` | 794x178 PNG (upscaled) | https://gemeindegottesinpforzheim.de/img/yt_logo_rgb_light.png |
+| Sonntag Morgen Barba Radio | `sonntag-morgen-barba-radio.webp` | 1600x851 WEBP | https://images.barbaradio.de/files/2018-10/sonntag-morgen-doodle.jpg |
+| Radio PM Events | `radio-pm-events.webp` | 512x512 JPEG | https://www.radio-pmevents.de/images/logo-radio-pm-events-fuer-app.jpg |
+| i love radio - about berlin | `i-love-radio-hip-hop-turnup.webp` | 96x96 PNG (upscaled) | https://ilovemusic.de/favicon.png |
+| BRGN Radio | `brgn-radio.webp` | 2200x1200 PNG | https://www.brgnradio.com/wp-content/uploads/2021/08/brgn-logo.png |
+| delta radio UNPLUGGED [aac \| 64 kbps] | `delta-radio-unplugged-mp3-192-kbps.webp` | 1024x768 WEBP | https://images.deltaradio.de/files/2025-05/unplugged_0.png?crop=1333%2C1000%2Ccenter%2Cmiddle&h=&rect=center%2Cmiddle%2C1333%2C1000&w=800&width=1024 |
+| DWG Radio Český | `dwg-radio-cesky.webp` | 512x512 PNG | https://radio.dwgradio.net/cz/wp-content/uploads/2018/03/cropped-DWGradio-Favicon.png |
+| Sountwelten | `sountwelten.webp` | 184x184 PNG (upscaled) | https://www.phonostar.de/images/auto_created/lautfm_soundwelten184x184.png |
+| RadioEins Frankfurt | `radioeins-rbb-56-kbit-s.webp` | 192x192 PNG (upscaled) | https://www.radioeins.de/content/dam/rbb/rbb/logos/touch/rad-192.png |
+| Antenne Bayern Mallorca Party | `antennebayern-lovesongs-64-kbps-aac.webp` | 1260x1260 JPEG | https://www.antenne.de/media/cache/3/version/5/streamlogo_antenne_aby-v1.jpg/62d86d4f8f5af06a.jpg |
+| GearFM | `gearfm.webp` | 2449x1381 PNG | https://gearfm.gay/wp-content/uploads/2024/07/Element-3-4.png |
+| RadioBOB Summer Rock Hits (64 kbps AAC) | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| Scoteire | `schlagerweihnacht.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| RAFIN | `schlagerweihnacht.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| Ilove2dance | `i-love-radio-hip-hop-turnup.webp` | 96x96 PNG (upscaled) | https://ilovemusic.de/favicon.png |
+| TheRadio.CC [Opus] | `theradio-cc-ogg-vorbis.webp` | 319x110 PNG (upscaled) | https://theradio.cc/wp-content/uploads/2014/01/copy-copy-logowhite.png |
+| Ruby Radio | `ruby-radio.webp` | 980x1000 JPEG | https://assets.ruby-hotels.com/Ruby-People/Employer-Branding/_sliderBig/RubyPeople_Lotti_07.jpg |
+| grenzwellen | `grenzwellen.webp` | 1772x1182 JPEG | https://www.radio-hannover.de/images/logos/rgb/weisser_hintergrund/221124_radio_h_100_0_logo_weiss_RGB.jpg |
+| Dancefox Radio | `dancefox-radio.webp` | 128x128 PNG (upscaled) | https://dancefox-radio.de/dancefox-radio.png |
+| I love the battle | `i-love-radio-hip-hop-turnup.webp` | 96x96 PNG (upscaled) | https://ilovemusic.de/favicon.png |
+| Happy FM EU | `happy-fm-eu.webp` | 6000x6000 PNG | https://happyfm.eu/assets/images/favicon.png |
+| Mix 106 | `mix-106.webp` | 512x512 JPEG | https://mix106.nl/wp-content/uploads/2022/04/cropped-logo.jpg |
+| GaGa.FM | `gaga-fm.webp` | 200x154 PNG (upscaled) | https://m.gaga.fm/gaga_logo_neu.png |
+| Radio PM Events Schlager,Oldies,Volkstümliches | `radio-pm-events-schlager-oldies-volkstumliches.webp` | 1920x640 JPEG | https://www.radio-pmevents.de/images/s2dlogo.jpg |
+| Wueste Welle Live (ogg) | `wueste-welle-live-ogg.webp` | 171x108 PNG (upscaled) | https://www.wueste-welle.de/i/ww_logo.png |
+| planet radio (nightwax) | `planet-radio-mit-mehr-deutschrap.webp` | 1200x675 WEBP | https://www.planetradio.de/fileadmin/_processed_/9/a/csm_planet_logo_16x9_7cb921ed76.png |
+| Mundart-Radio | `mundart-radio.webp` | 512x512 PNG | https://www.mundartradio.de/images/logo/mundARTradio-Button-512x512.png |
+| MusikWelle Allgäu | `musikwelle-allgau.webp` | 1000x1000 PNG | https://musikwelle-allgaeu.de/wp-content/uploads/fbrfg/favicon.svg |
+| Sphere Radio | `sphere-radio.webp` | 2048x2048 WEBP | https://sphere-radio.net/wp-content/uploads/2026/12/vinyl-stories_december_logo.png |
+| RDD DanceClub | `rdd-danceclub.webp` | 150x150 JPEG (upscaled) | https://powerplantradio.org/rdddanceclub/m/images/logo.jpg |
+| Sleaze-Rock-Radio | `schlagerweihnacht.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| RadioBOB Unplugged (64 kbps AAC) | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| TheRadio.cc [lq] | `theradio-cc-ogg-vorbis.webp` | 319x110 PNG (upscaled) | https://theradio.cc/wp-content/uploads/2014/01/copy-copy-logowhite.png |
+| SW-Radio Live | `livestream-bibellesung-ukrainisch.webp` | 1912x1912 PNG | https://www.sw-radio.com/favicon.svg |
+| Like That Underground | `like-that-underground.webp` | 512x512 PNG | https://likethatunderground.com/wp-content/uploads/2017/09/cropped-LTU-Logo.png |
+| Studentenfunk (Universität Regensburg) | `studentenfunk-universitat-regensburg.webp` | 1000x1000 WEBP | https://studentenfunk-regensburg.de/wp-content/uploads/2024/01/finales-logo-1.png |
+| omaneo Kaffeewissen (English) | `omaneo-instrumental.webp` | 600x600 PNG | https://omaneo.de/assets/omaneo-radio-logo-600.png |
+| omaneo Radio (English) | `omaneo-instrumental.webp` | 600x600 PNG | https://omaneo.de/assets/omaneo-radio-logo-600.png |
+| Radio Ton - Verkehr | `radio-ton-ukraine.webp` | 1000x1000 PNG | https://www.radioton.de/storage/thumbs/1000x1000/r:1693564697/95010.png |
+| maximal RADIO Niederbayern | `maximal-radio-niederbayern.webp` | 512x512 PNG | https://www.maximal-radio.de/storage/thumbs/512x512/r:1718618453/b2a0c0l3pe4ia.png |
+| MyHitMusic! FRESH-HIT CHARTS RADIO | `toms-club-70s.webp` | 512x512 PNG | https://myhitmusic.de/wp-content/uploads/2017/01/cropped-Pro-Radio-FAVICON.png |
+| Sound Mania | `schlagerweihnacht.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| lovesong | `antennebayern-lovesongs-64-kbps-aac.webp` | 1260x1260 JPEG | https://www.antenne.de/media/cache/3/version/5/streamlogo_antenne_aby-v1.jpg/62d86d4f8f5af06a.jpg |
+| Radio Unerhoert Marburg 90.1MHz | `radio-unerhoert-marburg-90-1mhz.webp` | 1000x588 PNG | https://www.radio-rum.de/web/wp-content/uploads/2026/05/DABplus_Logo_Schwarz-Weiss_sRGB.png |
+| Saloniker Web Radio | `saloniker-web-radio.webp` | 1254x1254 JPEG | https://saloniker.de/wp-content/uploads/chat/2026-12/Logo-Stuttgarter-Saloniker-2026.jpg |
+| Gartenheim-Radio | `gartenheim-radio.webp` | 256x256 PNG | https://gartenheim-radio.de/templates/favicon.ico |
+| SoundbaseFM | `schlagerweihnacht.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| Pony Radio | `trigger-fm-info.webp` | 512x512 PNG | https://triggerfm.com/icon-512.png |
+| Sport FM | `schlagerweihnacht.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| Veedelsradio | `veedelsradio.webp` | 640x640 JPEG | https://assets.laut.fm/07115b43d220325739f5575a30367359?t=_120x120 |
+| St.Vincent | `schlagerweihnacht.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| ct das radio | `ct-das-radio.webp` | 256x256 GIF (upscaled) | https://www.ctdasradio.de/wp-content/themes/nd_theme/Resources/Public/Images/icons/favicon.gif |
+| Radio Wellenrausch [AAC] | `radio-wellenrausch.webp` | 512x512 PNG | https://radiowellenrausch.de/wp-content/uploads/2026/01/cropped-Gruppe-3134-1.png |
+| Starzz | `schlagerweihnacht.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| Luebeck FM - 98.8 MHz | `luebeck-fm-98-8-mhz.webp` | 180x180 PNG (upscaled) | https://www.bonifatiuswerk.de/fileadmin/templates/allgemeines/img/apple-touch-icon_180x180.png |
+| Antenne Chrtistmas | `antenne-chrtistmas.webp` | 600x600 JPEG | https://www.antenne.de/media/cache/3/version/18696/streamlogo_simulcast_live_aby_neu_2000x2000-v1.jpg/1d821b1b135fa523.jpg |
+| Stelle FM | `schlagerweihnacht.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| AAC Stream 64kbits | `solidcast-flac.webp` | 512x512 PNG | https://stream.solid-software.net/icon.svg |
+| STG FM | `schlagerweihnacht.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| Livestream EFK-Buende | `livestream-efk-buende.webp` | 512x512 PNG | https://efkb.de/wp-content/uploads/2025/09/cropped-EFKB-Favicon2.png |
+| Strawberry Fm | `schlagerweihnacht.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| REYFM - #Hip-Hop Gold | `reyfm-lofi.webp` | 512x512 PNG | https://rey.fm/icons/icon-512.png |
+| Laut.fm - Easylounge | `laut-fm-easylounge.webp` | 640x640 JPEG | https://assets.laut.fm/2a8654e09a35b5701be18971eac48111?t=_120x120 |
+| Summer FM | `schlagerweihnacht.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| Sun Galaxy | `schlagerweihnacht.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| Radio Ton - 90er | `radio-ton-ukraine.webp` | 1000x1000 PNG | https://www.radioton.de/storage/thumbs/1000x1000/r:1693564697/95010.png |
+| Radio LOTTE Weimar | `radio-lotte-weimar.webp` | 344x219 PNG (upscaled) | https://www.radiolotte.de/wp-content/themes/wptheme/assets/img/foerderlogos_01.png |
+| Sundown Webradio Live | `schlagerweihnacht.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| i love radio - the beach | `i-love-radio-hip-hop-turnup.webp` | 96x96 PNG (upscaled) | https://ilovemusic.de/favicon.png |
+| Radio LORA | `radio-lora.webp` | 2400x2400 PNG | https://lora924.de/wp-content/uploads/2026/05/ver-di-logo-png-transparent-1.png |
+| Sunflower Promotion | `schlagerweihnacht.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| Trigger.FM PONY (SD Stream) | `trigger-fm-info.webp` | 512x512 PNG | https://triggerfm.com/icon-512.png |
+| Schwany 2 Schlager | `schwany-3-die-echte-volksmusik.webp` | 320x240 WEBP (upscaled) | https://www.schwany.de/images/Hoamatwelle-Logo-320-x-240-px.webp |
+| Trigger.FM SOUFISTICATED (Ken.FM) (HD Stream) | `trigger-fm-info.webp` | 512x512 PNG | https://triggerfm.com/icon-512.png |
+| Trigger.FM SOUFISTICATED (Ken.FM) (SD Stream) | `trigger-fm-info.webp` | 512x512 PNG | https://triggerfm.com/icon-512.png |
+| StreamD | `streamd.webp` | 2471x764 JPEG | https://www.streamd-heimat.de/wp-content/uploads/2023/11/cropped-Logo.jpg |
+| Livestream ELKBG-Lahr | `livestream-elkbg-lahr.webp` | 512x512 PNG | https://kirchlichegemeinschaft.de/wp-content/uploads/2022/03/cropped-cropped-rose-1.png |
+| Trigger.FM SOUFISTICATED (Ken.FM) (Mobile Stream) | `trigger-fm-info.webp` | 512x512 PNG | https://triggerfm.com/icon-512.png |
+| Freies Radio Wüste Welle | `wueste-welle-live-ogg.webp` | 171x108 PNG (upscaled) | https://www.wueste-welle.de/i/ww_logo.png |
+| Radio Teddy - Gute Nacht Musik | `radio-teddy-livestream.webp` | 554x554 PNG | https://www.radioteddy.de/images/logo.png |
+| FluxFM - DubRadio | `fluxfm-chillhop.webp` | 192x192 PNG (upscaled) | https://www.fluxfm.de/assets/favicons/apple-icon.png |
+| Trigger.FM MAX (Mobile Stream) | `trigger-fm-info.webp` | 512x512 PNG | https://triggerfm.com/icon-512.png |
+| Trigger.FM HARTMUT (HD Stream) | `trigger-fm-info.webp` | 512x512 PNG | https://triggerfm.com/icon-512.png |
+| Trigger.FM HARTMUT (SD Stream) | `trigger-fm-info.webp` | 512x512 PNG | https://triggerfm.com/icon-512.png |
+| Sven.FM | `schlagerweihnacht.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| Trigger.FM HARTMUT (Mobile Stream) | `trigger-fm-info.webp` | 512x512 PNG | https://triggerfm.com/icon-512.png |
+| Radio BOB Collegerock | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| Swii Radio | `schlagerweihnacht.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| Radio Fips 89.0 FM | `radio-fips-89-0-fm.webp` | 5950x4639 PNG | https://www.radiofips.de/wp-content/uploads/2024/03/Audiojournalismus-Logo-Farbwolke-png.png |
+| Radio Zwiebel | `radio-zwiebel.webp` | 1248x800 PNG | https://radio-zwiebel.de/wp-content/uploads/2021/07/TuneIn_Logo_Black.png |
+| RuinNation Arts Radio | `ruinnation-arts-radio.webp` | 300x300 WEBP | https://mionair.com/assets/187b22f2bc3352925faca0f689ff2187.webp?v=1771481982 |
+| Schwany 3 | `schwany7-marchen-kinderradio.webp` | 1447x1929 JPEG | https://www.schwany.de/blog/files/Schranner-Helmut.jpg |
+| ilovemusic: ilove2dance | `i-love-radio-hip-hop-turnup.webp` | 96x96 PNG (upscaled) | https://ilovemusic.de/favicon.png |
+| Radio 7 - 90er Boygroups | `radio-7-dance-party.webp` | 1024x768 WEBP | https://images.radio7.de/files/media/image/file/radio7_0.jpg?crop=1440%2C1080%2Ccenter%2Cmiddle&h=&rect=center%2Cmiddle%2C1440%2C1080&w=800&width=1024 |
+| Laut.FM RadioEuro | `laut-fm-chillharmonie.webp` | 300x300 PNG | https://lh3.ggpht.com/a4M_Oyz2Jek1bkcRe8I7v3A8clEOoOI8Y-NiYuuICuw0wOHwaZgMUit4rRgC18mGZMo_=w300 |
+| MARC PRESENTS THE SOUND OF ME | `marc-presents-the-sound-of-me.webp` | 256x256 PNG (upscaled) | https://hls.aweradio.app/stations/marcpresentsthe/avatar-256.png?v=1794308945571 |
+| Radio Ton - Hallo Hasso | `radio-ton-ukraine.webp` | 1000x1000 PNG | https://www.radioton.de/storage/thumbs/1000x1000/r:1693564697/95010.png |
+| TARZAN´S Magic Radio | `schlagerweihnacht.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| Livestream MBG Oldentrup | `livestream-mbg-oldentrup.webp` | 1968x1081 JPEG | https://mb-bielefeld.de/wp-content/uploads/2020/04/Logo-MB-Bielefeld-2.jpg |
+| ILOVEGERMAN RAP BESTE \| Simply German Rap | `ilovegerman-rap-beste-simply-german-rap.webp` | 440x440 JPEG | https://ilovemusic.de/fileadmin/user_upload/ilm2025_ilovedeutschrapbeste2_440x440.jpg |
+| Telstar Rock | `schlagerweihnacht.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| Temple of Poetz | `schlagerweihnacht.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| MDR Sputnik Soundcheck (AAC) | `mdr-kultur-low.webp` | 256x256 PNG | https://www.mdr.de/resources/assets/resources/images/favicon/favicon.svg |
+| Indie Party | `indie-party.webp` | 1080x1080 JPEG | https://i1.sndcdn.com/avatars-HlEGNHvduyBd2CBf-20vT7A-t1080x1080.jpg |
+| Radio Ton - Main-Tauber Hohenloe | `radio-ton-ukraine.webp` | 1000x1000 PNG | https://www.radioton.de/storage/thumbs/1000x1000/r:1693564697/95010.png |
+| WAM24 live | `wam24-live.webp` | 512x512 JPEG | https://www.antenne-motorstadl.com/wp-content/uploads/2026/04/cropped-antenne-motorstadl.jpg |
+| pure fm - Frankfurts Stadtradio | `pure-fm-frankfurts-stadtradio.webp` | 152x152 PNG (upscaled) | https://radionetz.de/images/favicon/apple-touch-icon-152x152.png |
+| The Jazz | `schlagerweihnacht.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| Ole Land Radio | `ole-land-radio.webp` | 745x744 PNG | https://assets.laut.fm/08af6e469b8f45e0fac706e2b292b867?t=_640x640 |
+| omaneo Kaffeewissen | `omaneo-instrumental.webp` | 600x600 PNG | https://omaneo.de/assets/omaneo-radio-logo-600.png |
+| Keith F'em | `keith-f-em.webp` | 512x512 WEBP | https://i0.wp.com/keithfem.com/wp-content/uploads/2023/09/keith-logo_favicon.png?fit=512%2C512&ssl=1 |
+| omaneo Genussreise | `omaneo-instrumental.webp` | 600x600 PNG | https://omaneo.de/assets/omaneo-radio-logo-600.png |
+| TheraBierbar-Rocking-Radio | `schlagerweihnacht.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| LEAS´s FOX SCHLAGER | `toms-club-70s.webp` | 512x512 PNG | https://myhitmusic.de/wp-content/uploads/2017/01/cropped-Pro-Radio-FAVICON.png |
+| Thorsradio2 | `schlagerweihnacht.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| wunschradio.fm 90er | `musical-radio.webp` | 180x180 PNG (upscaled) | https://wunschradio.de/images/seitenelemente/favicon180.png |
+| Radio Waterlu | `radio-waterlu.webp` | 400x300 WEBP | https://waterlu.eu/wp-content/uploads/2024/04/waterlu-teamlogo-neu.webp |
+| Top-Hits | `schlagerweihnacht.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| ILOVE RADIO | `ilove-radio.webp` | 440x440 JPEG | https://ilovemusic.de/fileadmin/user_upload/ilm2025_iloveradio1x1_white-clean1_440x440.jpg |
+| I love the love | `i-love-radio-hip-hop-turnup.webp` | 96x96 PNG (upscaled) | https://ilovemusic.de/favicon.png |
+| Radio Euroherz | `radio-euroherz.webp` | 512x512 PNG | https://www.euroherz.de/storage/thumbs/512x512/r:1696167405/914.png |
+| Living Radio | `living-radio.webp` | 152x152 PNG (upscaled) | https://liveradio.de/apple-touch-icon.png |
+| flick | `flick.webp` | 313x313 PNG | https://flick.fm/wp-content/uploads/2023/03/Untitled-design-2.png |
+| Travel Trends | `schlagerweihnacht.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| I♥MAINSTAGE | `i-love-radio-hip-hop-turnup.webp` | 96x96 PNG (upscaled) | https://ilovemusic.de/favicon.png |
+| Rock Antenne - 70er Rock | `rock-antenne-heavy-metal.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/81/24/d381242e-12fa-4c1b-d06a-85084fad04ea/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.jpg |
+| A.F.D.A. ↯ Radio | `a-f-d-a-radio.webp` | 1000x1000 JPEG | https://afda-radio.eu/wp-content/uploads/2025/01/Sendung-Luchs-Logo.jpg |
+| Night People Only | `night-people-only.webp` | 2000x2000 PNG | https://nightpeopleonly.com/wp-content/uploads/2023/06/eule.png |
+| Radio K�ln | `radio-k-ln.webp` | 512x512 PNG | https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/0185-10-28.png |
+| SolidCast Test Stream | `solidcast-test-stream.webp` | 1024x1024 JPEG | https://stream.solid-software.net/logo/stream |
+| Tubelounge | `schlagerweihnacht.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| World Radio Network Europe (WRN) | `world-radio-network-north-america-wrn.webp` | 196x250 PNG (upscaled) | https://www.encompass.tv/wp-content/themes/encompassmarketing/library/images/favicon.png |
+| TwentyOne | `schlagerweihnacht.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| 674FM (mobile) | `674fm-mobile.webp` | 370x370 PNG | https://674.fm/wp-content/uploads/2023/09/674FM-Favicon-370x370.png |
+| Typisch Angelo | `schlagerweihnacht.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| Livestream Bibellesung Plautdietsch | `livestream-bibellesung-ukrainisch.webp` | 1912x1912 PNG | https://www.sw-radio.com/favicon.svg |
+| Feierfreund 90er Dance | `feierfreund-chart-party.webp` | 1024x1024 WEBP | https://images.feierfreund.de/files/2020-04/90s90s_logo_schwarz-auf-gruen_1000x1000.jpg?crop=4167%2C4167%2C0%2C0&rect=0%2C0%2C4167%2C4167&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| Radio NWW | `radio-nww.webp` | 1024x1024 JPEG | https://www.radio-nww.de/sendungstitel/pics/NWW-Musikredaktion.jpg |
+| Funstudio Danceradio | `funstudio-danceradio.webp` | 600x600 JPEG | https://logos.funstudio.de/Funstudio600x600x300schwarz.jpg |
+| Radio Wellenflug | `radio-wellenflug.webp` | 512x512 WEBP | https://i0.wp.com/www.radiowellenflug.de/wp-content/uploads/2026/01/cropped-RWF-Browsersymbol.jpg?fit=512%2C512&ssl=1 |
+| UnterGrundGold | `schlagerweihnacht.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| akademieradio.de | `akademieradio-de.webp` | 112x112 PNG (upscaled) | https://akademieradio.de/favicon.png?v=8j82yw9X9p |
+| radiowelle24 | `radiowelle24.webp` | 184x184 PNG (upscaled) | https://www.radiowelle24.de/pics/radiowelle24.png |
+| Mega Sunshine | `mega-sunshine.webp` | 512x512 WEBP | https://i1.wp.com/cdn.iconscout.com/icon/free/png-512/free-radio-logo-icon-svg-download-png-3955501.png?w=2048 |
+| Veedelsradio Zwei | `veedelsradio.webp` | 640x640 JPEG | https://assets.laut.fm/07115b43d220325739f5575a30367359?t=_120x120 |
+| Voerde Live | `schlagerweihnacht.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| Hall of Music 2 | `hall-of-music-2.webp` | 512x512 PNG | https://www.hall-of-music.org/wordpress/wp-content/uploads/2017/08/cropped-Logo-1.png |
+| The Radio CC | `theradio-cc-ogg-vorbis.webp` | 319x110 PNG (upscaled) | https://theradio.cc/wp-content/uploads/2014/01/copy-copy-logowhite.png |
+| Simulator1 | `simulator1.webp` | 1920x1080 WEBP | https://simulator1.radio/wp-content/uploads/2026/12/merican-truck-simulator-1970-dodge-charger-500-hellblau.webp |
+| Helmond Fm | `helmond-fm.webp` | 130x130 PNG (upscaled) | https://helmondfm.com.tr/uploads/logom/xlogo.png |
+| Just Easy | `just-easy.webp` | 600x600 PNG | https://assets.laut.fm/76a8518ea6b92711d877da50f8c0bba0?t=_120x120 |
+| MDR Sputnik Rock (low) | `mdr-kultur-low.webp` | 256x256 PNG | https://www.mdr.de/resources/assets/resources/images/favicon/favicon.svg |
+| Livestream National | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| FFH Kuschelpop | `ffh-hit-radio-aac-128-kbps.webp` | 256x256 PNG | https://www.ffh.de/favicon.ico |
+| We Love Beatzz | `schlagerweihnacht.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| MDR Sputnik Soundcheck (low) | `mdr-kultur-low.webp` | 256x256 PNG | https://www.mdr.de/resources/assets/resources/images/favicon/favicon.svg |
+| Radio Dresden 90er | `radio-dresden-90er.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/c3/88/29/c388293f-a25d-cb1a-1fbf-a889bf7543aa/AppIcon-0-0-1x_U007emarketing-0-0-0-5-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/1024x1024bb.jpg |
+| Welle 1 | `schlagerweihnacht.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| Livestream MBG Heepen | `livestream-mbg-oldentrup.webp` | 1968x1081 JPEG | https://mb-bielefeld.de/wp-content/uploads/2020/04/Logo-MB-Bielefeld-2.jpg |
+| Jazz Classics | `vocal-jazz.webp` | 192x192 PNG (upscaled) | https://www.fluxfm.de/assets/favicons/android-icon-192x192.png |
+| Rock Antenne - 90er Rock | `rock-antenne-heavy-metal.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/81/24/d381242e-12fa-4c1b-d06a-85084fad04ea/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.jpg |
+| Berlin Now | `vocal-jazz.webp` | 192x192 PNG (upscaled) | https://www.fluxfm.de/assets/favicons/android-icon-192x192.png |
+| Redglobe | `redglobe.webp` | 270x270 PNG (upscaled) | https://www.redglobe.de/wp-content/cache/thumbnails/2024/08/cropped-cropped-icon-270x270.png |
+| Rock Antenne - Rock 'n' Roll | `rock-antenne-heavy-metal.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/81/24/d381242e-12fa-4c1b-d06a-85084fad04ea/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.jpg |
+| RADIO KRETA | `radio-kreta.webp` | 2560x1920 JPEG | https://radio-kreta.de/wp-content/uploads/Artisanal-Logo-scaled.jpg |
+| Radio Weissblau (RWB) | `radio-weissblau-rwb.webp` | 300x300 GIF | https://www.radio-weissblau.com/logo-rwb2009.gif |
+| Wibmedia | `schlagerweihnacht.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| Radio Lausitz - 90er XXL | `radio-leipzig-freitagnacht.webp` | 180x180 PNG | https://assets.bcs-systems.de/img/favicons/radio-lausitz-favicon.svg |
+| Radio Gong 96.3 - 90er Hits Gong 90er Hits | `radio-gong-96-3-munchen-live.webp` | 192x192 PNG (upscaled) | https://www.radiogong.de/x-beliebige/favicons/android-chrome-192x192.png |
+| Laut.fm plattenkeller | `laut-fm-chillharmonie.webp` | 300x300 PNG | https://lh3.ggpht.com/a4M_Oyz2Jek1bkcRe8I7v3A8clEOoOI8Y-NiYuuICuw0wOHwaZgMUit4rRgC18mGZMo_=w300 |
+| RadioBOB Electro Rock (64 kbps AAC) | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| Radio BOB! Harte Saite | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| i love radio - the sun | `i-love-radio-hip-hop-turnup.webp` | 96x96 PNG (upscaled) | https://ilovemusic.de/favicon.png |
+| RSD-Radio | `rsd-radio.webp` | 512x512 PNG | https://www.rsd-radio.com/wp-content/uploads/cropped-rsd_fav-1.png |
+| Youth Radio | `schlagerweihnacht.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| RadioBOB Festival (64 kbps AAC) | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| Zapatto-FM | `schlagerweihnacht.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| laut.fm Schlager-Disco-Party | `schlagerweihnacht.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| RADIO BOB! BOBs Wacken Nonstop | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| ICE RADIO WALDKRAIBURG 4 +++ Nur Das Beste Aus 70 Jahren Rock Musik | `ice-radio-waldkraiburg-1-mix-spezial.webp` | 1536x1024 PNG | https://www.irwradio.de/assets/images/irw-logo-2026-menu.png |
+| ILOVEGERMAN RAP 1ST \| New German Rap & Hip Hop | `ilovegerman-rap-1st-new-german-rap-hip.webp` | 440x440 JPEG | https://ilovemusic.de/fileadmin/user_upload/ilm2024_ilovedeutschrapfirst1x1_02_440x440.jpg |
+| Radio 7 - Vatertag Hits | `radio-7-dance-party.webp` | 1024x768 WEBP | https://images.radio7.de/files/media/image/file/radio7_0.jpg?crop=1440%2C1080%2Ccenter%2Cmiddle&h=&rect=center%2Cmiddle%2C1440%2C1080&w=800&width=1024 |
+| Light Channel TV | `light-channel-tv.webp` | 180x180 PNG (upscaled) | https://www.lightchanneltv.de/apple-touch-icon.png |
+| musicalradio.de | `musical-radio.webp` | 180x180 PNG (upscaled) | https://musicalradio.de/images/seitenelemente/favicon180.png |
+| SecondRadio - Your Music Your Life | `secondradio-your-music-your-life.webp` | 512x512 PNG | https://www.secondradio.de/webcfg/SR_Logo_Signet.png |
+| Schlager Max Radio | `schlager-max-radio.webp` | 300x130 PNG (upscaled) | https://schlagermax.de/media/yootheme/cache/dc/header_logo-dc5897eb.png |
+| Radio Caprice (Britpop) | `radio-caprice-britpop.webp` | 200x200 JPEG (upscaled) | https://fmcube.net/images/stations/61b09cb2f3fdc.jpg |
+| Super Hit Radio | `super-hit-radio.webp` | 131x250 PNG (upscaled) | https://superhitradio.info/html/shr1113_99.png |
+| LAUSITZWELLE | `lausitzwelle.webp` | 1000x1000 JPEG | https://lausitzwelle.de/wp-content/uploads/2025/01/Logo-Rechteck.jpg |
+| MALLE.RADIO | `malle-radio.webp` | 6344x3755 PNG | https://malle.radio/_next/static/media/logo.007e0391.png |
+| RockLiveRadio | `rockliveradio.webp` | 512x512 JPEG | https://rockliveradio.de/wp-content/uploads/2020/05/cropped-logoneu.jpg |
+| RADIO BOB! Der Dunkle Parabelritter | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| DanceGroove Radio | `dancegroove-radio.webp` | 380x166 JPEG (upscaled) | https://dancegrooveradio.com/images/dgrlogo.jpg |
+| all4fun! Radio | `all4fun-radio.webp` | 512x512 PNG | https://www.all4funradio.de/wp-content/uploads/fbrfg/favicon.svg |
+| SG Radio | `sg-radio.webp` | 160x157 PNG (upscaled) | https://www.sgradio.eu/img/logosmall.png |
+| EifelDrei.Radio | `eifeldrei-radio.webp` | 2200x2200 PNG | https://files.elfsightcdn.com/eafe4a4d-3436-495d-b748-5bdce62d911d/8fc67266-d7df-47fc-a464-d62770ad1b9f/EifelDreiRadio-quer.png |
+| WDR Lokalzeit Ostwestfalen Lippe | `wdr-lokalzeit-ostwestfalen-lippe.webp` | 1600x900 JPEG | https://www1.wdr.de/fernsehen/programmschema-fernsehen-102~_v-gseagaleriexl.jpg |
+| egoFM Soundtrack | `egofm-baden-wuerttemberg.webp` | 17128x5707 PNG | https://www.egofm.de/images/site/logo_white.svg |
+| Pixel-Echo Radio | `pixel-echo-radio.webp` | 180x180 PNG (upscaled) | https://pixel-echo.de/apple-touch-icon.png |
+| Hase Radio | `hase-radio.webp` | 400x400 GIF | https://www.haseradio.de/images/pumping_heart_blended_background.gif |
+| Jake FM | `jake-fm.webp` | 200x200 PNG (upscaled) | https://www.jake-fm.de/assets/images/jakefm2.png |
+| Radio B2 | `startrek.webp` | 180x180 WEBP (upscaled) | https://www.radio.de/assets/fav/apple-touch-icon.png |
+| I love Top 100 - Charts | `i-love-radio-hip-hop-turnup.webp` | 96x96 PNG (upscaled) | https://ilovemusic.de/favicon.png |
+| REYFM - #Summer | `reyfm-lofi.webp` | 512x512 PNG | https://rey.fm/icons/icon-512.png |
+| Oldiefans - Das Original | `oldiefans-das-original.webp` | 512x512 PNG | https://oldiefans.com/wp-content/uploads/2024/10/Radio-Logo-2024-Browser-Icon.png |
+| Radio Kriola | `radio-kriola.webp` | 600x600 PNG | https://assets.laut.fm/e273976e0be978283ce753b37ceeb988?t=_120x120 |
+| wunschradio.fm 2000er | `musical-radio.webp` | 180x180 PNG (upscaled) | https://wunschradio.de/images/seitenelemente/favicon180.png |
+| MARIMECKFIT | `marimeckfit.webp` | 880x514 JPEG | http://bewegungsraum-stuttgart.de/index_htm_files/MARIMECKFIT_-_Das_Fitness-Studio_im_Stuttgarter-Westen-3@2x.jpg |
+| i love radio - #dreist | `i-love-radio-hip-hop-turnup.webp` | 96x96 PNG (upscaled) | https://ilovemusic.de/favicon.png |
+| Radio Dresden 80er Kulthitz | `radio-dresden-90er.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/c3/88/29/c388293f-a25d-cb1a-1fbf-a889bf7543aa/AppIcon-0-0-1x_U007emarketing-0-0-0-5-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/1024x1024bb.jpg |
+| Radio Jack | `radio-jack.webp` | 1280x720 PNG | https://cdn.website-editor.net/s/1f35ab7719e24defaa536b0ae7f62c44/dms3rep/multi/stoa_welle_radiojack_tranzparent_wei%C3%9F.png?Expires=1799576215&Signature=HcqNyhJ7NgSe8MTlReaQUn74XKorvoN5Y5L41LTYo2oSorm0qdR18VmzYZnMjV5A9m15NMO1OMzotZhQC0TYt0t4WyWJM~abhlhGY3l1MAOjo6IJUz-RjZTexwUhTBR4RAzrwA708vRktbjOummOlyA9UEpJ1fS-pM-igYG7mN83TykmUyhm1gI7iJpdxUwBnDLzv14apvO7jYdyilnqigIX~xxkO3BHysqtnEB12SJ0Y2UN6qEyflbJzql7Nqp2H7Kz5lvOjOwNo-VHbrCLcTMAFvGfSsJTkBbzkxnpGfRl7xIEYM7TGOdW7XFf0WSPwl68SSsw4NU~P64lfuU5wA__&Key-Pair-Id=K2NXBXLF010TJW |
+| BHJMS-Radio 1 | `bhjms-radio-1.webp` | 1140x300 JPEG | https://www.bhjms-radio.de/wp-content/uploads/2017/01/BHJMS-1.jpg |
+| Radio Rheinwelle 92,5 | `radio-rheinwelle-92-5.webp` | 760x135 JPEG (upscaled) | https://radiorheinwelle.de/wp-content/uploads/2023/01/cropped-headerspiel-2.jpg |
+| FFH BRANDNEU | `ffh-brandneu.webp` | 600x600 WEBP | https://static.ffh.de/fileadmin/fm-dam/ffh.de/pages/musik/webradios/nologo/brandneu_nologo_600x600.jpg |
+| i love THE SUN | `i-love-radio-hip-hop-turnup.webp` | 96x96 PNG (upscaled) | https://ilovemusic.de/favicon.png |
+| Music Bazz Radio | `music-bazz-radio.webp` | 180x180 PNG (upscaled) | https://music-bazz-radio.de/apple-touch-icon.png |
+| RPR1. Lounge | `rpr1-workout.webp` | 1024x768 WEBP | https://image.atsw.de/atsw/production/2026-07/rpr1_dab_1200x1200.jpg?crop=1200%2C900%2C0%2C42&h=&rect=0%2C42%2C1200%2C900&w=800&width=1024 |
+| Beta FM | `beta-fm.webp` | 640x640 JPEG | https://assets.laut.fm/a7abb006460b40a4be7f1ca73556edca?t=_120x120 |
+| Retrofm 30 Plus | `retrofm-30-plus.webp` | 320x320 JPEG | https://assets.laut.fm/9470df4f3460be67e9aa8288d0adfa05 |
+| MDR Sputnik Popkult (AAC) | `mdr-kultur-low.webp` | 256x256 PNG | https://www.mdr.de/resources/assets/resources/images/favicon/favicon.svg |
+| i love radio - the batlle | `i-love-radio-hip-hop-turnup.webp` | 96x96 PNG (upscaled) | https://ilovemusic.de/favicon.png |
+| Radio Vidovdan | `radio-vidovdan.webp` | 180x180 WEBP (upscaled) | https://expireddomains.com/apple-touch-icon.png |
+| MDR Sputnik Popkult (low) | `mdr-kultur-low.webp` | 256x256 PNG | https://www.mdr.de/resources/assets/resources/images/favicon/favicon.svg |
+| Radio Budowlaniec | `radio-budowlaniec.webp` | 108x108 PNG (upscaled) | https://radio-budowlaniec.de/sites/default/files/108_logo_0.png |
+| RADIO ENDSTATION | `radio-endstation.webp` | 1712x947 PNG | https://radio-endstation.de/images/preview.png |
+| Hinged Robotics | `ajar-security.webp` | 1254x1254 PNG | https://zingu.ai/site/zingu-logo.png |
+| Rock Antenne Munich City Nights | `rock-antenne-heavy-metal.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/81/24/d381242e-12fa-4c1b-d06a-85084fad04ea/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.jpg |
+| De Stemm Radio | `de-stemm-radio.webp` | 1024x512 JPEG | https://express.adobe.com/page/98WxY/embed.jpg?buster=1469813793112 |
+| Radio Gong 96.3 München - Wiesn Hits | `radio-gong-96-3-munchen-live.webp` | 192x192 PNG (upscaled) | https://www.radiogong.de/x-beliebige/favicons/android-chrome-192x192.png |
+| ICE RADIO WALDKRAIBURG 6 CLUB DANCE | `ice-radio-waldkraiburg-1-mix-spezial.webp` | 1536x1024 PNG | https://www.irwradio.de/assets/images/irw-logo-2026-menu.png |
+| CoolBeats Radio | `startrek.webp` | 180x180 WEBP (upscaled) | https://www.radio.net/assets/fav/apple-touch-icon.png |
+| Startup.Radio | `startup-radio.webp` | 1500x1500 JPEG | https://files.elfsightcdn.com/887cfaf1-bdec-4251-8639-e6d4eb8fb69f/6e4745e5-edc5-4169-85cb-12942e1f0626/iTunes-large---1500x1500-Radio.jpg |
+| ICE RADIO WALDKRAIBURG 5 POP | `ice-radio-waldkraiburg-1-mix-spezial.webp` | 1536x1024 PNG | https://www.irwradio.de/assets/images/irw-logo-2026-menu.png |
+| Relax | `relax.webp` | 512x512 WEBP | https://relaxfm.lt/wp-content/uploads/2026/06/cropped-favicon-relax-fm.webp |
+| Radio Redstone | `radio-redstone.webp` | 512x512 PNG | https://radio-redstone.online/wp-content/uploads/2018/06/cropped-favicon-1.png |
+| kinki palace | `kinki-palace.webp` | 512x512 PNG | https://kinki.de/wp-content/uploads/2021/09/Kinki-Palace-App-Icon-512px.png |
+| Radio Am Bad | `radio-am-bad.webp` | 1028x1024 PNG | https://www.radio-am-bad.de/wp-content/uploads/2025/07/Gemini_Generated_Image_v47p1kv47p1kv47p.png |
+| Radio BOB! 90er Rock | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| Radio Frieden | `radio-frieden.webp` | 1024x800 PNG | https://www.radiofrieden.com/wp-content/uploads/Logo.png |
+| Dance Music Radio | `dance-music-radio.webp` | 2000x547 JPEG | https://www.dance-music-radio.de/templates/test/header3.jpg?version=1729205007 |
+| Radio Zombiestation | `radio-zombiestation.webp` | 180x175 PNG (upscaled) | https://zombiestation.de/wp-content/uploads/2024/04/zs_favicon.png |
+| Radio Ton - Rock | `radio-ton-ukraine.webp` | 1000x1000 PNG | https://www.radioton.de/storage/thumbs/1000x1000/r:1693564697/95010.png |
+| RockLiveRadio - We Rock You | `rockliveradio.webp` | 512x512 JPEG | https://rockliveradio.de/wp-content/uploads/2020/05/cropped-logoneu.jpg |
+| Wueste Welle Live (mp3) | `wueste-welle-live-ogg.webp` | 171x108 PNG (upscaled) | https://www.wueste-welle.de/i/ww_logo.png |
+| HEAVY.RADIO -- Rock | `heavy-radio-punkrock.webp` | 650x130 PNG (upscaled) | https://heavy.radio/assets/logo.png |
+| Radio Zeitz - normal ist anders... | `radio-zeitz-normal-ist-anders.webp` | 1288x609 PNG | https://www.radio-zeitz.de/img/radiozeitz.png |
+| Popschlager | `schlagermania.webp` | 4001x2250 PNG | https://schlagermania.info/dateien_upload/Hitantenne%20Logo%20II.png |
+| Radio Ton - Aktuelle Hits | `radio-ton-ukraine.webp` | 1000x1000 PNG | https://www.radioton.de/storage/thumbs/1000x1000/r:1693564697/95010.png |
+| HEAVY.RADIO -- Metal | `heavy-radio-punkrock.webp` | 650x130 PNG (upscaled) | https://heavy.radio/assets/logo.png |
+| HEAVY.RADIO -- Shredded | `heavy-radio-punkrock.webp` | 650x130 PNG (upscaled) | https://heavy.radio/assets/logo.png |
+| Radio Landsberg International | `radio-landsberg-international.webp` | 11590x2192 PNG | https://radiolandsberg.international/wp-content/uploads/2021/12/Logo_RadioLandsberg_white.png |
+| DJMIXRADIO | `djmixradio.webp` | 270x270 WEBP (upscaled) | https://mlkjfdhvgiy5.i.optimole.com/w:270/h:270/q:mauto/ig:avif/https://djmixradio.com/wp-content/uploads/2023/11/cropped-Logo-DJMIX-RADIO_48pxnotif.png |
+| Radio FFN - Gold | `radio-ffn-bollerwagen.webp` | 223x200 WEBP (upscaled) | https://www.ffn.de/fileadmin/_processed_/b/7/csm_Logo_ffn_34299fe991.webp |
+| ffnHits | `radio-ffn-bollerwagen.webp` | 223x200 WEBP (upscaled) | https://www.ffn.de/fileadmin/_processed_/b/7/csm_Logo_ffn_34299fe991.webp |
+| DrGnu - Queen | `radio-bob-bobs-alternative-rock.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| Waldhaus.fm | `waldhaus-fm.webp` | 700x700 PNG | https://waldhaus.fm/assets/favicon/favicon-waldhaus.svg |
+| Rocky FM | `radio-firebirds.webp` | 2000x2000 JPEG | https://www.radiofirebirds.com/assets/plugins/luna_player/coverv2.jpg |
+| laut.fm progressive | `schlagerweihnacht.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| Schwany 1 Sendestudio | `schwany7-marchen-kinderradio.webp` | 1447x1929 JPEG | https://www.schwany.de/blog/files/Schranner-Helmut.jpg |
+| QWRT Radio | `qwrt-radio.webp` | 2000x2000 PNG | https://radio.qwrt.online/assets/favicon.png |
+| I love radio - robin schulz | `i-love-radio-hip-hop-turnup.webp` | 96x96 PNG (upscaled) | https://ilovemusic.de/favicon.png |
+| Radio Aristona | `radio-aristona.webp` | 1024x1024 JPEG | http://radioaristona.homedns.org/static/uploads/radio_aristona/album_art.1775988506.jpg |
+| Schlagerzender | `schlagerweihnacht.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| Radio Wegbereiter | `radio-wegbereiter.webp` | 512x512 PNG | https://missionsdienst-wegbereiter.de/wp-content/uploads/2020/04/cropped-favicon.png |
