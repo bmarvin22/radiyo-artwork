@@ -4,7 +4,7 @@ Cover art for the Radiyo radio app. Each cover is a 1024 × 1024 WebP.
 
 - **Rwanda:** 35 stations, 34 files.
 - **Germany release map:** 40 stations, 37 files.
-- **German state library:** 148 stations, 81 cover files in `de/` (see `de/library.json`).
+- **German state library:** 579 stations, 299 cover files in `de/` (see `de/library.json`).
 
 The app loads a cover when a station appears in a list or in the player. The
 file stays in the image cache of the device after that; there is no custom cache
