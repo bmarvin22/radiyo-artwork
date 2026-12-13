@@ -1770,3 +1770,10 @@ This folder grows in state batches. The app repository's `batches/` folder recor
 | RADIO BOB! Nordrhein-Westfalen (NRW) | `radio-bob-nordrhein-westfalen-nrw.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
 | Pulloverdisko | `pulloverdisko.webp` | 500x500 PNG | https://assets.production.linktr.ee/profiles/_next/static/logo-assets/favicon.svg |
 | Progschuppen | `progschuppen.webp` | 640x640 JPEG | https://assets.laut.fm/e22bb31693ffc16e3fc53f15467f31eb?t=_120x120 |
+| Antenne Bayern - 90er | `antenne-bayern-90er.webp` | 180x180 PNG (upscaled) | http://www.antenne.de/logos/station-antenne-bayern/apple-touch-icon.png |
+| Antenne Bayern Schlagersahne | `antenne-bayern-90er.webp` | 180x180 PNG (upscaled) | http://www.antenne.de/logos/station-antenne-bayern/apple-touch-icon.png |
+| Gong FM R'n'B | `gong-fm-r-n-b.webp` | 1920x1920 PNG | https://gongfm.s3-cdn.welocal.cloud/sources/5fb569edbb92c.svg |
+| Radio Charivari Würzburg Webradio | `radio-charivari-wurzburg-webradio.webp` | 1000x1000 JPEG | https://www.meincharivari.de/storage/thumbs/1000x1000/r:1763546463/dshv8sokevy82.jpg |
+| Life 4 enjoy | `life-4-enjoy.webp` | 400x150 PNG (upscaled) | https://img.webme.com/pic/t/testkorn/NEW_L4E_400x150.png |
+| egoFM Snow [LQ] | `egofm-snow-lq.webp` | 17128x5707 PNG | https://www.egofm.de/images/site/logo_white.svg |
+| Best of Rock FM - Konzertkracher | `best-of-rock-fm-konzertkracher.webp` | 116x115 PNG | https://www.best-of-rock.fm/favicon.svg |

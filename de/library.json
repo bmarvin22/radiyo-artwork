@@ -2455,6 +2455,13 @@
       "source": "https://i.postimg.cc/TYJQSsJx/1000002936.webp"
     },
     {
+      "id": "9615dee7-0601-11e8-ae97-52543be04c81",
+      "name": "Antenne Bayern - 90er",
+      "file": "de/antenne-bayern-90er.webp",
+      "original": "180x180 PNG (upscaled)",
+      "source": "http://www.antenne.de/logos/station-antenne-bayern/apple-touch-icon.png"
+    },
+    {
       "id": "2446bc54-bfbb-41b4-afac-4a1c0fb4b141",
       "name": "Antenne Bayern - Bayern Sound",
       "file": "de/antenne-bayern-bayern-sound.webp",
@@ -2504,6 +2511,13 @@
       "source": "http://www.antenne.de/logos/station-antenne-bayern/apple-touch-icon.png"
     },
     {
+      "id": "6e9af7d6-2abe-4952-b824-72d7f9553045",
+      "name": "Antenne Bayern - Schlagersahne",
+      "file": "de/antenne-bayern-90er.webp",
+      "original": "180x180 PNG (upscaled)",
+      "source": "http://www.antenne.de/logos/station-antenne-bayern/apple-touch-icon.png"
+    },
+    {
       "id": "9615de2d-0601-11e8-ae97-52543be04c81",
       "name": "Antenne Bayern - Top 40",
       "file": "de/antenne-bayern-weihnachtshits.webp",
@@ -2539,9 +2553,23 @@
       "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Antene_Bayern_Logo.png/960px-Antene_Bayern_Logo.png"
     },
     {
+      "id": "963cf00c-0601-11e8-ae97-52543be04c81",
+      "name": "Antenne Bayern Schlagersahne",
+      "file": "de/antenne-bayern-90er.webp",
+      "original": "180x180 PNG (upscaled)",
+      "source": "http://www.antenne.de/logos/station-antenne-bayern/apple-touch-icon.png"
+    },
+    {
       "id": "5c2dcd03-f17c-11e8-a471-52543be04c81",
       "name": "Antenne Bayern Weihnachts-Hits",
       "file": "de/antenne-bayern-weihnachtshits.webp",
+      "original": "180x180 PNG (upscaled)",
+      "source": "http://www.antenne.de/logos/station-antenne-bayern/apple-touch-icon.png"
+    },
+    {
+      "id": "5797bdd2-2b25-4131-93ef-15a0be9b822f",
+      "name": "Antenne Bayern, Schlagersahne",
+      "file": "de/antenne-bayern-90er.webp",
       "original": "180x180 PNG (upscaled)",
       "source": "http://www.antenne.de/logos/station-antenne-bayern/apple-touch-icon.png"
     },
@@ -3193,6 +3221,13 @@
       "id": "d7ae2091-ed4a-4e61-aa56-4a1feb1a2a3d",
       "name": "Best of Rock FM - Hard Rock",
       "file": "de/best-of-rock-fm-80s-rock.webp",
+      "original": "116x115 PNG",
+      "source": "https://www.best-of-rock.fm/favicon.svg"
+    },
+    {
+      "id": "b35769e2-9067-4543-b3b8-7d82330be816",
+      "name": "Best of Rock FM - Konzertkracher",
+      "file": "de/best-of-rock-fm-konzertkracher.webp",
       "original": "116x115 PNG",
       "source": "https://www.best-of-rock.fm/favicon.svg"
     },
@@ -4572,6 +4607,13 @@
       "id": "0fb97584-068f-4ff8-bb78-03e3f971e4c2",
       "name": "egoFM Sachsen [LQ]",
       "file": "de/egofm-sachsen-lq.webp",
+      "original": "17128x5707 PNG",
+      "source": "https://www.egofm.de/images/site/logo_white.svg"
+    },
+    {
+      "id": "314af1f7-c1fc-48f0-bc4f-b4124e84174e",
+      "name": "egoFM Snow [LQ]",
+      "file": "de/egofm-snow-lq.webp",
       "original": "17128x5707 PNG",
       "source": "https://www.egofm.de/images/site/logo_white.svg"
     },
@@ -6123,6 +6165,13 @@
       "source": "https://gongfm.s3-cdn.welocal.cloud/sources/5fb569ee0751f.svg"
     },
     {
+      "id": "350bad50-8771-4bb4-bb8b-3cfa9721da56",
+      "name": "Gong FM R'n'B",
+      "file": "de/gong-fm-r-n-b.webp",
+      "original": "1920x1920 PNG",
+      "source": "https://gongfm.s3-cdn.welocal.cloud/sources/5fb569edbb92c.svg"
+    },
+    {
       "id": "cc411171-81e1-429b-84ad-9d58065647e5",
       "name": "Gong FM Workout",
       "file": "de/gong-fm-workout.webp",
@@ -7094,6 +7143,13 @@
       "file": "de/leipzig-beatzz.webp",
       "original": "1024x1024 PNG",
       "source": "https://www.leipzig-beatzz.de/beatzz-b-logo-red.png?v=5"
+    },
+    {
+      "id": "8c8c9da9-7316-497a-a6bf-c8260135b1c0",
+      "name": "Life 4 enjoy",
+      "file": "de/life-4-enjoy.webp",
+      "original": "400x150 PNG (upscaled)",
+      "source": "https://img.webme.com/pic/t/testkorn/NEW_L4E_400x150.png"
     },
     {
       "id": "7df59c4b-3059-11e9-8f31-52543be04c81",
@@ -9348,6 +9404,13 @@
       "file": "de/radio-charivari-rosenheim.webp",
       "original": "330x256 PNG (upscaled)",
       "source": "https://radio-charivari.de/images/marketing/allguth-logo.png"
+    },
+    {
+      "id": "590a18a6-aa9a-4d3b-8fa4-901af416a199",
+      "name": "Radio Charivari Würzburg Webradio",
+      "file": "de/radio-charivari-wurzburg-webradio.webp",
+      "original": "1000x1000 JPEG",
+      "source": "https://www.meincharivari.de/storage/thumbs/1000x1000/r:1763546463/dshv8sokevy82.jpg"
     },
     {
       "id": "10e0e6ab-836e-455d-bc32-94699e97bd2f",
