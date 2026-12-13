@@ -143,7 +143,7 @@ This folder grows in state batches. The app repository's `batches/` folder recor
 | TechnikRADIO | `technikradio.webp` | 192x192 PNG (upscaled) | https://technikradio.de/wp-content/uploads/2017/01/android-chrome-192x192.png |
 | Radio Blau mAirList | `radio-blau-mairlist.webp` | 550x280 PNG | https://intern.radioblau.de/static/img/radioblau-logo.svg |
 | SecondRadio | `secondradio.webp` | 512x512 PNG | https://www.secondradio.de/webcfg/SR_Logo_Signet.png |
-| PSR Love-Songs | `radio-psr.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c9/01/13/c9011318-d742-5751-2929-7b000726abe5/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.jpg |
+| PSR Love-Songs | `radio-psr-love-songs.webp` | 512x512 JPEG | https://images.radiopsr.de/files/streams/stream-tile-love-songs.jpg |
 | R.SA Sommer | `r-sa-weihnachtsradio.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0b/a9/70/0ba97041-2ad9-98f4-a578-b89f2c53062d/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.jpg |
 | R.SA Country | `r-sa-weihnachtsradio.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0b/a9/70/0ba97041-2ad9-98f4-a578-b89f2c53062d/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.jpg |
 | radioGAGA | `radiogaga-world-s-first-100-ai-radio.webp` | 192x192 PNG (upscaled) | https://www.radiogaga.ai/favicon-192.png |
