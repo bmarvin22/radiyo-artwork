@@ -4,9 +4,9 @@ These are the official station logos/covers used by the player and station rows.
 Each cover is a 1024 × 1024 WebP. Originals are kept in `source/` for provenance;
 they are not imported by the app.
 
-Rwandan stations are the only stations the app imports bundled artwork for.
-Everything else uses the Radio Browser favicon or the generated cover in
-`components/station-art.tsx`.
+The app imports these covers and also loads them from the artwork CDN. Germany
+has its own set. Every other station uses the Radio Browser favicon or the
+generated cover in `components/station-art.tsx`.
 
 Station logos are trademarks of their owners and are used here for station
 identification only. Sources were checked on 9 December 2026.
