@@ -1721,3 +1721,13 @@ This folder grows in state batches. The app repository's `batches/` folder recor
 | egoFM Hall of Fame [LQ] | `egofm-bayern.webp` | 17128x5707 PNG | https://www.egofm.de/images/site/logo_white.svg |
 | BavariaBeats | `bavariabeats.webp` | 512x512 JPEG | https://bavariabeats.de/wp-content/uploads/2020/08/cropped-Profilbild-Bavaria-Beats-Logo-Pure-small.jpg |
 | Radio 8 - Ansbach DE | `radio-8-ansbach-de.webp` | 512x512 PNG | https://www.radio8.de/storage/thumbs/512x512/r:1518431307/27773.png |
+| WDR 3 | `wdr-3.webp` | 800x800 JPEG | https://www1.wdr.de/radio/wdr3/wdr3logo100~_v-square-m.jpg |
+| 0R - RESTAURANT LOUNGE \|\| Lounge, Jazz, Chill, Soft Music, Background, Acoustic, Easy Listening, Dinner, Relax, Romantic, Smooth, Cafe, Evening, Instrumental, Calm | `0r-restaurant-lounge-lounge-jazz-chill-soft.webp` | 2500x2500 PNG | https://i.ibb.co/xKZ5J8jt/Restaurant-Lounge.png |
+| Radio WAF | `radio-waf.webp` | 180x180 PNG (upscaled) | https://www.radiowaf.de/icons/apple-icon-180.png |
+| WDR COSMO - Live | `wdr-cosmo-live.webp` | 1536x1152 JPEG | https://www1.wdr.de/mediathek/audio/sendereihen-bilder/cosmo-konzerte-sendereihe-108~_v-HintergrundL.jpg |
+| WDR Cosmo Vintage | `wdr-cosmo-vintage.webp` | 1600x900 JPEG | https://www1.wdr.de/radio/cosmo/programm/icons-100~_v-gseagaleriexl.jpg |
+| 12XU | `12xu.webp` | 512x512 PNG | https://onetwoxu.de/wp-content/uploads/2019/04/cropped-logo-new-verspannung-font-square-150.png |
+| Radio Firat FM 87.3 | `radio-firat-fm-87-3.webp` | 512x512 PNG | https://www.firatfm.com/wp-content/themes/firatfm/assets/img/favicon.png |
+| Radio Mixtape - Live | `radio-mixtape-live.webp` | 1400x1400 PNG | https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/rami-10-5.png |
+| Radio Mixtape - Rock Classics | `radio-mixtape-rock-classics.webp` | 1400x1400 PNG | https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/rami-23-5.png |
+| Radio Emscher Lippe Lokalradio | `radio-emscher-lippe-lokalradio.webp` | 512x512 PNG | https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/0166-10-28.png |
