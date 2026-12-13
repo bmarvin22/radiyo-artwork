@@ -1524,6 +1524,13 @@
       "source": "https://i.ibb.co/ZpnRsBPM/Soft-Rock.png"
     },
     {
+      "id": "03f081d4-4b70-46b2-b353-b47b502495b2",
+      "name": "0R - SPA LOUNGE || Relax, Spa, Calm, Meditation, Nature, Ambient, Soft, Yoga, Peaceful, Instrumental, Chill, Wellness, Background, Gentle, Healing",
+      "file": "de/0r-spa-lounge-relax-spa-calm-meditation.webp",
+      "original": "640x640 PNG",
+      "source": "https://i.ibb.co/nMy1KKtY/SPA-LOUNGE.png"
+    },
+    {
       "id": "963eb072-0601-11e8-ae97-52543be04c81",
       "name": "100% Radio-Zoom.de",
       "file": "de/100-radio-zoom-de.webp",
@@ -1972,6 +1979,20 @@
       "source": "https://www.afn.mil/Portals/156/AFN%204Pub%20BY.png?ver=Wl8ep_ARMAfjqjTTj64zfg%3d%3d"
     },
     {
+      "id": "96392379-0601-11e8-ae97-52543be04c81",
+      "name": "AFN 360 Kaiserslautern",
+      "file": "de/afn-360-kaiserslautern.webp",
+      "original": "734x216 PNG (upscaled)",
+      "source": "https://www.afn.mil/Portals/156/AFN%204Pub%20BY.png?ver=Wl8ep_ARMAfjqjTTj64zfg%3d%3d"
+    },
+    {
+      "id": "963c4591-0601-11e8-ae97-52543be04c81",
+      "name": "AFN 360 Spangdahlem",
+      "file": "de/afn-360-kaiserslautern.webp",
+      "original": "734x216 PNG (upscaled)",
+      "source": "https://www.afn.mil/Portals/156/AFN%204Pub%20BY.png?ver=Wl8ep_ARMAfjqjTTj64zfg%3d%3d"
+    },
+    {
       "id": "962580e6-0601-11e8-ae97-52543be04c81",
       "name": "AFN 360 Stuttgart",
       "file": "de/afn-360-stuttgart.webp",
@@ -2182,6 +2203,62 @@
       "source": "https://www.antenne-bethel.de/wp-content/uploads/2020/11/ablogo.png"
     },
     {
+      "id": "304c559f-c65e-4fc5-9484-1b62aa44a5c3",
+      "name": "Antenne Idar-Oberstein",
+      "file": "de/antenne-idar-oberstein.webp",
+      "original": "512x512 PNG",
+      "source": "https://www.antenne-kh.de/wp-content/uploads/2025/06/cropped-Antenne_KH_LOGO-1.png"
+    },
+    {
+      "id": "56d0383a-0070-4262-915c-ff0f8edab892",
+      "name": "Antenne Kaiserslautern",
+      "file": "de/antenne-kaiserslautern.webp",
+      "original": "512x512 PNG",
+      "source": "https://antenne-kl.de/wp-content/uploads/2021/06/cropped-AntenneKaiserslautern_Logo_Playbutton_CMYK-1.png"
+    },
+    {
+      "id": "2ba67ef6-3454-44fd-b88e-d9fc75770883",
+      "name": "Antenne Kaiserslautern",
+      "file": "de/antenne-kaiserslautern.webp",
+      "original": "512x512 PNG",
+      "source": "https://antenne-kl.de/wp-content/uploads/2021/06/cropped-AntenneKaiserslautern_Logo_Playbutton_CMYK-1.png"
+    },
+    {
+      "id": "6c2f7638-d69f-491c-86b4-82a7135fc74b",
+      "name": "Antenne Koblenz",
+      "file": "de/antenne-koblenz.webp",
+      "original": "512x512 PNG",
+      "source": "https://antenne-koblenz.de/wp-content/uploads/2026/08/cropped-TRG-Fav.png"
+    },
+    {
+      "id": "434331f5-867e-4fd5-a45b-335c2ffd10c6",
+      "name": "Antenne Koblenz",
+      "file": "de/antenne-koblenz.webp",
+      "original": "512x512 PNG",
+      "source": "https://antenne-koblenz.de/wp-content/uploads/2026/08/cropped-TRG-Fav.png"
+    },
+    {
+      "id": "a28a0645-1c63-4acd-8ca3-0e2231cd06bb",
+      "name": "Antenne Landau",
+      "file": "de/antenne-pfalz.webp",
+      "original": "512x512 PNG",
+      "source": "https://antenne-landau.de/wp-content/uploads/2026/08/cropped-TRG-Fav.png"
+    },
+    {
+      "id": "957004db-38bc-4424-aff1-372e526e2fff",
+      "name": "Antenne Mainz",
+      "file": "de/antenne-mainz.webp",
+      "original": "2501x2501 PNG",
+      "source": "https://i.ibb.co/xShnZs0C/Ant-MZ-Uplink.png"
+    },
+    {
+      "id": "86b4e063-502a-11ea-b877-52543be04c81",
+      "name": "Antenne Mainz",
+      "file": "de/antenne-mainz.webp",
+      "original": "2501x2501 PNG",
+      "source": "https://i.ibb.co/xShnZs0C/Ant-MZ-Uplink.png"
+    },
+    {
       "id": "d8b8531f-2227-4412-b901-569d4072e63c",
       "name": "Antenne Münster",
       "file": "de/antenne-munster.webp",
@@ -2231,6 +2308,13 @@
       "source": "https://antenne.nrw/wp-content/uploads/2025/07/cropped-ANRW-Favicon.png"
     },
     {
+      "id": "710cc533-e52d-45dc-a70f-080860cae175",
+      "name": "Antenne Pfalz",
+      "file": "de/antenne-pfalz.webp",
+      "original": "512x512 PNG",
+      "source": "https://antenne-landau.de/wp-content/uploads/2026/08/cropped-TRG-Fav.png"
+    },
+    {
       "id": "e1366c5b-50b2-4e85-84d5-141a48af38ab",
       "name": "Antenne Sachsen",
       "file": "de/antenne-sachsen.webp",
@@ -2250,6 +2334,20 @@
       "file": "de/antenne-sauerland.webp",
       "original": "512x512 JPEG",
       "source": "https://antenne-sauerland.de/wp-content/uploads/2024/03/cropped-AN-Logo-Webseite-20012023-512-512.jpg"
+    },
+    {
+      "id": "3aa3210c-ab9f-4acd-8412-36d17bb2764e",
+      "name": "Antenne Trier",
+      "file": "de/antenne-trier.webp",
+      "original": "768x368 PNG",
+      "source": "https://antenne-trier.com/wp-content/uploads/2026/10/fc-logo-w.png"
+    },
+    {
+      "id": "d0591173-a367-480a-a3f6-2035116c6401",
+      "name": "Antenne Trier Das Cityradio",
+      "file": "de/antenne-trier.webp",
+      "original": "768x368 PNG",
+      "source": "https://antenne-trier.com/wp-content/uploads/2026/10/fc-logo-w.png"
     },
     {
       "id": "e2cc6ee5-033c-47ea-9b57-0cddb482121c",
@@ -2588,6 +2686,13 @@
       "source": "https://www.best-of-rock.fm/favicon.svg"
     },
     {
+      "id": "b9dd81da-cde2-4369-8fc4-cae85827d613",
+      "name": "Best of Rock FM Acdc",
+      "file": "de/best-of-rock-fm-acdc.webp",
+      "original": "116x115 PNG",
+      "source": "https://www.best-of-rock.fm/favicon.svg"
+    },
+    {
       "id": "bb6455a9-c747-4471-b56e-3f29942f2771",
       "name": "BFX – CLUB MEETS INDIE",
       "file": "de/bfx-club-meets-indie.webp",
@@ -2600,6 +2705,13 @@
       "file": "de/big-fm-lower-saxony.webp",
       "original": "1024x768 WEBP",
       "source": "https://image.atsw.de/atsw/production/2024-07/bigfm-nisa-web-clean-1600x1600.jpg?crop=1600%2C1200%2C0%2C19&h=&rect=0%2C19%2C1600%2C1200&w=800&width=1024"
+    },
+    {
+      "id": "5855ca57-ae57-4760-9cef-9b869b8ad2dc",
+      "name": "bigFM 2000er",
+      "file": "de/bigfm-2000er.webp",
+      "original": "600x600 WEBP",
+      "source": "https://image.atsw.de/atsw/production/2024-06/bigfm-2000er-web-600x600.jpg"
     },
     {
       "id": "1ae13e15-be04-4cc1-9b81-c466e8f09a63",
@@ -2784,6 +2896,13 @@
       "source": "https://image.atsw.de/atsw/production/2024-07/bigfm_rheinland-pfalz_600x600_px.jpg"
     },
     {
+      "id": "96303577-0601-11e8-ae97-52543be04c81",
+      "name": "bigFM Rheinland-Pfalz",
+      "file": "de/bigfm-rheinland-pfalz.webp",
+      "original": "600x600 WEBP",
+      "source": "https://image.atsw.de/atsw/production/2024-07/bigfm_rheinland-pfalz_600x600_px.jpg"
+    },
+    {
       "id": "68138e49-b427-4ee1-8e12-f3babe0dfaff",
       "name": "bigFM Rihanna",
       "file": "de/bigfm-rihanna.webp",
@@ -2873,6 +2992,13 @@
       "file": "de/bomfisch-radio.webp",
       "original": "180x180 PNG (upscaled)",
       "source": "https://www.bomfisch.de/apple-touch-icon.png"
+    },
+    {
+      "id": "72bf0235-1908-42b4-9acd-baf1dc9881a8",
+      "name": "Bonn Rhein Sieg direkt",
+      "file": "de/bonn-rhein-sieg-direkt.webp",
+      "original": "1400x1400 PNG",
+      "source": "https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/0143-24-5.png"
     },
     {
       "id": "5b215f1c-5d21-49fe-8458-f9e447784da2",
@@ -3139,6 +3265,13 @@
       "file": "de/dance-wave.webp",
       "original": "1024x1024 PNG",
       "source": "https://dancewave.online/dw_logo.png"
+    },
+    {
+      "id": "f055b658-4fd9-49f2-818b-821bbb216e16",
+      "name": "DBERG",
+      "file": "de/dberg.webp",
+      "original": "1254x1254 PNG",
+      "source": "https://assets.laut.fm/c22eb7acd4cf777301574a31aa848951"
     },
     {
       "id": "a4a3521c-8b61-4fca-8a6d-45e5105e4c02",
@@ -3538,6 +3671,20 @@
       "file": "de/egofm.webp",
       "original": "17128x5707 PNG",
       "source": "https://www.egofm.de/images/site/logo_white.svg"
+    },
+    {
+      "id": "0a9e232d-f9e3-4f9f-bd65-832f18882524",
+      "name": "Eifel 3 Radio",
+      "file": "de/eifel-3-radio.webp",
+      "original": "250x250 WEBP (upscaled)",
+      "source": "https://myonlineradio.de/public/uploads/radio_img/eifeldrei-radio/play_250_250.webp"
+    },
+    {
+      "id": "058e0397-4bc3-4618-a8df-6d81da8abbff",
+      "name": "Eifelsucht",
+      "file": "de/eifelsucht.webp",
+      "original": "1200x1200 PNG",
+      "source": "https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png"
     },
     {
       "id": "24be25e7-bb5d-4f18-a0ff-43bd993ebabb",
@@ -4814,6 +4961,13 @@
       "source": "https://www.fullbeansradio.com/assets/graphics/favicon/apple-touch-icon.png?v=20261110"
     },
     {
+      "id": "8ba9281c-f9d9-442a-b227-11e590a7c396",
+      "name": "Gässjer FM",
+      "file": "de/gassjer-fm.webp",
+      "original": "1200x1200 PNG",
+      "source": "https://gaessjer.live/favicon.png"
+    },
+    {
       "id": "5b733e6b-452e-4e03-b450-c442653d0c4c",
       "name": "Gewandhaus Radio",
       "file": "de/gewandhaus-radio.webp",
@@ -4868,6 +5022,13 @@
       "file": "de/gong-fm-workout.webp",
       "original": "1920x1920 PNG",
       "source": "https://gongfm.s3-cdn.welocal.cloud/sources/5fb569ee0335d.svg"
+    },
+    {
+      "id": "0f2e437a-fd43-48d0-ac26-4c84f83ef05b",
+      "name": "Gute Laune Welle",
+      "file": "de/gute-laune-welle.webp",
+      "original": "7680x7680 JPEG",
+      "source": "https://gutelaunewelle.de/GLW-Logo-SchwarzerHG-7680x7680-8K.jpg"
     },
     {
       "id": "d9f4701e-3058-11e9-8f31-52543be04c81",
@@ -5206,6 +5367,13 @@
       "source": "https://assets.laut.fm/556edfa6b0f982dec8a2ba457dc1b440?t=_640x640"
     },
     {
+      "id": "60f558e0-b37d-4f3f-a6d2-68d93ccb0dcb",
+      "name": "Kingdub TV",
+      "file": "de/kingdub-tv.webp",
+      "original": "128x128 PNG",
+      "source": "https://kingdub.tv/favicon.ico"
+    },
+    {
       "id": "78b8b1d9-e178-48bd-889b-a20d5fe7679f",
       "name": "Kiss FM DeutschRap",
       "file": "de/kiss-fm-deutschrap.webp",
@@ -5346,6 +5514,13 @@
       "source": "https://l-unico.uni-paderborn.de/wp-content/uploads/2016/05/cropped-LUniCo-icon.png"
     },
     {
+      "id": "78012206-1aa1-11e9-a80b-52543be04c81",
+      "name": "MANGORADIO",
+      "file": "de/mangoradio.webp",
+      "original": "2000×2000 WEBP",
+      "source": "https://mangoradio.de/wp-content/uploads/Logo.webp"
+    },
+    {
       "id": "46e66ba6-b04e-4f5d-8638-d8b3dc7e8cd1",
       "name": "max neo (MP3 HQ)",
       "file": "de/max-neo-mp3-hq.webp",
@@ -5358,6 +5533,20 @@
       "file": "de/maximal-radio.webp",
       "original": "512x512 PNG",
       "source": "https://www.maximal-radio.de/storage/thumbs/512x512/r:1718618453/b2a0c0l3pe4ia.png"
+    },
+    {
+      "id": "69064049-d6e0-4fcb-bfed-21314cf712cb",
+      "name": "MBG Neuwied-Gladbach",
+      "file": "de/mbg-neuwied-gladbach.webp",
+      "original": "512x512 PNG",
+      "source": "https://mbg-gladbach.de/wp-content/uploads/2023/06/cropped-favicon-mbg-1.png"
+    },
+    {
+      "id": "c5d38084-20f0-407b-bd2b-7c8f8302579b",
+      "name": "MBG Neuwied-Gladbach",
+      "file": "de/mbg-neuwied-gladbach.webp",
+      "original": "512x512 PNG",
+      "source": "https://mbg-gladbach.de/wp-content/uploads/2023/06/cropped-favicon-mbg-1.png"
     },
     {
       "id": "ecb3dcc6-a8a5-4638-b29a-a0f8a033cf45",
@@ -5484,6 +5673,13 @@
       "file": "de/hitradio-germany.webp",
       "original": "1140x1140 PNG",
       "source": "https://hitradiogermany.net/wp-content/uploads/2019/02/Logo-Germany-Icon-1.png"
+    },
+    {
+      "id": "c58b01f3-6450-47d8-a603-999e891404d2",
+      "name": "Metropol FM Koblenz",
+      "file": "de/metropol-fm-koblenz.webp",
+      "original": "602x172 PNG",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/1/15/Metropol_FM.svg"
     },
     {
       "id": "de21b5f0-899c-4d2f-b2b8-46b02991fc80",
@@ -5729,6 +5925,20 @@
       "file": "de/nerds-and-geeks-the-station-128kbps.webp",
       "original": "512x512 PNG",
       "source": "https://the.nag.zone/wp-content/uploads/2018/01/nag_the_station1.png"
+    },
+    {
+      "id": "4cda08b9-f63c-41a8-97bd-538dd9d06780",
+      "name": "NeuwiedFM",
+      "file": "de/neuwiedfm-oldies.webp",
+      "original": "512x512 PNG",
+      "source": "https://neuwiedfm.de/logo-512.png"
+    },
+    {
+      "id": "4315937a-2789-4641-8a7b-47f8ff096508",
+      "name": "NeuwiedFM Oldies",
+      "file": "de/neuwiedfm-oldies.webp",
+      "original": "512x512 PNG",
+      "source": "https://neuwiedfm.de/logo-512.png"
     },
     {
       "id": "eb77cd7c-74ad-48ae-b624-5e2950d26001",
@@ -7138,6 +7348,13 @@
       "source": "https://home-of-rock.de/wp-content/uploads/2018/03/cropped-Home-of-Rock.png"
     },
     {
+      "id": "d5757ce8-2465-4349-b5fb-23fdd9014a20",
+      "name": "Radio Idar-Oberstein",
+      "file": "de/antenne-idar-oberstein.webp",
+      "original": "512x512 PNG",
+      "source": "https://www.antenne-kh.de/wp-content/uploads/2025/06/cropped-Antenne_KH_LOGO-1.png"
+    },
+    {
       "id": "5b45edfd-577e-4bcc-9800-34b7bb02ddbd",
       "name": "Radio IN",
       "file": "de/radio-in.webp",
@@ -7164,6 +7381,20 @@
       "file": "de/radio-jodlerwirt.webp",
       "original": "270x270 GIF (upscaled)",
       "source": "https://www-static.radio-jodlerwirt.de/wp-content/uploads/2016/09/cropped-logo-1-270x270.gif?media=1791324462"
+    },
+    {
+      "id": "de54a47b-fe02-4983-85b3-21327a448c38",
+      "name": "Radio Joystick | JOY",
+      "file": "de/radio-joystick-laut-fm-joy.webp",
+      "original": "512x512 JPEG",
+      "source": "https://radiojoystick.de/wp-content/uploads/2024/06/cropped-cropped-cropped-CPS-Logo_n.jpg"
+    },
+    {
+      "id": "001906c3-d133-4bea-b37c-90c177aded67",
+      "name": "Radio Joystick | laut.fm/joy",
+      "file": "de/radio-joystick-laut-fm-joy.webp",
+      "original": "512x512 JPEG",
+      "source": "https://radiojoystick.de/wp-content/uploads/2024/06/cropped-cropped-cropped-CPS-Logo_n.jpg"
     },
     {
       "id": "b1b238a8-c431-4caa-8664-dc7f5413d326",
@@ -7395,6 +7626,20 @@
       "file": "de/radio-nrw.webp",
       "original": "1000x1000 PNG",
       "source": "https://radionrw.de/assets/uploads/icon/favicon.svg"
+    },
+    {
+      "id": "90c7063d-99b2-4111-89e9-dfce38bb20e4",
+      "name": "Radio Nürburgring @RPR1.",
+      "file": "de/rpr1-koblenz.webp",
+      "original": "1024x768 WEBP",
+      "source": "https://image.atsw.de/atsw/production/2026-07/rpr1_dab_1200x1200.jpg?crop=1200%2C900%2C0%2C42&h=&rect=0%2C42%2C1200%2C900&w=800&width=1024"
+    },
+    {
+      "id": "b545963a-a34d-4625-8dd8-151d927b79a6",
+      "name": "Radio Nürburgring powered by RPR1.",
+      "file": "de/rpr1-koblenz.webp",
+      "original": "1024x768 WEBP",
+      "source": "https://image.atsw.de/atsw/production/2026-07/rpr1_dab_1200x1200.jpg?crop=1200%2C900%2C0%2C42&h=&rect=0%2C42%2C1200%2C900&w=800&width=1024"
     },
     {
       "id": "3d31a6c8-be0d-4d02-8f0f-0e2b80f6adb5",
@@ -8174,6 +8419,13 @@
       "source": "https://radio-victoria.com/wp-content/uploads/2025/03/logo-sq-noframe.png"
     },
     {
+      "id": "9bd539a1-8c3a-47ac-851e-9eebe1c17fed",
+      "name": "Radio Weinstrasse",
+      "file": "de/radio-weinstrasse.webp",
+      "original": "600x600 WEBP",
+      "source": "https://image.atsw.de/atsw/production/2024-03/rw_aggregatoren_600x600pxl.jpg"
+    },
+    {
       "id": "980e280b-bc91-4029-aacd-d2fdc03eb40b",
       "name": "Radio Welle Landsberg",
       "file": "de/radio-welle-landsberg.webp",
@@ -8741,6 +8993,34 @@
       "source": "https://www.radiorockcorner.de/index-Dateien/image707.png"
     },
     {
+      "id": "9608fe3e-8aaa-4efe-89ba-363a56a183e7",
+      "name": "Rockland Radio - Linz / Remagen",
+      "file": "de/rockland-radio-linz-remagen.webp",
+      "original": "600x600 PNG",
+      "source": "https://assets.radioplayer.org/276/276318/600/600/lqv11z2p.png"
+    },
+    {
+      "id": "39a48c87-7226-4438-927b-80b1aa1be819",
+      "name": "Rockland Radio - Trier",
+      "file": "de/rockland-radio-mainz-wiesbaden.webp",
+      "original": "595x596 PNG",
+      "source": "https://www.rockland.de/fileadmin/footer-logos/DSN.svg"
+    },
+    {
+      "id": "2fde4ed1-c69d-470d-b192-faa35f330792",
+      "name": "Rockland Radio Koblenz",
+      "file": "de/rockland-radio-mainz-wiesbaden.webp",
+      "original": "595x596 PNG",
+      "source": "https://www.rockland.de/fileadmin/footer-logos/DSN.svg"
+    },
+    {
+      "id": "0ef40a00-d212-4799-bad8-ef7c0e89b100",
+      "name": "Rockland Radio Mainz-Wiesbaden",
+      "file": "de/rockland-radio-mainz-wiesbaden.webp",
+      "original": "595x596 PNG",
+      "source": "https://www.rockland.de/fileadmin/footer-logos/DSN.svg"
+    },
+    {
       "id": "d000b094-269a-4235-8c48-95a432df584e",
       "name": "rockradio.de",
       "file": "de/rockradio-de.webp",
@@ -8751,6 +9031,461 @@
       "id": "5f925448-7729-4425-999f-2c634b1fa951",
       "name": "RPR 1",
       "file": "de/rpr-1.webp",
+      "original": "1024x768 WEBP",
+      "source": "https://image.atsw.de/atsw/production/2026-07/rpr1_dab_1200x1200.jpg?crop=1200%2C900%2C0%2C42&h=&rect=0%2C42%2C1200%2C900&w=800&width=1024"
+    },
+    {
+      "id": "a414888a-ba61-49dc-ba8b-97ce8246a5ad",
+      "name": "RPR1",
+      "file": "de/rpr1-koblenz.webp",
+      "original": "1024x768 WEBP",
+      "source": "https://image.atsw.de/atsw/production/2026-07/rpr1_dab_1200x1200.jpg?crop=1200%2C900%2C0%2C42&h=&rect=0%2C42%2C1200%2C900&w=800&width=1024"
+    },
+    {
+      "id": "58a162ca-7915-482c-afc7-01fd8a7a1539",
+      "name": "RPR1. - Koblenz",
+      "file": "de/rpr1-koblenz.webp",
+      "original": "1024x768 WEBP",
+      "source": "https://image.atsw.de/atsw/production/2026-07/rpr1_dab_1200x1200.jpg?crop=1200%2C900%2C0%2C42&h=&rect=0%2C42%2C1200%2C900&w=800&width=1024"
+    },
+    {
+      "id": "0696cc0c-114f-490c-9418-55f1593ddee1",
+      "name": "RPR1. - Yoga Sounds",
+      "file": "de/rpr1-koblenz.webp",
+      "original": "1024x768 WEBP",
+      "source": "https://image.atsw.de/atsw/production/2026-07/rpr1_dab_1200x1200.jpg?crop=1200%2C900%2C0%2C42&h=&rect=0%2C42%2C1200%2C900&w=800&width=1024"
+    },
+    {
+      "id": "8c068417-3b71-11ea-8dd7-52543be04c81",
+      "name": "RPR1. 2000er Dance",
+      "file": "de/rpr1-koblenz.webp",
+      "original": "1024x768 WEBP",
+      "source": "https://image.atsw.de/atsw/production/2026-07/rpr1_dab_1200x1200.jpg?crop=1200%2C900%2C0%2C42&h=&rect=0%2C42%2C1200%2C900&w=800&width=1024"
+    },
+    {
+      "id": "fcab35fc-6539-4cfc-9824-e2cdf25ea53a",
+      "name": "RPR1. 2000er Pop",
+      "file": "de/rpr1-koblenz.webp",
+      "original": "1024x768 WEBP",
+      "source": "https://image.atsw.de/atsw/production/2026-07/rpr1_dab_1200x1200.jpg?crop=1200%2C900%2C0%2C42&h=&rect=0%2C42%2C1200%2C900&w=800&width=1024"
+    },
+    {
+      "id": "202dd3b9-3b71-11ea-8dd7-52543be04c81",
+      "name": "RPR1. 2000er Rock",
+      "file": "de/rpr1-koblenz.webp",
+      "original": "1024x768 WEBP",
+      "source": "https://image.atsw.de/atsw/production/2026-07/rpr1_dab_1200x1200.jpg?crop=1200%2C900%2C0%2C42&h=&rect=0%2C42%2C1200%2C900&w=800&width=1024"
+    },
+    {
+      "id": "1ef8c3ff-ad1d-4c16-a623-5e16331d5d89",
+      "name": "RPR1. 2010er",
+      "file": "de/rpr1-2010er.webp",
+      "original": "1600x1600 WEBP",
+      "source": "https://image.atsw.de/atsw/production/2022-12/1600x1600_4.jpg"
+    },
+    {
+      "id": "5b234e23-cbf1-4fbd-956b-981d05ae4895",
+      "name": "RPR1. 70er",
+      "file": "de/rpr1-koblenz.webp",
+      "original": "1024x768 WEBP",
+      "source": "https://image.atsw.de/atsw/production/2026-07/rpr1_dab_1200x1200.jpg?crop=1200%2C900%2C0%2C42&h=&rect=0%2C42%2C1200%2C900&w=800&width=1024"
+    },
+    {
+      "id": "a77732cf-3b6f-11ea-8dd7-52543be04c81",
+      "name": "RPR1. 70er Rock",
+      "file": "de/rpr1-koblenz.webp",
+      "original": "1024x768 WEBP",
+      "source": "https://image.atsw.de/atsw/production/2026-07/rpr1_dab_1200x1200.jpg?crop=1200%2C900%2C0%2C42&h=&rect=0%2C42%2C1200%2C900&w=800&width=1024"
+    },
+    {
+      "id": "a5e81303-c397-462a-adc0-b9c2ecf51d65",
+      "name": "RPR1. 70er Rock",
+      "file": "de/rpr1-koblenz.webp",
+      "original": "1024x768 WEBP",
+      "source": "https://image.atsw.de/atsw/production/2026-07/rpr1_dab_1200x1200.jpg?crop=1200%2C900%2C0%2C42&h=&rect=0%2C42%2C1200%2C900&w=800&width=1024"
+    },
+    {
+      "id": "8723093e-ce90-48cd-b8df-1fa3f426ce1c",
+      "name": "RPR1. 80er",
+      "file": "de/rpr1-koblenz.webp",
+      "original": "1024x768 WEBP",
+      "source": "https://image.atsw.de/atsw/production/2026-07/rpr1_dab_1200x1200.jpg?crop=1200%2C900%2C0%2C42&h=&rect=0%2C42%2C1200%2C900&w=800&width=1024"
+    },
+    {
+      "id": "f2bceb1e-3b6f-11ea-8dd7-52543be04c81",
+      "name": "RPR1. 80er Rock",
+      "file": "de/rpr1-koblenz.webp",
+      "original": "1024x768 WEBP",
+      "source": "https://image.atsw.de/atsw/production/2026-07/rpr1_dab_1200x1200.jpg?crop=1200%2C900%2C0%2C42&h=&rect=0%2C42%2C1200%2C900&w=800&width=1024"
+    },
+    {
+      "id": "eca0ee0f-3ea9-4487-a2cc-866f9c0925f5",
+      "name": "RPR1. 80er Rock",
+      "file": "de/rpr1-koblenz.webp",
+      "original": "1024x768 WEBP",
+      "source": "https://image.atsw.de/atsw/production/2026-07/rpr1_dab_1200x1200.jpg?crop=1200%2C900%2C0%2C42&h=&rect=0%2C42%2C1200%2C900&w=800&width=1024"
+    },
+    {
+      "id": "81732526-3b70-11ea-8dd7-52543be04c81",
+      "name": "RPR1. 90er Dance",
+      "file": "de/rpr1-koblenz.webp",
+      "original": "1024x768 WEBP",
+      "source": "https://image.atsw.de/atsw/production/2026-07/rpr1_dab_1200x1200.jpg?crop=1200%2C900%2C0%2C42&h=&rect=0%2C42%2C1200%2C900&w=800&width=1024"
+    },
+    {
+      "id": "f2d4e22f-562d-409e-8b4d-bcd64876da91",
+      "name": "RPR1. 90er Dance",
+      "file": "de/rpr1-koblenz.webp",
+      "original": "1024x768 WEBP",
+      "source": "https://image.atsw.de/atsw/production/2026-07/rpr1_dab_1200x1200.jpg?crop=1200%2C900%2C0%2C42&h=&rect=0%2C42%2C1200%2C900&w=800&width=1024"
+    },
+    {
+      "id": "b7c9c744-cff4-4e3b-bfaa-21fad2d05f44",
+      "name": "RPR1. 90er Pop",
+      "file": "de/rpr1-koblenz.webp",
+      "original": "1024x768 WEBP",
+      "source": "https://image.atsw.de/atsw/production/2026-07/rpr1_dab_1200x1200.jpg?crop=1200%2C900%2C0%2C42&h=&rect=0%2C42%2C1200%2C900&w=800&width=1024"
+    },
+    {
+      "id": "5208d5e7-3b70-11ea-8dd7-52543be04c81",
+      "name": "RPR1. 90er Rock",
+      "file": "de/rpr1-koblenz.webp",
+      "original": "1024x768 WEBP",
+      "source": "https://image.atsw.de/atsw/production/2026-07/rpr1_dab_1200x1200.jpg?crop=1200%2C900%2C0%2C42&h=&rect=0%2C42%2C1200%2C900&w=800&width=1024"
+    },
+    {
+      "id": "aa33176f-3b70-11ea-8dd7-52543be04c81",
+      "name": "RPR1. 90er Trash",
+      "file": "de/rpr1-koblenz.webp",
+      "original": "1024x768 WEBP",
+      "source": "https://image.atsw.de/atsw/production/2026-07/rpr1_dab_1200x1200.jpg?crop=1200%2C900%2C0%2C42&h=&rect=0%2C42%2C1200%2C900&w=800&width=1024"
+    },
+    {
+      "id": "f3c90cab-0cca-4fed-bda6-faadf83f9ded",
+      "name": "RPR1. Acoustic",
+      "file": "de/rpr1-koblenz.webp",
+      "original": "1024x768 WEBP",
+      "source": "https://image.atsw.de/atsw/production/2026-07/rpr1_dab_1200x1200.jpg?crop=1200%2C900%2C0%2C42&h=&rect=0%2C42%2C1200%2C900&w=800&width=1024"
+    },
+    {
+      "id": "a1802496-bcf5-11e9-acb2-52543be04c81",
+      "name": "RPR1. Acoustic",
+      "file": "de/rpr1-koblenz.webp",
+      "original": "1024x768 WEBP",
+      "source": "https://image.atsw.de/atsw/production/2026-07/rpr1_dab_1200x1200.jpg?crop=1200%2C900%2C0%2C42&h=&rect=0%2C42%2C1200%2C900&w=800&width=1024"
+    },
+    {
+      "id": "f0f7aea7-bcf5-11e9-acb2-52543be04c81",
+      "name": "RPR1. Acoustic",
+      "file": "de/rpr1-koblenz.webp",
+      "original": "1024x768 WEBP",
+      "source": "https://image.atsw.de/atsw/production/2026-07/rpr1_dab_1200x1200.jpg?crop=1200%2C900%2C0%2C42&h=&rect=0%2C42%2C1200%2C900&w=800&width=1024"
+    },
+    {
+      "id": "f0a7f541-e5cd-4f9a-92b0-4112365b9466",
+      "name": "RPR1. Apré Ski & Ballermann",
+      "file": "de/rpr1-koblenz.webp",
+      "original": "1024x768 WEBP",
+      "source": "https://image.atsw.de/atsw/production/2026-07/rpr1_dab_1200x1200.jpg?crop=1200%2C900%2C0%2C42&h=&rect=0%2C42%2C1200%2C900&w=800&width=1024"
+    },
+    {
+      "id": "e031c378-ab21-11e9-88f4-52543be04c81",
+      "name": "RPR1. Best of 80s",
+      "file": "de/rpr1-best-of-80s.webp",
+      "original": "1024x768 WEBP",
+      "source": "https://image.atsw.de/atsw/production/2025-10/1200x1200pxl_80er.jpg?crop=1200%2C900%2Ccenter%2Cmiddle&h=&rect=center%2Cmiddle%2C1200%2C900&w=800&width=1024"
+    },
+    {
+      "id": "0d5029eb-ab22-11e9-88f4-52543be04c81",
+      "name": "RPR1. Best of 80s",
+      "file": "de/rpr1-best-of-80s.webp",
+      "original": "1024x768 WEBP",
+      "source": "https://image.atsw.de/atsw/production/2025-10/1200x1200pxl_80er.jpg?crop=1200%2C900%2Ccenter%2Cmiddle&h=&rect=center%2Cmiddle%2C1200%2C900&w=800&width=1024"
+    },
+    {
+      "id": "f80bd68c-5c84-4e2b-9356-f59c1ab212ee",
+      "name": "RPR1. Chillout",
+      "file": "de/rpr1-koblenz.webp",
+      "original": "1024x768 WEBP",
+      "source": "https://image.atsw.de/atsw/production/2026-07/rpr1_dab_1200x1200.jpg?crop=1200%2C900%2C0%2C42&h=&rect=0%2C42%2C1200%2C900&w=800&width=1024"
+    },
+    {
+      "id": "7ff0e3fe-ab2b-11e9-88f4-52543be04c81",
+      "name": "RPR1. Chilloutzone",
+      "file": "de/rpr1-chilloutzone.webp",
+      "original": "1024x768 WEBP",
+      "source": "https://image.atsw.de/atsw/production/2025-10/1200x1200pxl_chilloutzone.jpg?crop=1200%2C900%2Ccenter%2Cmiddle&h=&rect=center%2Cmiddle%2C1200%2C900&w=800&width=1024"
+    },
+    {
+      "id": "ab871e74-aaee-11e9-88f4-52543be04c81",
+      "name": "RPR1. Chilloutzone",
+      "file": "de/rpr1-chilloutzone.webp",
+      "original": "1024x768 WEBP",
+      "source": "https://image.atsw.de/atsw/production/2025-10/1200x1200pxl_chilloutzone.jpg?crop=1200%2C900%2Ccenter%2Cmiddle&h=&rect=center%2Cmiddle%2C1200%2C900&w=800&width=1024"
+    },
+    {
+      "id": "488a0863-c3a2-4ec3-b4e4-d2ded11b41e8",
+      "name": "RPR1. Country",
+      "file": "de/rpr1-koblenz.webp",
+      "original": "1024x768 WEBP",
+      "source": "https://image.atsw.de/atsw/production/2026-07/rpr1_dab_1200x1200.jpg?crop=1200%2C900%2C0%2C42&h=&rect=0%2C42%2C1200%2C900&w=800&width=1024"
+    },
+    {
+      "id": "1bc4c867-be16-471b-9ba2-9a489c07f2a9",
+      "name": "RPR1. Deutschpop",
+      "file": "de/rpr1-koblenz.webp",
+      "original": "1024x768 WEBP",
+      "source": "https://image.atsw.de/atsw/production/2026-07/rpr1_dab_1200x1200.jpg?crop=1200%2C900%2C0%2C42&h=&rect=0%2C42%2C1200%2C900&w=800&width=1024"
+    },
+    {
+      "id": "4d5545c1-8ea3-437c-971e-4f3832dabb15",
+      "name": "RPR1. Flashback",
+      "file": "de/rpr1-flashback.webp",
+      "original": "600x600 WEBP",
+      "source": "https://image.atsw.de/atsw/production/2024-06/rpr1_flashback_600x600.jpg"
+    },
+    {
+      "id": "ee587805-11d2-4d3a-b676-8121e149b0ff",
+      "name": "RPR1. Heavy Metal",
+      "file": "de/rpr1-koblenz.webp",
+      "original": "1024x768 WEBP",
+      "source": "https://image.atsw.de/atsw/production/2026-07/rpr1_dab_1200x1200.jpg?crop=1200%2C900%2C0%2C42&h=&rect=0%2C42%2C1200%2C900&w=800&width=1024"
+    },
+    {
+      "id": "67c48925-e57f-46fe-8989-320096e5a4b9",
+      "name": "RPR1. Hip-Hop",
+      "file": "de/rpr1-koblenz.webp",
+      "original": "1024x768 WEBP",
+      "source": "https://image.atsw.de/atsw/production/2026-07/rpr1_dab_1200x1200.jpg?crop=1200%2C900%2C0%2C42&h=&rect=0%2C42%2C1200%2C900&w=800&width=1024"
+    },
+    {
+      "id": "a902c867-ee36-49c3-8ea8-fe1009d102ed",
+      "name": "RPR1. Kaiserslautern",
+      "file": "de/rpr1-koblenz.webp",
+      "original": "1024x768 WEBP",
+      "source": "https://image.atsw.de/atsw/production/2026-07/rpr1_dab_1200x1200.jpg?crop=1200%2C900%2C0%2C42&h=&rect=0%2C42%2C1200%2C900&w=800&width=1024"
+    },
+    {
+      "id": "82ebafb0-e192-40c5-abea-02834259f01d",
+      "name": "RPR1. Kinderlieder",
+      "file": "de/rpr1-kinderlieder.webp",
+      "original": "600x600 WEBP",
+      "source": "https://image.atsw.de/atsw/production/2024-07/cover600x600.jpg"
+    },
+    {
+      "id": "bc90c1c2-3b77-42af-a9ad-183e8b61380c",
+      "name": "RPR1. Koblenz",
+      "file": "de/rpr1-koblenz.webp",
+      "original": "1024x768 WEBP",
+      "source": "https://image.atsw.de/atsw/production/2026-07/rpr1_dab_1200x1200.jpg?crop=1200%2C900%2C0%2C42&h=&rect=0%2C42%2C1200%2C900&w=800&width=1024"
+    },
+    {
+      "id": "a67ab6d2-d217-41f0-bb3b-d56d47f6af1d",
+      "name": "RPR1. Köln",
+      "file": "de/rpr1-koblenz.webp",
+      "original": "1024x768 WEBP",
+      "source": "https://image.atsw.de/atsw/production/2026-07/rpr1_dab_1200x1200.jpg?crop=1200%2C900%2C0%2C42&h=&rect=0%2C42%2C1200%2C900&w=800&width=1024"
+    },
+    {
+      "id": "f1367fab-ab0e-11e9-88f4-52543be04c81",
+      "name": "RPR1. Köln/Bonn",
+      "file": "de/rpr1-koln-bonn.webp",
+      "original": "1024x768 WEBP",
+      "source": "https://image.atsw.de/atsw/production/2025-10/1200x1200pxl_koln.jpg?crop=1200%2C900%2Ccenter%2Cmiddle&h=&rect=center%2Cmiddle%2C1200%2C900&w=800&width=1024"
+    },
+    {
+      "id": "ce67c602-ab0e-11e9-88f4-52543be04c81",
+      "name": "RPR1. Köln/Bonn",
+      "file": "de/rpr1-koln-bonn.webp",
+      "original": "1024x768 WEBP",
+      "source": "https://image.atsw.de/atsw/production/2025-10/1200x1200pxl_koln.jpg?crop=1200%2C900%2Ccenter%2Cmiddle&h=&rect=center%2Cmiddle%2C1200%2C900&w=800&width=1024"
+    },
+    {
+      "id": "3a6f3b1f-358b-4878-b62d-fc7f1f81e9ed",
+      "name": "RPR1. Kölner Karneval",
+      "file": "de/rpr1-kolner-karneval.webp",
+      "original": "600x600 JPEG",
+      "source": "https://image.atsw.de/atsw/production/2022-11/K%C3%B6lnerKarneval600x600.jpg"
+    },
+    {
+      "id": "4b19c62b-5adb-4e68-8f15-526f7a440ebe",
+      "name": "RPR1. Kuschelrock",
+      "file": "de/rpr1-koblenz.webp",
+      "original": "1024x768 WEBP",
+      "source": "https://image.atsw.de/atsw/production/2026-07/rpr1_dab_1200x1200.jpg?crop=1200%2C900%2C0%2C42&h=&rect=0%2C42%2C1200%2C900&w=800&width=1024"
+    },
+    {
+      "id": "34358081-3b72-11ea-8dd7-52543be04c81",
+      "name": "RPR1. Liedergut",
+      "file": "de/rpr1-koblenz.webp",
+      "original": "1024x768 WEBP",
+      "source": "https://image.atsw.de/atsw/production/2026-07/rpr1_dab_1200x1200.jpg?crop=1200%2C900%2C0%2C42&h=&rect=0%2C42%2C1200%2C900&w=800&width=1024"
+    },
+    {
+      "id": "1bf7c66f-17fe-4435-97d2-cc5360e944d4",
+      "name": "RPR1. Ludwigshafen",
+      "file": "de/rpr1-koblenz.webp",
+      "original": "1024x768 WEBP",
+      "source": "https://image.atsw.de/atsw/production/2026-07/rpr1_dab_1200x1200.jpg?crop=1200%2C900%2C0%2C42&h=&rect=0%2C42%2C1200%2C900&w=800&width=1024"
+    },
+    {
+      "id": "98066fcc-5565-4f60-bc83-095bb9d3e2b2",
+      "name": "RPR1. Mainz",
+      "file": "de/rpr1-koblenz.webp",
+      "original": "1024x768 WEBP",
+      "source": "https://image.atsw.de/atsw/production/2026-07/rpr1_dab_1200x1200.jpg?crop=1200%2C900%2C0%2C42&h=&rect=0%2C42%2C1200%2C900&w=800&width=1024"
+    },
+    {
+      "id": "0cc52c3a-aaee-11e9-88f4-52543be04c81",
+      "name": "RPR1. Mainz/Frankfurt",
+      "file": "de/rpr1-mainz-frankfurt.webp",
+      "original": "1024x768 WEBP",
+      "source": "https://image.atsw.de/atsw/production/2025-10/1200x1200pxl_mainz.jpg?crop=1200%2C900%2Ccenter%2Cmiddle&h=&rect=center%2Cmiddle%2C1200%2C900&w=800&width=1024"
+    },
+    {
+      "id": "9cd13c61-aad8-11e9-88f4-52543be04c81",
+      "name": "RPR1. Mainz/Frankfurt",
+      "file": "de/rpr1-mainz-frankfurt.webp",
+      "original": "1024x768 WEBP",
+      "source": "https://image.atsw.de/atsw/production/2025-10/1200x1200pxl_mainz.jpg?crop=1200%2C900%2Ccenter%2Cmiddle&h=&rect=center%2Cmiddle%2C1200%2C900&w=800&width=1024"
+    },
+    {
+      "id": "56288853-4a45-4c30-9a86-0a988508a40d",
+      "name": "RPR1. Modern Pop",
+      "file": "de/rpr1-modern-pop.webp",
+      "original": "1600x1600 WEBP",
+      "source": "https://image.atsw.de/atsw/production/2023-04/RPR1_ModernPop_600x600.jpg"
+    },
+    {
+      "id": "595a9b83-093a-4345-9bcd-5a3902ebe95c",
+      "name": "RPR1. Music made in Germany",
+      "file": "de/rpr1-music-made-in-germany.webp",
+      "original": "1200x1200 WEBP",
+      "source": "https://image.atsw.de/atsw/production/2025-01/1200_x_1200.jpg"
+    },
+    {
+      "id": "35aa04f3-f552-4d91-a9b0-0385791584b7",
+      "name": "RPR1. Musik-Bar",
+      "file": "de/rpr1-musik-bar.webp",
+      "original": "600x600 WEBP",
+      "source": "https://image.atsw.de/atsw/production/2025-10/600x600pxl_musik-bar.jpg"
+    },
+    {
+      "id": "36fbac9c-0768-4749-b355-c43d4a092432",
+      "name": "RPR1. NDW",
+      "file": "de/rpr1-koblenz.webp",
+      "original": "1024x768 WEBP",
+      "source": "https://image.atsw.de/atsw/production/2026-07/rpr1_dab_1200x1200.jpg?crop=1200%2C900%2C0%2C42&h=&rect=0%2C42%2C1200%2C900&w=800&width=1024"
+    },
+    {
+      "id": "0e12d549-744a-4d44-affb-8205ea896774",
+      "name": "RPR1. Nur die Musik",
+      "file": "de/rpr1-nur-die-musik.webp",
+      "original": "600x600 WEBP",
+      "source": "https://image.atsw.de/atsw/production/2024-06/rpr1_ndm_600x600.jpg"
+    },
+    {
+      "id": "78bfb013-c5e1-47f8-9b3e-cb41004c9724",
+      "name": "RPR1. Oldies",
+      "file": "de/rpr1-koblenz.webp",
+      "original": "1024x768 WEBP",
+      "source": "https://image.atsw.de/atsw/production/2026-07/rpr1_dab_1200x1200.jpg?crop=1200%2C900%2C0%2C42&h=&rect=0%2C42%2C1200%2C900&w=800&width=1024"
+    },
+    {
+      "id": "34f7b593-9194-4b84-8347-7d562e0af04e",
+      "name": "RPR1. Pappnasen",
+      "file": "de/rpr1-koblenz.webp",
+      "original": "1024x768 WEBP",
+      "source": "https://image.atsw.de/atsw/production/2026-07/rpr1_dab_1200x1200.jpg?crop=1200%2C900%2C0%2C42&h=&rect=0%2C42%2C1200%2C900&w=800&width=1024"
+    },
+    {
+      "id": "4d5be9f8-fdbe-49c4-a14c-838105b5690e",
+      "name": "RPR1. Radio Schinkenstrasse",
+      "file": "de/rpr1-radio-schinkenstrasse.webp",
+      "original": "600x600 WEBP",
+      "source": "https://image.atsw.de/atsw/production/2023-08/radio_schinkenstrasse_600x600.jpg"
+    },
+    {
+      "id": "df412384-07fc-4386-bf10-4e9df39bd207",
+      "name": "RPR1. Rock",
+      "file": "de/rpr1-rock.webp",
+      "original": "600x600 WEBP",
+      "source": "https://image.atsw.de/atsw/production/2024-12/rpr1_rock_600x600.jpg"
+    },
+    {
+      "id": "b62606f4-7a1e-4d0c-a4a1-464962399cbc",
+      "name": "RPR1. Schlager",
+      "file": "de/rpr1-koblenz.webp",
+      "original": "1024x768 WEBP",
+      "source": "https://image.atsw.de/atsw/production/2026-07/rpr1_dab_1200x1200.jpg?crop=1200%2C900%2C0%2C42&h=&rect=0%2C42%2C1200%2C900&w=800&width=1024"
+    },
+    {
+      "id": "00c13fc6-45a9-4943-918c-62b4c1e19967",
+      "name": "RPR1. Sommerhits",
+      "file": "de/rpr1-koblenz.webp",
+      "original": "1024x768 WEBP",
+      "source": "https://image.atsw.de/atsw/production/2026-07/rpr1_dab_1200x1200.jpg?crop=1200%2C900%2C0%2C42&h=&rect=0%2C42%2C1200%2C900&w=800&width=1024"
+    },
+    {
+      "id": "82e35492-3f83-41d7-8c81-d97929d4e9a9",
+      "name": "RPR1. Sport Radio",
+      "file": "de/rpr1-sport-radio.webp",
+      "original": "600x600 WEBP",
+      "source": "https://image.atsw.de/atsw/production/2024-03/sportradio_aggregatoren_600x600pxl.jpg"
+    },
+    {
+      "id": "a8c08671-c347-469a-9fe6-3b691b8c743c",
+      "name": "RPR1. Tanzbar",
+      "file": "de/rpr1-koblenz.webp",
+      "original": "1024x768 WEBP",
+      "source": "https://image.atsw.de/atsw/production/2026-07/rpr1_dab_1200x1200.jpg?crop=1200%2C900%2C0%2C42&h=&rect=0%2C42%2C1200%2C900&w=800&width=1024"
+    },
+    {
+      "id": "d5906e64-aaf0-11e9-88f4-52543be04c81",
+      "name": "RPR1. Top 50",
+      "file": "de/rpr1-top-50.webp",
+      "original": "1024x768 WEBP",
+      "source": "https://image.atsw.de/atsw/production/2025-10/1200x1200pxl_top50.jpg?crop=1200%2C900%2Ccenter%2Cmiddle&h=&rect=center%2Cmiddle%2C1200%2C900&w=800&width=1024"
+    },
+    {
+      "id": "791aa9c8-aaf0-11e9-88f4-52543be04c81",
+      "name": "RPR1. Top 50",
+      "file": "de/rpr1-top-50.webp",
+      "original": "1024x768 WEBP",
+      "source": "https://image.atsw.de/atsw/production/2025-10/1200x1200pxl_top50.jpg?crop=1200%2C900%2Ccenter%2Cmiddle&h=&rect=center%2Cmiddle%2C1200%2C900&w=800&width=1024"
+    },
+    {
+      "id": "e93bb934-91f1-4a32-ba6a-512105341597",
+      "name": "RPR1. Trier",
+      "file": "de/rpr1-koblenz.webp",
+      "original": "1024x768 WEBP",
+      "source": "https://image.atsw.de/atsw/production/2026-07/rpr1_dab_1200x1200.jpg?crop=1200%2C900%2C0%2C42&h=&rect=0%2C42%2C1200%2C900&w=800&width=1024"
+    },
+    {
+      "id": "084c6e02-f208-439b-aa1b-103ce95be54e",
+      "name": "RPR1. Webradio",
+      "file": "de/rpr1-koblenz.webp",
+      "original": "1024x768 WEBP",
+      "source": "https://image.atsw.de/atsw/production/2026-07/rpr1_dab_1200x1200.jpg?crop=1200%2C900%2C0%2C42&h=&rect=0%2C42%2C1200%2C900&w=800&width=1024"
+    },
+    {
+      "id": "37365057-f950-470e-870b-9d7be2b82761",
+      "name": "RPR1. Weihnachtslieder",
+      "file": "de/rpr1-koblenz.webp",
+      "original": "1024x768 WEBP",
+      "source": "https://image.atsw.de/atsw/production/2026-07/rpr1_dab_1200x1200.jpg?crop=1200%2C900%2C0%2C42&h=&rect=0%2C42%2C1200%2C900&w=800&width=1024"
+    },
+    {
+      "id": "662a7a0a-4cf3-4278-9526-4c7363bc4f1d",
+      "name": "RPR1. Yoga Sounds",
+      "file": "de/rpr1-koblenz.webp",
+      "original": "1024x768 WEBP",
+      "source": "https://image.atsw.de/atsw/production/2026-07/rpr1_dab_1200x1200.jpg?crop=1200%2C900%2C0%2C42&h=&rect=0%2C42%2C1200%2C900&w=800&width=1024"
+    },
+    {
+      "id": "960e7ba7-0601-11e8-ae97-52543be04c81",
+      "name": "RPR1.Trier",
+      "file": "de/rpr1-koblenz.webp",
       "original": "1024x768 WEBP",
       "source": "https://image.atsw.de/atsw/production/2026-07/rpr1_dab_1200x1200.jpg?crop=1200%2C900%2C0%2C42&h=&rect=0%2C42%2C1200%2C900&w=800&width=1024"
     },
@@ -9049,6 +9784,13 @@
       "source": "https://studentenfunk-regensburg.de/wp-content/uploads/2018/04/linien-schrift.png"
     },
     {
+      "id": "756f8bf8-6166-448d-a00a-136b0634cb5f",
+      "name": "Studio Nahe",
+      "file": "de/studio-nahe.webp",
+      "original": "600x600 PNG",
+      "source": "https://www.studio-nahe.de/logo-studio-nahe.png"
+    },
+    {
       "id": "960d063e-0601-11e8-ae97-52543be04c81",
       "name": "Sunshine Live",
       "file": "de/sunshine-live.webp",
@@ -9336,6 +10078,13 @@
       "source": "https://images.swr.de/image/bebb2fd2-4c9d-4b57-ba7d-551a5d4bfd14/AAABjualY-8/AAABknAu9es/1x1-L/logo-220.jpg"
     },
     {
+      "id": "4caea128-71d3-4844-a7d7-ad09a0d6233a",
+      "name": "SWR 4 Koblenz",
+      "file": "de/swr-4-koblenz.webp",
+      "original": "2048x2048 PNG",
+      "source": "https://api.ardmediathek.de/image-service/images/urn:ard:image:f607d39888879ec7?w=2048"
+    },
+    {
       "id": "e8728fd0-95cf-4d4e-a0a3-710050151f92",
       "name": "SWR 4 Studio Friedrichshafen",
       "file": "de/swr-4-studio-friedrichshafen.webp",
@@ -9355,6 +10104,20 @@
       "file": "de/swr-4-studio-friedrichshafen.webp",
       "original": "1440x1440 WEBP",
       "source": "https://images.swr.de/image/fe623c21-934c-4693-8556-d353447eb855/AAABjvAjyjo/AAABknAu9es/1x1-L/logo-swr-aktuell-104.jpg"
+    },
+    {
+      "id": "68560eba-85ea-4cab-8935-28cfd99209e8",
+      "name": "SWR1 – Rheinland-Pfalz | 48k aac",
+      "file": "de/swr1-rheinland-pfalz-48k-aac.webp",
+      "original": "1440x1440 WEBP",
+      "source": "https://images.swr.de/image/fc2c5323-9e9e-4c73-a6e1-ae981b628d18/AAABjsIHG3A/AAABknAu9es/1x1-L/swr1-logo-schwarz-auf-gelb-100.jpg"
+    },
+    {
+      "id": "20d94705-7563-451e-b4f0-5666a319f9cb",
+      "name": "SWR1 RP",
+      "file": "de/swr1-rheinland-pfalz-48k-aac.webp",
+      "original": "1440x1440 WEBP",
+      "source": "https://images.swr.de/image/fc2c5323-9e9e-4c73-a6e1-ae981b628d18/AAABjsIHG3A/AAABknAu9es/1x1-L/swr1-logo-schwarz-auf-gelb-100.jpg"
     },
     {
       "id": "240d28b9-7858-48d2-a816-9cf8e1875fe8",
@@ -9388,6 +10151,41 @@
       "id": "e97341be-0a0b-4d24-8cb0-df11f2717a8a",
       "name": "SWR4 Freiburg",
       "file": "de/swr4-bw-48-aac.webp",
+      "original": "1440x1440 WEBP",
+      "source": "https://images.swr.de/image/bebb2fd2-4c9d-4b57-ba7d-551a5d4bfd14/AAABjualY-8/AAABknAu9es/1x1-L/logo-220.jpg"
+    },
+    {
+      "id": "20fca869-6014-4cd2-a85f-ab0fd24fe4cf",
+      "name": "swr4 kaiserslautern",
+      "file": "de/swr4-koblenz.webp",
+      "original": "1440x1440 WEBP",
+      "source": "https://images.swr.de/image/a3604b34-321b-4deb-876e-c8d25096208f/AAABjuyC4K0/AAABknAu9es/1x1-L/swr-logo-100.jpg"
+    },
+    {
+      "id": "8287f5c1-1da9-4ca9-bd6f-cf0a7f4aef44",
+      "name": "swr4 koblenz",
+      "file": "de/swr4-koblenz.webp",
+      "original": "1440x1440 WEBP",
+      "source": "https://images.swr.de/image/a3604b34-321b-4deb-876e-c8d25096208f/AAABjuyC4K0/AAABknAu9es/1x1-L/swr-logo-100.jpg"
+    },
+    {
+      "id": "5d9fc3b3-4d46-48ba-83c7-aca1569b1efe",
+      "name": "swr4 Koblenz",
+      "file": "de/swr4-koblenz.webp",
+      "original": "1440x1440 WEBP",
+      "source": "https://images.swr.de/image/a3604b34-321b-4deb-876e-c8d25096208f/AAABjuyC4K0/AAABknAu9es/1x1-L/swr-logo-100.jpg"
+    },
+    {
+      "id": "c069874c-e63d-464f-ade6-5a3f3e9b81eb",
+      "name": "SWR4 LU",
+      "file": "de/swr4-tr.webp",
+      "original": "1440x1440 WEBP",
+      "source": "https://images.swr.de/image/bebb2fd2-4c9d-4b57-ba7d-551a5d4bfd14/AAABjualY-8/AAABknAu9es/1x1-L/logo-220.jpg"
+    },
+    {
+      "id": "f5945854-c38d-40b6-9042-a131a2dfd281",
+      "name": "SWR4 TR",
+      "file": "de/swr4-tr.webp",
       "original": "1440x1440 WEBP",
       "source": "https://images.swr.de/image/bebb2fd2-4c9d-4b57-ba7d-551a5d4bfd14/AAABjualY-8/AAABknAu9es/1x1-L/logo-220.jpg"
     },
@@ -9451,6 +10249,13 @@
       "id": "5c8c2cdd-1037-4895-b400-9df7ac04461d",
       "name": "The WOLF - New Country and the Legends",
       "file": "de/the-wolf-new-country-and-the-legends.webp",
+      "original": "596x596 PNG",
+      "source": "https://www.the-wolf.de/fileadmin/footer-logos/Rockland-Radio_White_Glyphe_Kontur.svg"
+    },
+    {
+      "id": "08b28430-6cbd-4e0d-b9a6-d23e7e6ae64b",
+      "name": "The Wolf Rheinland-Pfalz",
+      "file": "de/the-wolf-rheinland-pfalz.webp",
       "original": "596x596 PNG",
       "source": "https://www.the-wolf.de/fileadmin/footer-logos/Rockland-Radio_White_Glyphe_Kontur.svg"
     },
