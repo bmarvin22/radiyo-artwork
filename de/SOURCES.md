@@ -7,7 +7,7 @@ These are the covers for the top 40 rows for Germany by plays in Radio Browser. 
 Station logos are trademarks of their owners and are used here for station identification only. Covers were downloaded on 2026-12-13 from the URLs below. Where only a small image existed, it was upscaled and marked in the Original column.
 
 <!-- state batches -->
-This folder grows in state batches. `batches/` records the station ids in each batch.
+This folder grows in state batches. The app repository's `batches/` folder records the station ids in each batch.
 
 | Station | Final cover | Original | Source |
 | --- | --- | --- | --- |
