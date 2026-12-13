@@ -1434,3 +1434,7 @@ This folder grows in state batches. The app repository's `batches/` folder recor
 | HIT RADIO FFH Osthessen | `hit-radio-ffh-weihnachtsradio.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e1/e0/29/e1e029e2-99e1-880b-94cf-8f35211403a9/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/1024x1024bb.jpg |
 | Connecting Beats | `connecting-beats.webp` | 1097x1015 PNG | https://connectingbeats.de/media/templates/site/cbradio/images/system/joomla-favicon.svg |
 | Radio BOB Gaming | `radiobob.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| WDR 4 | `wdr-4.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2e/ba/65/2eba65dd-19bb-e5b7-2775-67d8c2e6abbc/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg |
+| Sunday - Rockradio | `sunday-rockradio.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| The-Devils-Fun-Radio | `sunday-rockradio.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| Zwei | `sunday-rockradio.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |

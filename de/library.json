@@ -10484,6 +10484,13 @@
       "source": "https://www.studio-nahe.de/logo-studio-nahe.png"
     },
     {
+      "id": "b6b77252-7a16-4f0b-9d9f-373ffb3e5e11",
+      "name": "Sunday - Rockradio",
+      "file": "de/sunday-rockradio.webp",
+      "original": "1200x1200 PNG",
+      "source": "https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png"
+    },
+    {
       "id": "960d063e-0601-11e8-ae97-52543be04c81",
       "name": "Sunshine Live",
       "file": "de/sunshine-live.webp",
@@ -10995,6 +11002,13 @@
       "source": "https://www.the-wolf.de/fileadmin/footer-logos/Rockland-Radio_White_Glyphe_Kontur.svg"
     },
     {
+      "id": "b99ea8da-3859-4d98-ae18-b859549660f1",
+      "name": "The-Devils-Fun-Radio",
+      "file": "de/sunday-rockradio.webp",
+      "original": "1200x1200 PNG",
+      "source": "https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png"
+    },
+    {
       "id": "f1772e64-82a6-4c64-9b80-d1b7883726f0",
       "name": "THF",
       "file": "de/thf.webp",
@@ -11224,6 +11238,13 @@
       "file": "de/wdr-sportschau-2-fussball-bundesliga-konferenz-live.webp",
       "original": "180x180 PNG (upscaled)",
       "source": "https://www1.wdr.de/apple-touch-icon.png"
+    },
+    {
+      "id": "0c3f6963-c257-4753-b52e-bbdc6b5fcfb5",
+      "name": "WDR 4",
+      "file": "de/wdr-4.webp",
+      "original": "1024x1024 JPEG",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2e/ba/65/2eba65dd-19bb-e5b7-2775-67d8c2e6abbc/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg"
     },
     {
       "id": "8e5fe101-6f7f-454d-917c-4a842fa4ce63",
@@ -11602,6 +11623,13 @@
       "file": "de/yaraka-radio.webp",
       "original": "3049x3049 PNG",
       "source": "https://www.yarakaradio.com/Logo_yaraka_radio_round.png"
+    },
+    {
+      "id": "e437e6fe-2687-437d-b2dc-2e452f4634b8",
+      "name": "Zwei",
+      "file": "de/sunday-rockradio.webp",
+      "original": "1200x1200 PNG",
+      "source": "https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png"
     }
   ]
 }
