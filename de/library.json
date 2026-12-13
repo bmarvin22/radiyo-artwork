@@ -1594,6 +1594,69 @@
       "source": "https://hitradiogermany.net/wp-content/uploads/2019/02/Logo-Germany-Icon-1.png"
     },
     {
+      "id": "9642530a-0601-11e8-ae97-52543be04c81",
+      "name": "1A Fitness Hits",
+      "file": "de/1a-fitness-hits.webp",
+      "original": "340x343 PNG",
+      "source": "https://www.1a-webradio.de/sites/default/files/logo-webradio.png"
+    },
+    {
+      "id": "5fc4222e-5816-11e8-b0ce-52543be04c81",
+      "name": "1A Fitness Hits",
+      "file": "de/1a-fitness-hits.webp",
+      "original": "340x343 PNG",
+      "source": "https://www.1a-webradio.de/sites/default/files/logo-webradio.png"
+    },
+    {
+      "id": "208f0e42-5818-11e8-b0ce-52543be04c81",
+      "name": "1A Good Life",
+      "file": "de/1a-fitness-hits.webp",
+      "original": "340x343 PNG",
+      "source": "https://www.1a-webradio.de/sites/default/files/logo-webradio.png"
+    },
+    {
+      "id": "96456945-0601-11e8-ae97-52543be04c81",
+      "name": "1A Good Life",
+      "file": "de/1a-fitness-hits.webp",
+      "original": "340x343 PNG",
+      "source": "https://www.1a-webradio.de/sites/default/files/logo-webradio.png"
+    },
+    {
+      "id": "8e4efb83-5822-11e8-b0ce-52543be04c81",
+      "name": "1A Hits für Kids",
+      "file": "de/1a-fitness-hits.webp",
+      "original": "340x343 PNG",
+      "source": "https://www.1a-webradio.de/sites/default/files/logo-webradio.png"
+    },
+    {
+      "id": "96456a1b-0601-11e8-ae97-52543be04c81",
+      "name": "1A Hits für Kids",
+      "file": "de/1a-fitness-hits.webp",
+      "original": "340x343 PNG",
+      "source": "https://www.1a-webradio.de/sites/default/files/logo-webradio.png"
+    },
+    {
+      "id": "e95c7bbd-581e-11e8-b0ce-52543be04c81",
+      "name": "1A Partyschlager",
+      "file": "de/1a-fitness-hits.webp",
+      "original": "340x343 PNG",
+      "source": "https://www.1a-webradio.de/sites/default/files/logo-webradio.png"
+    },
+    {
+      "id": "76b20fe9-5823-11e8-b0ce-52543be04c81",
+      "name": "1A Urban Music",
+      "file": "de/1a-fitness-hits.webp",
+      "original": "340x343 PNG",
+      "source": "https://www.1a-webradio.de/sites/default/files/logo-webradio.png"
+    },
+    {
+      "id": "96456b53-0601-11e8-ae97-52543be04c81",
+      "name": "1A Urban Music",
+      "file": "de/1a-fitness-hits.webp",
+      "original": "340x343 PNG",
+      "source": "https://www.1a-webradio.de/sites/default/files/logo-webradio.png"
+    },
+    {
       "id": "b2cbd1fd-275d-432a-8b20-37dcb3572315",
       "name": "1LIVE",
       "file": "de/1live.webp",
@@ -1795,6 +1858,13 @@
       "file": "de/95-5-charivari-tom-novy-chillout-mix.webp",
       "original": "1200x628 JPEG",
       "source": "https://www.charivari.de/wp-content/uploads/2024/05/955charivari-tom-novy-chillout-mix-1200x628-1.jpg"
+    },
+    {
+      "id": "ec92b295-eb66-4201-8090-29b410d10336",
+      "name": "95.9 RTL",
+      "file": "de/95-9-rtl.webp",
+      "original": "400x400 JPEG",
+      "source": "https://assets.chaos.social/accounts/avatars/000/041/324/original/c8d69812707df2ce.jpeg"
     },
     {
       "id": "64512383-0fd7-44b3-8c77-63035da01938",
@@ -3083,6 +3153,13 @@
       "file": "de/billy-billmaier-rock-radio.webp",
       "original": "284x276 JPEG (upscaled)",
       "source": "https://www.billmaier-rock-radio.de/assets/bb-icon.jpg"
+    },
+    {
+      "id": "45dcd1fa-dd58-4078-83fa-5801be04b39d",
+      "name": "BLK TV HD - Regionalfernsehen Burgenlandkreis",
+      "file": "de/blk-tv-hd-regionalfernsehen-burgenlandkreis.webp",
+      "original": "1858x509 PNG",
+      "source": "https://www.blkregional.de/wp-content/uploads/2025/06/cropped-cropped-cropped-BLK-TV-Logo-1.png"
     },
     {
       "id": "84ad72e0-6625-11ea-be63-52543be04c81",
@@ -5346,6 +5423,13 @@
       "source": "https://gutelaunewelle.de/GLW-Logo-SchwarzerHG-7680x7680-8K.jpg"
     },
     {
+      "id": "96268ffe-0601-11e8-ae97-52543be04c81",
+      "name": "h2radio",
+      "file": "de/h2radio.webp",
+      "original": "512x512 PNG",
+      "source": "https://www.h2radio.de/wp/wp-content/uploads/2020/03/cropped-h2radio_logo_rund-1.png"
+    },
+    {
       "id": "d9f4701e-3058-11e9-8f31-52543be04c81",
       "name": "Halbtrocken Radio",
       "file": "de/halbtrocken-radio.webp",
@@ -5554,6 +5638,27 @@
       "file": "de/hitradio-antenne-1.webp",
       "original": "1024x1024 PNG",
       "source": "https://www.antenne1.de/images/logo.png"
+    },
+    {
+      "id": "5c7576e6-d684-4a46-8b38-6ecf341dff1b",
+      "name": "Hitradio Antenne Sachsen-Anhalt",
+      "file": "de/hitradio-antenne-sachsen-anhalt.webp",
+      "original": "370x370 JPEG",
+      "source": "https://pbs.twimg.com/profile_images/469051279486906368/QLjkWvWr.jpeg"
+    },
+    {
+      "id": "5e35437c-bcc0-423c-8f4c-37c9f7e187b7",
+      "name": "Hitradio Connewitz",
+      "file": "de/95-9-rtl.webp",
+      "original": "400x400 JPEG",
+      "source": "https://assets.chaos.social/accounts/avatars/000/041/324/original/c8d69812707df2ce.jpeg"
+    },
+    {
+      "id": "d67d8048-1b0a-48bc-907e-375bb83963aa",
+      "name": "Hitradio Corax",
+      "file": "de/95-9-rtl.webp",
+      "original": "400x400 JPEG",
+      "source": "https://assets.chaos.social/accounts/avatars/000/041/324/original/c8d69812707df2ce.jpeg"
     },
     {
       "id": "27616eaf-3058-11e9-8f31-52543be04c81",
@@ -5983,6 +6088,13 @@
       "source": "https://www.fluxfm.de/assets/favicons/android-icon-192x192.png"
     },
     {
+      "id": "c2fb2fa9-8fe9-4a17-b092-aaee080f4474",
+      "name": "JCRadio",
+      "file": "de/jcradio.webp",
+      "original": "512x512 PNG",
+      "source": "https://m.polobet663.com/wp-content/uploads/2024/08/cropped-favicon.png"
+    },
+    {
       "id": "22b2dd8c-db6c-41ac-b453-00e615abfede",
       "name": "Jump-Sun-Radio",
       "file": "de/jump-sun-radio.webp",
@@ -6039,6 +6151,13 @@
       "source": "https://images.kissfm.de/files/2025-09/09-2025_kiss-stream-kombi-grafik-bestofdeutschrap.png?crop=1117%2C838%2C45%2C237&h=&rect=45%2C237%2C1117%2C838&w=800&width=1024"
     },
     {
+      "id": "94b4f765-7656-45c0-821b-a565a8212370",
+      "name": "Klang Ruinen",
+      "file": "de/klang-ruinen.webp",
+      "original": "2337x2288 JPEG",
+      "source": "https://assets.laut.fm/c9d34f68910f68e0e088fe7995495163?t=_120x120"
+    },
+    {
       "id": "86ff95f3-312a-4028-91c2-82b1e23cd604",
       "name": "Klar FM",
       "file": "de/klar-fm.webp",
@@ -6093,6 +6212,13 @@
       "file": "de/kultradio24.webp",
       "original": "640x640 PNG",
       "source": "https://meinradio.com/?mr_logo=christmasradio24"
+    },
+    {
+      "id": "54e7e4d8-c247-4794-85cf-c51411a9b17f",
+      "name": "kultur MD TV",
+      "file": "de/kultur-md-tv.webp",
+      "original": "500x292 JPEG (upscaled)",
+      "source": "https://shop-lady-sava.de/storage/images/Logo_LadySava_500_292.jpg?hash=c8dffdab39a607987cbe972f0544fb06cbd40e89&shop=5b06525a-a49a-4245-a3ec-0bbae73b1ce9"
     },
     {
       "id": "9c0feecc-aec3-4ce8-8265-c8b3ee4fac8f",
@@ -6249,6 +6375,13 @@
       "source": "https://mbg-gladbach.de/wp-content/uploads/2023/06/cropped-favicon-mbg-1.png"
     },
     {
+      "id": "7118260e-fde6-4288-97e4-7f714ff5a86b",
+      "name": "MDF1 HD - Regionalfernsehen Magdeburg",
+      "file": "de/mdf1-hd-regionalfernsehen-magdeburg.webp",
+      "original": "120x120 PNG (upscaled)",
+      "source": "https://www.mdf1.de/img/apple-touch-icon-120x120.png"
+    },
+    {
       "id": "ecb3dcc6-a8a5-4638-b29a-a0f8a033cf45",
       "name": "MDR AKTUELL",
       "file": "de/mdr-aktuell.webp",
@@ -6256,11 +6389,32 @@
       "source": "https://www.mdr.de/resources/assets/resources/images/favicon/favicon.svg"
     },
     {
+      "id": "e343beb4-b151-415a-81ee-cb85823bd569",
+      "name": "MDR JUMP",
+      "file": "de/mdr-jump.webp",
+      "original": "1920x1080 WEBP",
+      "source": "https://images.mdr.de/image/b9fe3a54-ad0c-4f20-8ac3-9dca0c95f705/AAABnXRUSRI/AAABnSSvrFg/16x9-big/logo-green-100.webp?width=1920"
+    },
+    {
       "id": "bffb7ae7-a34c-4ad6-afcf-fc59b04e2e73",
       "name": "MDR Kultur (AAC, high)",
       "file": "de/mdr-kultur-aac-high.webp",
       "original": "1920x1080 WEBP",
       "source": "https://images.mdr.de/image/51170fd5-f08c-4ea3-804f-c2ee6d8fc53b/AAABnSEkQVI/AAABnSSvrFg/16x9-big/logo-118.webp?width=1920"
+    },
+    {
+      "id": "18d695c9-3d06-47ea-b0cb-dbdb5a160c9a",
+      "name": "MDR Kultur 192 AAC",
+      "file": "de/mdr-kultur-192-aac.webp",
+      "original": "256x256 PNG",
+      "source": "https://www.mdr.de/resources/assets/resources/images/favicon/favicon.svg"
+    },
+    {
+      "id": "15254a78-4335-4a89-aa40-6100146a5965",
+      "name": "MDR NOVA",
+      "file": "de/hitradio-antenne-sachsen-anhalt.webp",
+      "original": "370x370 JPEG",
+      "source": "https://pbs.twimg.com/profile_images/469051279486906368/QLjkWvWr.jpeg"
     },
     {
       "id": "9605da2f-0601-11e8-ae97-52543be04c81",
@@ -6340,9 +6494,79 @@
       "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/be/61/d3/be61d359-cb8b-7c78-d8d7-921f869f7745/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg"
     },
     {
+      "id": "96091e65-0601-11e8-ae97-52543be04c81",
+      "name": "MDR Sachsen-Anhalt",
+      "file": "de/mdr-sachsen-anhalt.webp",
+      "original": "1024x1024 JPEG",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/be/61/d3/be61d359-cb8b-7c78-d8d7-921f869f7745/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg"
+    },
+    {
+      "id": "961c85e5-0601-11e8-ae97-52543be04c81",
+      "name": "MDR Sachsen-Anhalt",
+      "file": "de/mdr-sachsen-anhalt.webp",
+      "original": "1024x1024 JPEG",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/be/61/d3/be61d359-cb8b-7c78-d8d7-921f869f7745/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg"
+    },
+    {
+      "id": "96399c4a-0601-11e8-ae97-52543be04c81",
+      "name": "MDR Sachsen-Anhalt",
+      "file": "de/mdr-sachsen-anhalt.webp",
+      "original": "1024x1024 JPEG",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/be/61/d3/be61d359-cb8b-7c78-d8d7-921f869f7745/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg"
+    },
+    {
+      "id": "7ea18f65-4439-447c-9790-261efa6f8cc8",
+      "name": "MDR SACHSEN-ANHALT – Das Radio wie wir",
+      "file": "de/mdr-sachsen-anhalt.webp",
+      "original": "1024x1024 JPEG",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/be/61/d3/be61d359-cb8b-7c78-d8d7-921f869f7745/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg"
+    },
+    {
+      "id": "6544a8a4-f8dd-41cf-97cd-b27c6562a029",
+      "name": "MDR SACHSEN-ANHALT Dessau",
+      "file": "de/mdr-sachsen-anhalt.webp",
+      "original": "1024x1024 JPEG",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/be/61/d3/be61d359-cb8b-7c78-d8d7-921f869f7745/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg"
+    },
+    {
+      "id": "03a337c6-a373-4466-89eb-401dc212fbfc",
+      "name": "MDR SACHSEN-ANHALT Halle",
+      "file": "de/mdr-sachsen-anhalt.webp",
+      "original": "1024x1024 JPEG",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/be/61/d3/be61d359-cb8b-7c78-d8d7-921f869f7745/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg"
+    },
+    {
+      "id": "4a178489-035b-412e-bc14-d0d2743c0b82",
+      "name": "MDR SACHSEN-ANHALT Magdeburg",
+      "file": "de/mdr-sachsen-anhalt.webp",
+      "original": "1024x1024 JPEG",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/be/61/d3/be61d359-cb8b-7c78-d8d7-921f869f7745/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg"
+    },
+    {
+      "id": "ca676956-a871-4a96-b5dc-4d7c744bd1b8",
+      "name": "MDR SACHSEN-ANHALT Stendal",
+      "file": "de/mdr-sachsen-anhalt.webp",
+      "original": "1024x1024 JPEG",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/be/61/d3/be61d359-cb8b-7c78-d8d7-921f869f7745/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg"
+    },
+    {
       "id": "73181ab2-653e-46d8-94b9-f7e4c9b143c1",
       "name": "MDR SAKSKA Serbski rozhłós jako livestream",
       "file": "de/mdr-aktuell.webp",
+      "original": "256x256 PNG",
+      "source": "https://www.mdr.de/resources/assets/resources/images/favicon/favicon.svg"
+    },
+    {
+      "id": "b45bb2b7-20eb-48b6-b76d-f4a2442627f9",
+      "name": "MDR SPUTNIK",
+      "file": "de/mdr-sputnik.webp",
+      "original": "1920x1080 WEBP",
+      "source": "https://images.mdr.de/image/55bd42e8-d7b7-4716-b7ba-1640ca5229f3/AAABnSIDigg/AAABnSSvrFg/16x9-big/sputnik-logo-tuerkis-100.webp?width=1920"
+    },
+    {
+      "id": "61f46b7e-4d05-4a43-b410-0d14598a0e05",
+      "name": "MDR TWEENS",
+      "file": "de/mdr-kultur-192-aac.webp",
       "original": "256x256 PNG",
       "source": "https://www.mdr.de/resources/assets/resources/images/favicon/favicon.svg"
     },
@@ -6373,6 +6597,13 @@
       "file": "de/hitradio-germany.webp",
       "original": "1140x1140 PNG",
       "source": "https://hitradiogermany.net/wp-content/uploads/2019/02/Logo-Germany-Icon-1.png"
+    },
+    {
+      "id": "73ae451e-1830-4281-b1e8-7a6f8f371ce3",
+      "name": "MerseblattFM",
+      "file": "de/merseblattfm.webp",
+      "original": "2048x2048 PNG",
+      "source": "https://merseblattfm.de/wp-content/uploads/2026/04/MerseBlattFM_Logo-trans.png"
     },
     {
       "id": "c58b01f3-6450-47d8-a603-999e891404d2",
@@ -7047,6 +7278,13 @@
       "source": "https://www.br.de/radio/live/logos/apple-touch-icon.png"
     },
     {
+      "id": "5f0f005d-7bac-4e5b-a08b-dfe1a958fd93",
+      "name": "PUNKTum HD - Regionalfernsehen Mansfeld-Südharz",
+      "file": "de/punktum-hd-regionalfernsehen-mansfeld-sudharz.webp",
+      "original": "512x512 WEBP",
+      "source": "https://punktum-fernsehen.de/wp-content/uploads/2026/04/cropped-Logo_Final-scaled-2.webp"
+    },
+    {
       "id": "67a7f497-afe6-46bf-a097-0bb74d6dbe44",
       "name": "Pure FM",
       "file": "de/pure-fm.webp",
@@ -7267,6 +7505,13 @@
       "id": "40836171-e454-40cb-87c5-275260821715",
       "name": "R.SA Italo Disco",
       "file": "de/r-sa-weihnachtsradio.webp",
+      "original": "1024x1024 JPEG",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0b/a9/70/0ba97041-2ad9-98f4-a578-b89f2c53062d/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.jpg"
+    },
+    {
+      "id": "d8b45825-f34a-4908-9ba7-2db5c733a903",
+      "name": "R.SA LEIPZIG",
+      "file": "de/r-sa-leipzig.webp",
       "original": "1024x1024 JPEG",
       "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0b/a9/70/0ba97041-2ad9-98f4-a578-b89f2c53062d/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.jpg"
     },
@@ -7822,6 +8067,48 @@
       "file": "de/radio-chessbase.webp",
       "original": "256x256 PNG",
       "source": "https://radio.chessbase.com/favicon.ico"
+    },
+    {
+      "id": "9620d097-0601-11e8-ae97-52543be04c81",
+      "name": "Radio Corax",
+      "file": "de/radio-corax.webp",
+      "original": "200x138 PNG (upscaled)",
+      "source": "https://radiocorax.de/wp-content/uploads/2026/10/corax-header-logo.png"
+    },
+    {
+      "id": "4fec5f7d-51ae-49af-b36f-b4a025119ea6",
+      "name": "Radio CORAX",
+      "file": "de/radio-corax.webp",
+      "original": "200x138 PNG (upscaled)",
+      "source": "https://radiocorax.de/wp-content/uploads/2026/10/corax-header-logo.png"
+    },
+    {
+      "id": "8bd3a885-feec-4f0b-8938-3e410b9e7873",
+      "name": "Radio CORAX",
+      "file": "de/radio-corax.webp",
+      "original": "200x138 PNG (upscaled)",
+      "source": "https://radiocorax.de/wp-content/uploads/2026/10/corax-header-logo.png"
+    },
+    {
+      "id": "e3660e6d-a9b3-4f28-9044-eee0ef6d4bc1",
+      "name": "Radio CORAX – 95,9 MHz UKW",
+      "file": "de/radio-corax-95-9-mhz-ukw.webp",
+      "original": "937x647 PNG",
+      "source": "https://orga.radiocorax.de/wp-content/uploads/2024/03/CORAXLOGO_schwarz_transparenter_hintergrund.png"
+    },
+    {
+      "id": "097630ac-09eb-423b-96f1-2efaa228332b",
+      "name": "Radio Corax (256k)",
+      "file": "de/radio-corax.webp",
+      "original": "200x138 PNG (upscaled)",
+      "source": "https://radiocorax.de/wp-content/uploads/2026/10/corax-header-logo.png"
+    },
+    {
+      "id": "6a917a5b-7559-4eec-a11f-a92cd0fdc0ab",
+      "name": "Radio CORAX Halle (256kbps)",
+      "file": "de/radio-corax-halle-256kbps.webp",
+      "original": "800x789 GIF",
+      "source": "https://ffk.radiocorax.de/wp-content/uploads/2026/05/FFK-Logo_unterzeilenCX.gif"
     },
     {
       "id": "1c7dce34-506b-4410-bada-2d9d702ef60f",
@@ -9266,11 +9553,221 @@
       "source": "https://radio-rb.de/wp-content/uploads/2026/09/logo_radio_golos_berlin_original.png"
     },
     {
+      "id": "4bb2ddcd-cfbc-41ec-924c-51d04311f6ac",
+      "name": "Radio Saalewelle",
+      "file": "de/saalewelle.webp",
+      "original": "1254x1254 PNG",
+      "source": "https://saalewelle.com/upload/LOGS%20RADIO%20TUNER/Saalewelle.de%20Sticker%20mit%20myTuner-Logo.png"
+    },
+    {
       "id": "6c8eb60f-bbda-487e-a173-ed919c263ed6",
       "name": "Radio Sauerland",
       "file": "de/radio-sauerland.webp",
       "original": "1400x1400 PNG",
       "source": "https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/017c-10-5.png"
+    },
+    {
+      "id": "9795a396-52ea-4f5a-9177-f3c3bcf0d74f",
+      "name": "radio SAW",
+      "file": "de/radio-saw-weihnachten.webp",
+      "original": "192x192 PNG (upscaled)",
+      "source": "https://www.radiosaw.de/android-icon-192x192.png"
+    },
+    {
+      "id": "ccab21a0-5826-11e8-b0ce-52543be04c81",
+      "name": "radio SAW",
+      "file": "de/radio-saw-weihnachten.webp",
+      "original": "192x192 PNG (upscaled)",
+      "source": "https://www.radiosaw.de/android-icon-192x192.png"
+    },
+    {
+      "id": "96456555-0601-11e8-ae97-52543be04c81",
+      "name": "radio SAW - Fitness",
+      "file": "de/radio-saw-weihnachten.webp",
+      "original": "192x192 PNG (upscaled)",
+      "source": "https://www.radiosaw.de/android-icon-192x192.png"
+    },
+    {
+      "id": "9645661a-0601-11e8-ae97-52543be04c81",
+      "name": "radio SAW - Good Life",
+      "file": "de/radio-saw-weihnachten.webp",
+      "original": "192x192 PNG (upscaled)",
+      "source": "https://www.radiosaw.de/android-icon-192x192.png"
+    },
+    {
+      "id": "964566df-0601-11e8-ae97-52543be04c81",
+      "name": "radio SAW - Hits für Kids",
+      "file": "de/radio-saw-weihnachten.webp",
+      "original": "192x192 PNG (upscaled)",
+      "source": "https://www.radiosaw.de/android-icon-192x192.png"
+    },
+    {
+      "id": "b637eea6-bc03-4443-b798-8bd394297565",
+      "name": "Radio SAW - Relax",
+      "file": "de/radio-saw-weihnachten.webp",
+      "original": "192x192 PNG (upscaled)",
+      "source": "https://www.radiosaw.de/android-icon-192x192.png"
+    },
+    {
+      "id": "964567a8-0601-11e8-ae97-52543be04c81",
+      "name": "radio SAW - Urban Music",
+      "file": "de/radio-saw-weihnachten.webp",
+      "original": "192x192 PNG (upscaled)",
+      "source": "https://www.radiosaw.de/android-icon-192x192.png"
+    },
+    {
+      "id": "c74a2258-5120-4c81-9cdb-9eb59fa0216e",
+      "name": "radio SAW 103.3 FM",
+      "file": "de/radio-saw-weihnachten.webp",
+      "original": "192x192 PNG (upscaled)",
+      "source": "https://www.radiosaw.de/android-icon-192x192.png"
+    },
+    {
+      "id": "4d5a0d47-dfbc-43be-91bd-f3995f312324",
+      "name": "radio SAW Region Anhalt/Wittenberg",
+      "file": "de/radio-saw-region-anhalt-wittenberg.webp",
+      "original": "200x200 WEBP (upscaled)",
+      "source": "https://backend.radiosaw.de/sites/default/files/styles/square_tiny_200_x_200/public/2023-11/radio-saw-simulcast-anhalt-wittenberg.png.webp"
+    },
+    {
+      "id": "24335903-bdd8-47b7-a752-778b0b84c1f2",
+      "name": "radio SAW-2000er",
+      "file": "de/radio-saw-weihnachten.webp",
+      "original": "192x192 PNG (upscaled)",
+      "source": "https://www.radiosaw.de/android-icon-192x192.png"
+    },
+    {
+      "id": "5dfc8cbb-c6da-47b4-bda1-e981ea164a16",
+      "name": "radio SAW-70er",
+      "file": "de/radio-saw-weihnachten.webp",
+      "original": "192x192 PNG (upscaled)",
+      "source": "https://www.radiosaw.de/android-icon-192x192.png"
+    },
+    {
+      "id": "09522c00-14f5-418f-ac92-150ae2ac8566",
+      "name": "radio SAW-80er",
+      "file": "de/radio-saw-weihnachten.webp",
+      "original": "192x192 PNG (upscaled)",
+      "source": "https://www.radiosaw.de/android-icon-192x192.png"
+    },
+    {
+      "id": "98ea0de0-08f9-4e6b-a3ee-d8d9b50471ba",
+      "name": "radio SAW-90er",
+      "file": "de/radio-saw-weihnachten.webp",
+      "original": "192x192 PNG (upscaled)",
+      "source": "https://www.radiosaw.de/android-icon-192x192.png"
+    },
+    {
+      "id": "d0bbc2aa-7167-45a7-83e1-846fb763ee1f",
+      "name": "radio SAW-Fitness",
+      "file": "de/radio-saw-weihnachten.webp",
+      "original": "192x192 PNG (upscaled)",
+      "source": "https://www.radiosaw.de/android-icon-192x192.png"
+    },
+    {
+      "id": "3c9df200-2126-45fd-82ac-84fbf12fd914",
+      "name": "radio SAW-Hits für Kids",
+      "file": "de/radio-saw-weihnachten.webp",
+      "original": "192x192 PNG (upscaled)",
+      "source": "https://www.radiosaw.de/android-icon-192x192.png"
+    },
+    {
+      "id": "e3a7038e-5682-4579-be8a-0f58e99d95a1",
+      "name": "radio SAW-In The Mix",
+      "file": "de/radio-saw-weihnachten.webp",
+      "original": "192x192 PNG (upscaled)",
+      "source": "https://www.radiosaw.de/android-icon-192x192.png"
+    },
+    {
+      "id": "8109be7d-8fb6-43e6-a966-8114aca6b95f",
+      "name": "radio SAW-In The Mix 80er",
+      "file": "de/radio-saw-weihnachten.webp",
+      "original": "192x192 PNG (upscaled)",
+      "source": "https://www.radiosaw.de/android-icon-192x192.png"
+    },
+    {
+      "id": "e0c54d18-be16-4d56-a1e4-345b1a511376",
+      "name": "radio SAW-In The Mix 90er",
+      "file": "de/radio-saw-weihnachten.webp",
+      "original": "192x192 PNG (upscaled)",
+      "source": "https://www.radiosaw.de/android-icon-192x192.png"
+    },
+    {
+      "id": "a2559ef7-a669-48c3-af0e-b57e5f35cb5d",
+      "name": "radio SAW-Neuheiten",
+      "file": "de/radio-saw-weihnachten.webp",
+      "original": "192x192 PNG (upscaled)",
+      "source": "https://www.radiosaw.de/android-icon-192x192.png"
+    },
+    {
+      "id": "1a44ec6a-5420-476b-98e7-c93dee8ce106",
+      "name": "radio SAW-Oldies",
+      "file": "de/radio-saw-weihnachten.webp",
+      "original": "192x192 PNG (upscaled)",
+      "source": "https://www.radiosaw.de/android-icon-192x192.png"
+    },
+    {
+      "id": "12c0e9d9-727c-460b-ac1c-3f2ab8557fd8",
+      "name": "radio SAW-Party",
+      "file": "de/radio-saw-weihnachten.webp",
+      "original": "192x192 PNG (upscaled)",
+      "source": "https://www.radiosaw.de/android-icon-192x192.png"
+    },
+    {
+      "id": "68aa6485-e6b9-40bd-850b-2110cff50a20",
+      "name": "radio SAW-Relax",
+      "file": "de/radio-saw-weihnachten.webp",
+      "original": "192x192 PNG (upscaled)",
+      "source": "https://www.radiosaw.de/android-icon-192x192.png"
+    },
+    {
+      "id": "edd8b290-2051-435d-ba35-a1d39170dda4",
+      "name": "radio SAW-Rock Alternative",
+      "file": "de/radio-saw-weihnachten.webp",
+      "original": "192x192 PNG (upscaled)",
+      "source": "https://www.radiosaw.de/android-icon-192x192.png"
+    },
+    {
+      "id": "7f82fd46-08c5-4e47-9274-00f7ddcf38c1",
+      "name": "radio SAW-Rock Balladen",
+      "file": "de/radio-saw-weihnachten.webp",
+      "original": "192x192 PNG (upscaled)",
+      "source": "https://www.radiosaw.de/android-icon-192x192.png"
+    },
+    {
+      "id": "daac3eee-7755-4c7f-b353-49e8dd085fe9",
+      "name": "radio SAW-Rock Classic",
+      "file": "de/radio-saw-weihnachten.webp",
+      "original": "192x192 PNG (upscaled)",
+      "source": "https://www.radiosaw.de/android-icon-192x192.png"
+    },
+    {
+      "id": "20092c89-b227-4ccc-87f6-6484d2aaae85",
+      "name": "radio SAW-Schlagerparty",
+      "file": "de/radio-saw-weihnachten.webp",
+      "original": "192x192 PNG (upscaled)",
+      "source": "https://www.radiosaw.de/android-icon-192x192.png"
+    },
+    {
+      "id": "35adb5c7-5557-433f-af09-89b4066a5d63",
+      "name": "radio SAW-Synthie Pop",
+      "file": "de/radio-saw-weihnachten.webp",
+      "original": "192x192 PNG (upscaled)",
+      "source": "https://www.radiosaw.de/android-icon-192x192.png"
+    },
+    {
+      "id": "55dcde2e-ac93-453e-9cbd-4155be181fbb",
+      "name": "radio SAW-Urban Music",
+      "file": "de/radio-saw-weihnachten.webp",
+      "original": "192x192 PNG (upscaled)",
+      "source": "https://www.radiosaw.de/android-icon-192x192.png"
+    },
+    {
+      "id": "9f0f2ec4-4da5-4f77-a4ee-8565fc08f215",
+      "name": "radio SAW-Weihnachten",
+      "file": "de/radio-saw-weihnachten.webp",
+      "original": "192x192 PNG (upscaled)",
+      "source": "https://www.radiosaw.de/android-icon-192x192.png"
     },
     {
       "id": "e0f9d212-3b56-491a-8913-dcd36e5775cc",
@@ -9819,6 +10316,13 @@
       "source": "https://www.retrowelle.com/wp-content/uploads/2023/12/Logo-mit-Slogan.png"
     },
     {
+      "id": "42bb1251-30f3-4aa7-81b3-c40623e386b6",
+      "name": "RFH HD - Regionalfernsehen Harz",
+      "file": "de/rfh-hd-regionalfernsehen-harz.webp",
+      "original": "192x192 PNG (upscaled)",
+      "source": "https://www.rfh-tv.de/wp-content/uploads/go-x/u/5ab1d0cf-f72a-4932-802b-7720fd6da38f/w192,h192,rtfit,bg,el1,ex1,fpng/image.png?v=1787137066015"
+    },
+    {
       "id": "901887b0-69c4-48b6-bf87-6f9802f92e8f",
       "name": "RHB1",
       "file": "de/rhb1.webp",
@@ -10097,6 +10601,13 @@
       "file": "de/rockland-radio-mainz-wiesbaden.webp",
       "original": "595x596 PNG",
       "source": "https://www.rockland.de/fileadmin/footer-logos/DSN.svg"
+    },
+    {
+      "id": "9923ff04-fe29-4210-94c2-90ee5756318e",
+      "name": "ROCKLAND.fm",
+      "file": "de/rockland-fm.webp",
+      "original": "192x192 PNG (upscaled)",
+      "source": "https://www.rockland.fm/android-icon-192x192.png"
     },
     {
       "id": "d000b094-269a-4235-8c48-95a432df584e",
@@ -10624,11 +11135,32 @@
       "source": "https://www.rundfunkkombinat.de/wp-content/uploads/sites/143/2023/03/cropped-black_acro_only.png"
     },
     {
+      "id": "a1066341-205f-49fb-af1b-08ef8158efb4",
+      "name": "Rundfunkautist",
+      "file": "de/rundfunkautist.webp",
+      "original": "600x600 PNG",
+      "source": "https://assets.laut.fm/ad61aa7730ccfa14068dc85c4c6c76f8"
+    },
+    {
       "id": "657faa82-b0e5-463a-bdec-c5a5b0410d23",
       "name": "Rundfunkkombinat",
       "file": "de/rundfunk-kombinat-sachsen-320kbps.webp",
       "original": "512x512 PNG",
       "source": "https://www.rundfunkkombinat.de/wp-content/uploads/sites/143/2023/03/cropped-black_acro_only.png"
+    },
+    {
+      "id": "c816cc59-9bc1-4a11-9a00-15929d30e062",
+      "name": "Saalewelle",
+      "file": "de/saalewelle.webp",
+      "original": "1254x1254 PNG",
+      "source": "https://saalewelle.com/upload/LOGS%20RADIO%20TUNER/Saalewelle.de%20Sticker%20mit%20myTuner-Logo.png"
+    },
+    {
+      "id": "be04fd02-da19-4076-8b99-c86f2522a1d9",
+      "name": "Saalewelle Schlager",
+      "file": "de/saalewelle-schlager.webp",
+      "original": "5314x3433 PNG",
+      "source": "https://www.saalewelle-schlager.de/upload/Logo%20MATTE%20(1).png"
     },
     {
       "id": "72f47bd6-6f04-41a2-928d-1dc6ab624669",

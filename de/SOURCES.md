@@ -1489,3 +1489,66 @@ This folder grows in state batches. The app repository's `batches/` folder recor
 | delta radio - Deutsch [64 aac] | `delta-radio-deutsch-64-aac.webp` | 1024x768 WEBP | https://images.deltaradio.de/files/2025-05/app_und_web_header_15_1.png?crop=1333%2C1000%2Ccenter%2Cmiddle&h=&rect=center%2Cmiddle%2C1333%2C1000&w=800&width=1024 |
 | Laut.FM Mojo | `laut-fm-kinderradio.webp` | 300x300 PNG | https://lh3.ggpht.com/a4M_Oyz2Jek1bkcRe8I7v3A8clEOoOI8Y-NiYuuICuw0wOHwaZgMUit4rRgC18mGZMo_=w300 |
 | Rock Antenne Coversongs | `rock-antenne-hamburg-aac.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/81/24/d381242e-12fa-4c1b-d06a-85084fad04ea/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.jpg |
+| MDR Sachsen-Anhalt | `mdr-sachsen-anhalt.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/be/61/d3/be61d359-cb8b-7c78-d8d7-921f869f7745/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg |
+| Radio Corax | `radio-corax.webp` | 200x138 PNG (upscaled) | https://radiocorax.de/wp-content/uploads/2026/10/corax-header-logo.png |
+| radio SAW-Weihnachten | `radio-saw-weihnachten.webp` | 192x192 PNG (upscaled) | https://www.radiosaw.de/android-icon-192x192.png |
+| MDR JUMP | `mdr-jump.webp` | 1920x1080 WEBP | https://images.mdr.de/image/b9fe3a54-ad0c-4f20-8ac3-9dca0c95f705/AAABnXRUSRI/AAABnSSvrFg/16x9-big/logo-green-100.webp?width=1920 |
+| 1A Fitness Hits | `1a-fitness-hits.webp` | 340x343 PNG | https://www.1a-webradio.de/sites/default/files/logo-webradio.png |
+| MDR Kultur 192 AAC | `mdr-kultur-192-aac.webp` | 256x256 PNG | https://www.mdr.de/resources/assets/resources/images/favicon/favicon.svg |
+| radio SAW | `radio-saw-weihnachten.webp` | 192x192 PNG (upscaled) | https://www.radiosaw.de/android-icon-192x192.png |
+| radio SAW-Synthie Pop | `radio-saw-weihnachten.webp` | 192x192 PNG (upscaled) | https://www.radiosaw.de/android-icon-192x192.png |
+| MDR SACHSEN-ANHALT Stendal | `mdr-sachsen-anhalt.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/be/61/d3/be61d359-cb8b-7c78-d8d7-921f869f7745/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg |
+| radio SAW-In The Mix 80er | `radio-saw-weihnachten.webp` | 192x192 PNG (upscaled) | https://www.radiosaw.de/android-icon-192x192.png |
+| Radio CORAX Halle (256kbps) | `radio-corax-halle-256kbps.webp` | 800x789 GIF | https://ffk.radiocorax.de/wp-content/uploads/2026/05/FFK-Logo_unterzeilenCX.gif |
+| radio SAW-In The Mix 90er | `radio-saw-weihnachten.webp` | 192x192 PNG (upscaled) | https://www.radiosaw.de/android-icon-192x192.png |
+| MDR SACHSEN-ANHALT Dessau | `mdr-sachsen-anhalt.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/be/61/d3/be61d359-cb8b-7c78-d8d7-921f869f7745/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg |
+| Radio SAW - Relax | `radio-saw-weihnachten.webp` | 192x192 PNG (upscaled) | https://www.radiosaw.de/android-icon-192x192.png |
+| Rundfunkautist | `rundfunkautist.webp` | 600x600 PNG | https://assets.laut.fm/ad61aa7730ccfa14068dc85c4c6c76f8 |
+| radio SAW-Rock Alternative | `radio-saw-weihnachten.webp` | 192x192 PNG (upscaled) | https://www.radiosaw.de/android-icon-192x192.png |
+| MDR SACHSEN-ANHALT Magdeburg | `mdr-sachsen-anhalt.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/be/61/d3/be61d359-cb8b-7c78-d8d7-921f869f7745/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg |
+| MDR SACHSEN-ANHALT Halle | `mdr-sachsen-anhalt.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/be/61/d3/be61d359-cb8b-7c78-d8d7-921f869f7745/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg |
+| MDR SACHSEN-ANHALT – Das Radio wie wir | `mdr-sachsen-anhalt.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/be/61/d3/be61d359-cb8b-7c78-d8d7-921f869f7745/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg |
+| kultur MD TV | `kultur-md-tv.webp` | 500x292 JPEG (upscaled) | https://shop-lady-sava.de/storage/images/Logo_LadySava_500_292.jpg?hash=c8dffdab39a607987cbe972f0544fb06cbd40e89&shop=5b06525a-a49a-4245-a3ec-0bbae73b1ce9 |
+| R.SA LEIPZIG | `r-sa-leipzig.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0b/a9/70/0ba97041-2ad9-98f4-a578-b89f2c53062d/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.jpg |
+| 1A Partyschlager | `1a-fitness-hits.webp` | 340x343 PNG | https://www.1a-webradio.de/sites/default/files/logo-webradio.png |
+| radio SAW 103.3 FM | `radio-saw-weihnachten.webp` | 192x192 PNG (upscaled) | https://www.radiosaw.de/android-icon-192x192.png |
+| radio SAW-Party | `radio-saw-weihnachten.webp` | 192x192 PNG (upscaled) | https://www.radiosaw.de/android-icon-192x192.png |
+| radio SAW-Schlagerparty | `radio-saw-weihnachten.webp` | 192x192 PNG (upscaled) | https://www.radiosaw.de/android-icon-192x192.png |
+| radio SAW-70er | `radio-saw-weihnachten.webp` | 192x192 PNG (upscaled) | https://www.radiosaw.de/android-icon-192x192.png |
+| MDR SPUTNIK | `mdr-sputnik.webp` | 1920x1080 WEBP | https://images.mdr.de/image/55bd42e8-d7b7-4716-b7ba-1640ca5229f3/AAABnSIDigg/AAABnSSvrFg/16x9-big/sputnik-logo-tuerkis-100.webp?width=1920 |
+| 1A Good Life | `1a-fitness-hits.webp` | 340x343 PNG | https://www.1a-webradio.de/sites/default/files/logo-webradio.png |
+| radio SAW-2000er | `radio-saw-weihnachten.webp` | 192x192 PNG (upscaled) | https://www.radiosaw.de/android-icon-192x192.png |
+| 1A Hits für Kids | `1a-fitness-hits.webp` | 340x343 PNG | https://www.1a-webradio.de/sites/default/files/logo-webradio.png |
+| radio SAW-90er | `radio-saw-weihnachten.webp` | 192x192 PNG (upscaled) | https://www.radiosaw.de/android-icon-192x192.png |
+| Hitradio Antenne Sachsen-Anhalt | `hitradio-antenne-sachsen-anhalt.webp` | 370x370 JPEG | https://pbs.twimg.com/profile_images/469051279486906368/QLjkWvWr.jpeg |
+| radio SAW-Neuheiten | `radio-saw-weihnachten.webp` | 192x192 PNG (upscaled) | https://www.radiosaw.de/android-icon-192x192.png |
+| radio SAW-80er | `radio-saw-weihnachten.webp` | 192x192 PNG (upscaled) | https://www.radiosaw.de/android-icon-192x192.png |
+| MDR NOVA | `hitradio-antenne-sachsen-anhalt.webp` | 370x370 JPEG | https://pbs.twimg.com/profile_images/469051279486906368/QLjkWvWr.jpeg |
+| radio SAW-Fitness | `radio-saw-weihnachten.webp` | 192x192 PNG (upscaled) | https://www.radiosaw.de/android-icon-192x192.png |
+| Radio Corax (256k) | `radio-corax.webp` | 200x138 PNG (upscaled) | https://radiocorax.de/wp-content/uploads/2026/10/corax-header-logo.png |
+| Radio CORAX – 95,9 MHz UKW | `radio-corax-95-9-mhz-ukw.webp` | 937x647 PNG | https://orga.radiocorax.de/wp-content/uploads/2024/03/CORAXLOGO_schwarz_transparenter_hintergrund.png |
+| radio SAW-In The Mix | `radio-saw-weihnachten.webp` | 192x192 PNG (upscaled) | https://www.radiosaw.de/android-icon-192x192.png |
+| radio SAW-Hits für Kids | `radio-saw-weihnachten.webp` | 192x192 PNG (upscaled) | https://www.radiosaw.de/android-icon-192x192.png |
+| PUNKTum HD - Regionalfernsehen Mansfeld-Südharz | `punktum-hd-regionalfernsehen-mansfeld-sudharz.webp` | 512x512 WEBP | https://punktum-fernsehen.de/wp-content/uploads/2026/04/cropped-Logo_Final-scaled-2.webp |
+| 95.9 RTL | `95-9-rtl.webp` | 400x400 JPEG | https://assets.chaos.social/accounts/avatars/000/041/324/original/c8d69812707df2ce.jpeg |
+| 1A Urban Music | `1a-fitness-hits.webp` | 340x343 PNG | https://www.1a-webradio.de/sites/default/files/logo-webradio.png |
+| Hitradio Connewitz | `95-9-rtl.webp` | 400x400 JPEG | https://assets.chaos.social/accounts/avatars/000/041/324/original/c8d69812707df2ce.jpeg |
+| radio SAW-Rock Balladen | `radio-saw-weihnachten.webp` | 192x192 PNG (upscaled) | https://www.radiosaw.de/android-icon-192x192.png |
+| MerseblattFM | `merseblattfm.webp` | 2048x2048 PNG | https://merseblattfm.de/wp-content/uploads/2026/04/MerseBlattFM_Logo-trans.png |
+| MDR TWEENS | `mdr-kultur-192-aac.webp` | 256x256 PNG | https://www.mdr.de/resources/assets/resources/images/favicon/favicon.svg |
+| Saalewelle | `saalewelle.webp` | 1254x1254 PNG | https://saalewelle.com/upload/LOGS%20RADIO%20TUNER/Saalewelle.de%20Sticker%20mit%20myTuner-Logo.png |
+| BLK TV HD - Regionalfernsehen Burgenlandkreis | `blk-tv-hd-regionalfernsehen-burgenlandkreis.webp` | 1858x509 PNG | https://www.blkregional.de/wp-content/uploads/2025/06/cropped-cropped-cropped-BLK-TV-Logo-1.png |
+| radio SAW-Rock Classic | `radio-saw-weihnachten.webp` | 192x192 PNG (upscaled) | https://www.radiosaw.de/android-icon-192x192.png |
+| Klang Ruinen | `klang-ruinen.webp` | 2337x2288 JPEG | https://assets.laut.fm/c9d34f68910f68e0e088fe7995495163?t=_120x120 |
+| Hitradio Corax | `95-9-rtl.webp` | 400x400 JPEG | https://assets.chaos.social/accounts/avatars/000/041/324/original/c8d69812707df2ce.jpeg |
+| Radio Saalewelle | `saalewelle.webp` | 1254x1254 PNG | https://saalewelle.com/upload/LOGS%20RADIO%20TUNER/Saalewelle.de%20Sticker%20mit%20myTuner-Logo.png |
+| Saalewelle Schlager | `saalewelle-schlager.webp` | 5314x3433 PNG | https://www.saalewelle-schlager.de/upload/Logo%20MATTE%20(1).png |
+| ROCKLAND.fm | `rockland-fm.webp` | 192x192 PNG (upscaled) | https://www.rockland.fm/android-icon-192x192.png |
+| RFH HD - Regionalfernsehen Harz | `rfh-hd-regionalfernsehen-harz.webp` | 192x192 PNG (upscaled) | https://www.rfh-tv.de/wp-content/uploads/go-x/u/5ab1d0cf-f72a-4932-802b-7720fd6da38f/w192,h192,rtfit,bg,el1,ex1,fpng/image.png?v=1787137066015 |
+| radio SAW-Oldies | `radio-saw-weihnachten.webp` | 192x192 PNG (upscaled) | https://www.radiosaw.de/android-icon-192x192.png |
+| radio SAW - Urban Music | `radio-saw-weihnachten.webp` | 192x192 PNG (upscaled) | https://www.radiosaw.de/android-icon-192x192.png |
+| JCRadio | `jcradio.webp` | 512x512 PNG | https://m.polobet663.com/wp-content/uploads/2024/08/cropped-favicon.png |
+| h2radio | `h2radio.webp` | 512x512 PNG | https://www.h2radio.de/wp/wp-content/uploads/2020/03/cropped-h2radio_logo_rund-1.png |
+| radio SAW - Good Life | `radio-saw-weihnachten.webp` | 192x192 PNG (upscaled) | https://www.radiosaw.de/android-icon-192x192.png |
+| radio SAW Region Anhalt/Wittenberg | `radio-saw-region-anhalt-wittenberg.webp` | 200x200 WEBP (upscaled) | https://backend.radiosaw.de/sites/default/files/styles/square_tiny_200_x_200/public/2023-11/radio-saw-simulcast-anhalt-wittenberg.png.webp |
+| MDF1 HD - Regionalfernsehen Magdeburg | `mdf1-hd-regionalfernsehen-magdeburg.webp` | 120x120 PNG (upscaled) | https://www.mdf1.de/img/apple-touch-icon-120x120.png |
