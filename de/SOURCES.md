@@ -6,7 +6,8 @@ These are the covers for the top 40 rows for Germany by plays in Radio Browser. 
 
 Station logos are trademarks of their owners and are used here for station identification only. Covers were downloaded on 2026-12-13 from the URLs below. Where only a small image existed, it was upscaled and marked in the Original column.
 
-This folder does not hold every station in Germany.
+<!-- state batches -->
+This folder grows in state batches. `batches/` records the station ids in each batch.
 
 | Station | Final cover | Original | Source |
 | --- | --- | --- | --- |
@@ -50,3 +51,126 @@ This folder does not hold every station in Germany.
 | Bayern 2 | `bayern-2.webp` | 2048×2048 PNG | https://api.ardmediathek.de/image-service/images/urn:ard:image:5d72d15e88d309ec?w=2048 |
 | Klassik Radio - Live | `klassik-radio-live.webp` | 512×512 PNG | https://www.klassikradio.de/img/og_image_fallback.png |
 | TechnoBase.FM | `technobase-fm.webp` | 1024×1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c2/3c/4a/c23c4a50-a012-9f11-8e29-1037a02ffafb/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/1024x1024bb.jpg |
+| Chillhouse Live | `chillhouse-live.webp` | 557x556 PNG | https://chillhouse-live.com/site/logo-mark.png |
+| Radio PSR | `radio-psr.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c9/01/13/c9011318-d742-5751-2929-7b000726abe5/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.jpg |
+| MDR Kultur (AAC, high) | `mdr-kultur-aac-high.webp` | 1920x1080 WEBP | https://images.mdr.de/image/51170fd5-f08c-4ea3-804f-c2ee6d8fc53b/AAABnSEkQVI/AAABnSSvrFg/16x9-big/logo-118.webp?width=1920 |
+| MDR Sachsen | `mdr-sachsen.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/be/61/d3/be61d359-cb8b-7c78-d8d7-921f869f7745/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg |
+| RADIO PSR Weihnachts-Superhits | `radio-psr.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c9/01/13/c9011318-d742-5751-2929-7b000726abe5/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.jpg |
+| Radio Dresden - Weihnachtsradio | `radio-dresden-weihnachtsradio.webp` | 1402x1402 PNG | https://static.radiodresden.de/cms/data/slp/Webradio/Radio_Dresden/radio-dresden-weihnacht.svg |
+| MDR SACHSEN – Das Sachsenradio | `mdr-sachsen.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/be/61/d3/be61d359-cb8b-7c78-d8d7-921f869f7745/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg |
+| Antenne Sachsen | `antenne-sachsen.webp` | 180x180 PNG (upscaled) | https://assets.bcs-systems.de/img/favicons/antenne-sachsen-favicon.png |
+| Radio Dresden | `radio-dresden.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/c3/88/29/c388293f-a25d-cb1a-1fbf-a889bf7543aa/AppIcon-0-0-1x_U007emarketing-0-0-0-5-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/1024x1024bb.jpg |
+| RADIO PSR Live | `radio-psr.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c9/01/13/c9011318-d742-5751-2929-7b000726abe5/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.jpg |
+| Radio Leipzig | `radio-leipzig.webp` | 180x180 PNG | https://www.radioleipzig.de/favicon.ico |
+| R.SA Weihnachtsradio | `r-sa-weihnachtsradio.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0b/a9/70/0ba97041-2ad9-98f4-a578-b89f2c53062d/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.jpg |
+| Hitradio rtl dresden | `hitradio-rtl-dresden.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/86/f9/f4/86f9f4a6-4227-4518-d2a2-e14a50d80f7d/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.jpg |
+| R.SA | `r-sa-weihnachtsradio.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0b/a9/70/0ba97041-2ad9-98f4-a578-b89f2c53062d/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.jpg |
+| RADIO PSR Partymix | `radio-psr.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c9/01/13/c9011318-d742-5751-2929-7b000726abe5/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.jpg |
+| HITRADIO RTL Oldies | `hitradio-rtl-dresden.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/86/f9/f4/86f9f4a6-4227-4518-d2a2-e14a50d80f7d/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.jpg |
+| Radio Blau | `radio-blau-mairlist.webp` | 619x462 PNG | https://intern.radioblau.de//media/shows/2024/04/02/radioblau-mittagspause-logo-v2.png |
+| MDR Sachsen Leipzig | `mdr-sachsen.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/be/61/d3/be61d359-cb8b-7c78-d8d7-921f869f7745/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg |
+| R.SA Musik Mix Nonstop | `r-sa-weihnachtsradio.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0b/a9/70/0ba97041-2ad9-98f4-a578-b89f2c53062d/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.jpg |
+| R.SA LIVE | `r-sa-weihnachtsradio.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0b/a9/70/0ba97041-2ad9-98f4-a578-b89f2c53062d/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.jpg |
+| apollo radio))) [aac] | `apollo-radio-aac.webp` | 180x180 WEBP (upscaled) | https://static.apolloradio.de/_assets/b064a890bbf9c9aa23cf2441594fe780/tpl/apollo/favicon/touch-icon-180x180.png?1796914322 |
+| Radio Lausitz | `radio-lausitz.webp` | 180x180 PNG | https://www.radiolausitz.de/favicon.ico |
+| ANTENNE SACHSEN Leipzig | `antenne-sachsen.webp` | 180x180 PNG (upscaled) | https://assets.bcs-systems.de/img/favicons/antenne-sachsen-favicon.png |
+| Radio Erzgebirge Weihnachtsradio | `radio-erzgebirge-weihnachtsradio.webp` | 180x180 PNG (upscaled) | https://static.radioerzgebirge.de/_assets/b064a890bbf9c9aa23cf2441594fe780/tpl/slp/favicon/radioerzgebirge_favicon.png?1796914322 |
+| R.SA Italo Disco | `r-sa-weihnachtsradio.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0b/a9/70/0ba97041-2ad9-98f4-a578-b89f2c53062d/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.jpg |
+| RADIO PSR LIVE Dresden | `radio-psr.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c9/01/13/c9011318-d742-5751-2929-7b000726abe5/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.jpg |
+| MDR AKTUELL | `mdr-aktuell.webp` | 256x256 PNG | https://www.mdr.de/resources/assets/resources/images/favicon/favicon.svg |
+| Gewandhaus Radio | `gewandhaus-radio.webp` | 512x512 WEBP | https://www.gewandhausradio.de/wp-content/uploads/2025/04/cropped-favicon.webp |
+| R.SA Maxis Maximal | `r-sa-weihnachtsradio.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0b/a9/70/0ba97041-2ad9-98f4-a578-b89f2c53062d/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.jpg |
+| R.SA 80er Disco | `r-sa-weihnachtsradio.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0b/a9/70/0ba97041-2ad9-98f4-a578-b89f2c53062d/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.jpg |
+| RADIO PSR Supermix Nonstop | `radio-psr.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c9/01/13/c9011318-d742-5751-2929-7b000726abe5/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.jpg |
+| R.SA 80er Italo Disco Hits | `r-sa-weihnachtsradio.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0b/a9/70/0ba97041-2ad9-98f4-a578-b89f2c53062d/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.jpg |
+| Hitradio RTL Chemnitz | `hitradio-rtl-dresden.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/86/f9/f4/86f9f4a6-4227-4518-d2a2-e14a50d80f7d/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.jpg |
+| PRIMAL.FM DRESDEN | `primal-fm-dresden.webp` | 939x690 PNG | https://primal.fm/icon/ms-icon-144x144.png |
+| Hitradio RTL Schlager | `hitradio-rtl-dresden.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/86/f9/f4/86f9f4a6-4227-4518-d2a2-e14a50d80f7d/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.jpg |
+| RADIO PSR 90er Dance | `radio-psr.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c9/01/13/c9011318-d742-5751-2929-7b000726abe5/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.jpg |
+| R.SA Beatles [64 kbps] | `r-sa-weihnachtsradio.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0b/a9/70/0ba97041-2ad9-98f4-a578-b89f2c53062d/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.jpg |
+| RADIO PSR Chartbreaker | `radio-psr.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c9/01/13/c9011318-d742-5751-2929-7b000726abe5/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.jpg |
+| DressFM (New Yorker Global) | `dressfm-new-yorker-global.webp` | 512x512 PNG | https://wolke.radiocorax.de/index.php/apps/theming/icon?v=804940f2 |
+| R.SA Beatles Radio | `r-sa-weihnachtsradio.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0b/a9/70/0ba97041-2ad9-98f4-a578-b89f2c53062d/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.jpg |
+| Techno-Hub Radio | `techno-hub-radio.webp` | 1200x630 JPEG | https://techno-hub.de/brand/img/og-radio.jpg |
+| Radio PSR 90er | `radio-psr.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c9/01/13/c9011318-d742-5751-2929-7b000726abe5/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.jpg |
+| R.SA Rolling Stones Radio | `r-sa-weihnachtsradio.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0b/a9/70/0ba97041-2ad9-98f4-a578-b89f2c53062d/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.jpg |
+| RADIO PSR 2000er | `radio-psr.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c9/01/13/c9011318-d742-5751-2929-7b000726abe5/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.jpg |
+| Radio Zwickau Weihnachtsradio | `radio-zwickau-weihnachtsradio.webp` | 180x180 PNG (upscaled) | https://static.radiozwickau.de/_assets/b064a890bbf9c9aa23cf2441594fe780/tpl/slp/favicon/radiozwickau_favicon.png?1796914322 |
+| R.SA 80er Hits | `r-sa-weihnachtsradio.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0b/a9/70/0ba97041-2ad9-98f4-a578-b89f2c53062d/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.jpg |
+| RADIO PSR - Gute Laune Hits | `radio-psr.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c9/01/13/c9011318-d742-5751-2929-7b000726abe5/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.jpg |
+| RADIO PSR 80er | `radio-psr.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c9/01/13/c9011318-d742-5751-2929-7b000726abe5/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.jpg |
+| Radio PSR Sommerhits \| AAC 64 kbps | `radio-psr.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c9/01/13/c9011318-d742-5751-2929-7b000726abe5/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.jpg |
+| R.SA Oldie-Club | `r-sa-weihnachtsradio.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0b/a9/70/0ba97041-2ad9-98f4-a578-b89f2c53062d/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.jpg |
+| hitradio rtl sachsen | `hitradio-rtl-dresden.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/86/f9/f4/86f9f4a6-4227-4518-d2a2-e14a50d80f7d/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.jpg |
+| RADIO PSR Sachsensongs | `radio-psr.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c9/01/13/c9011318-d742-5751-2929-7b000726abe5/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.jpg |
+| R.SA Ostrock | `r-sa-weihnachtsradio.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0b/a9/70/0ba97041-2ad9-98f4-a578-b89f2c53062d/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.jpg |
+| Radio PSR Partymix \| AAC 64 kbps | `radio-psr.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c9/01/13/c9011318-d742-5751-2929-7b000726abe5/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.jpg |
+| Radio Leipzig - 80 er Kulthits | `radio-leipzig-80-er-kulthits.webp` | 180x180 PNG | https://assets.bcs-systems.de/img/favicons/radio-leipzig-favicon.svg |
+| R.SA 70er Oldies | `r-sa-weihnachtsradio.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0b/a9/70/0ba97041-2ad9-98f4-a578-b89f2c53062d/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.jpg |
+| Radio PSR 90er \| AAC 64 kbps | `radio-psr.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c9/01/13/c9011318-d742-5751-2929-7b000726abe5/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.jpg |
+| MDR SAKSKA Serbski rozhłós jako livestream | `mdr-aktuell.webp` | 256x256 PNG | https://www.mdr.de/resources/assets/resources/images/favicon/favicon.svg |
+| Radio Erzgebirge R.SA 107.7 | `radio-erzgebirge-r-sa-107-7.webp` | 512x512 PNG | https://radioerzgebirge-online.de/wp-content/uploads/2018/07/cropped-Radio-Erz-Favicon.png |
+| R.SA 60er Oldies | `r-sa-weihnachtsradio.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0b/a9/70/0ba97041-2ad9-98f4-a578-b89f2c53062d/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.jpg |
+| Radio PSR Chemnitz \| AAC 64 kbps | `radio-psr.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c9/01/13/c9011318-d742-5751-2929-7b000726abe5/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.jpg |
+| R.SA Disco | `r-sa-weihnachtsradio.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0b/a9/70/0ba97041-2ad9-98f4-a578-b89f2c53062d/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.jpg |
+| SecondRadio ZWEI | `secondradio.webp` | 8859x3100 WEBP | https://radio-zett.org/wp-content/uploads/2026/11/partnerschaften_fuer_demokratie_logo.webp |
+| DressFM (New Yorker Germany) | `dressfm-new-yorker-germany.webp` | 512x512 PNG | https://cloud.rundfunkkombinat.de/apps/theming/icon?v=59b0f248 |
+| Radio PSR Live Chemnitz | `radio-psr.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c9/01/13/c9011318-d742-5751-2929-7b000726abe5/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.jpg |
+| ARD Dolby Atmos Test | `ard-dolby-atmos-test.webp` | 1024x1024 PNG | https://assets.chaos.social/site_uploads/files/000/000/003/1024/6a84c91a19246e78.png |
+| R.SA 1.000 Achtziger | `r-sa-weihnachtsradio.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0b/a9/70/0ba97041-2ad9-98f4-a578-b89f2c53062d/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.jpg |
+| R.SA - Das Schnarchnasenradio | `r-sa-weihnachtsradio.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0b/a9/70/0ba97041-2ad9-98f4-a578-b89f2c53062d/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.jpg |
+| SachsenEins | `sachseneins.webp` | 1100x270 PNG | https://radio.sachsen-media.de/logo.svg |
+| MDR Sachsen Chemnitz | `mdr-sachsen.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/be/61/d3/be61d359-cb8b-7c78-d8d7-921f869f7745/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg |
+| Rundfunk-Kombinat Sachsen (320kbps) | `rundfunk-kombinat-sachsen-320kbps.webp` | 512x512 PNG | https://www.rundfunkkombinat.de/wp-content/uploads/sites/143/2023/03/cropped-black_acro_only.png |
+| egoFM Sachsen [LQ] | `egofm-sachsen-lq.webp` | 17128x5707 PNG | https://www.egofm.de/images/site/logo_white.svg |
+| Radio PSR Dresden \| AAC 64 kbps | `radio-psr.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c9/01/13/c9011318-d742-5751-2929-7b000726abe5/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.jpg |
+| Radio Onimai | `radio-onimai.webp` | 600x600 PNG | https://radio.onimai.eu/assets/radio/radio-onimai-600.png |
+| radioGAGA - World's First 100% AI Radio Station | `radiogaga-world-s-first-100-ai-radio.webp` | 192x192 PNG (upscaled) | https://www.radiogaga.ai/favicon-192.png |
+| Phönix Power Radio | `phonix-power-radio.webp` | 394x394 PNG | https://www.phoenix-power-radio.net/images/favicon.ico |
+| Leipzig Beatzz | `leipzig-beatzz.webp` | 1024x1024 PNG | https://www.leipzig-beatzz.de/beatzz-b-logo-red.png?v=5 |
+| SACHSEN eins | `sachsen-eins.webp` | 1200x1200 JPEG | https://i.ibb.co/xDVYHcD/LOGO-SACHSEN-eins.jpg |
+| R.SA Dieter Bohlen Stream | `r-sa-weihnachtsradio.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0b/a9/70/0ba97041-2ad9-98f4-a578-b89f2c53062d/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.jpg |
+| R.SA Hinhörkanal | `r-sa-weihnachtsradio.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0b/a9/70/0ba97041-2ad9-98f4-a578-b89f2c53062d/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.jpg |
+| coloZett | `colozett.webp` | 180x180 PNG (upscaled) | https://programm.coloradio.org/agenda/img/favicons/apple-touch-icon.png |
+| MDR Sachsen Sorbisches Programm | `mdr-sachsen.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/be/61/d3/be61d359-cb8b-7c78-d8d7-921f869f7745/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg |
+| egoFM Sachsen [HQ] | `egofm-sachsen-lq.webp` | 17128x5707 PNG | https://www.egofm.de/images/site/logo_white.svg |
+| SACHSENeins Dresden 1080p | `sachseneins-dresden-1080p.webp` | 512x512 PNG | https://www.sachsen-fernsehen.de/storage/thumbs/512x512/r:1660670391/1068454.png |
+| Rundfunkkombinat | `rundfunk-kombinat-sachsen-320kbps.webp` | 512x512 PNG | https://www.rundfunkkombinat.de/wp-content/uploads/sites/143/2023/03/cropped-black_acro_only.png |
+| Radio amR | `radio-amr.webp` | 1000x1000 JPEG | https://c25.radioboss.fm/stationlogo/425.jpg?r=91 |
+| Radio Zett | `radio-zett.webp` | 482x476 PNG | https://zett-stream.de/static/uploads/radio_zett/album_art.1781224792.png |
+| Radio Erzgebirge Livestream [AAC 64] | `radio-erzgebirge-livestream-aac-64.webp` | 180x180 PNG | https://www.radioerzgebirge.de/favicon.ico |
+| Radio UNiCC - einzig, nicht artig ...  - www.radio-unicc.de | `radio-unicc-einzig-nicht-artig-www-radio.webp` | 250x250 PNG (upscaled) | https://stream.radio-unicc.de/images/Logo-Radio_UNiCC.png |
+| TechnikRADIO | `technikradio.webp` | 192x192 PNG (upscaled) | https://technikradio.de/wp-content/uploads/2017/01/android-chrome-192x192.png |
+| Radio Blau mAirList | `radio-blau-mairlist.webp` | 550x280 PNG | https://intern.radioblau.de/static/img/radioblau-logo.svg |
+| SecondRadio | `secondradio.webp` | 512x512 PNG | https://www.secondradio.de/webcfg/SR_Logo_Signet.png |
+| PSR Love-Songs | `radio-psr.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c9/01/13/c9011318-d742-5751-2929-7b000726abe5/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.jpg |
+| R.SA Sommer | `r-sa-weihnachtsradio.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0b/a9/70/0ba97041-2ad9-98f4-a578-b89f2c53062d/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.jpg |
+| R.SA Country | `r-sa-weihnachtsradio.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0b/a9/70/0ba97041-2ad9-98f4-a578-b89f2c53062d/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.jpg |
+| radioGAGA | `radiogaga-world-s-first-100-ai-radio.webp` | 192x192 PNG (upscaled) | https://www.radiogaga.ai/favicon-192.png |
+| SACHSENeins Chemnitz 1080p | `sachseneins-dresden-1080p.webp` | 512x512 PNG | https://www.sachsen-fernsehen.de/storage/thumbs/512x512/r:1660670391/1068454.png |
+| R.SA Schlager | `r-sa-weihnachtsradio.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0b/a9/70/0ba97041-2ad9-98f4-a578-b89f2c53062d/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.jpg |
+| SACHSENeins 1080p | `sachseneins-dresden-1080p.webp` | 512x512 PNG | https://www.sachsen-fernsehen.de/storage/thumbs/512x512/r:1660670391/1068454.png |
+| SACHSENeins Leipzig 1080p | `sachseneins-dresden-1080p.webp` | 512x512 PNG | https://www.sachsen-fernsehen.de/storage/thumbs/512x512/r:1660670391/1068454.png |
+| RADIO PSR Hits fuer kleine Kids | `radio-psr.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c9/01/13/c9011318-d742-5751-2929-7b000726abe5/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.jpg |
+| R.SA Oldieclub | `r-sa-weihnachtsradio.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0b/a9/70/0ba97041-2ad9-98f4-a578-b89f2c53062d/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.jpg |
+| R.SA - Das Beatles Radio | `r-sa-weihnachtsradio.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0b/a9/70/0ba97041-2ad9-98f4-a578-b89f2c53062d/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.jpg |
+| RADIO PSR Pop Dance | `radio-psr.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c9/01/13/c9011318-d742-5751-2929-7b000726abe5/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.jpg |
+| R.SA Rockzirkus | `r-sa-weihnachtsradio.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0b/a9/70/0ba97041-2ad9-98f4-a578-b89f2c53062d/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.jpg |
+| R.SA LIVE Dresden | `r-sa-weihnachtsradio.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0b/a9/70/0ba97041-2ad9-98f4-a578-b89f2c53062d/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.jpg |
+| RADIO PSR Sinnlos-Telefon | `radio-psr.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c9/01/13/c9011318-d742-5751-2929-7b000726abe5/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.jpg |
+| Radio Leipzig zwei | `radio-leipzig-zwei.webp` | 180x180 PNG (upscaled) | https://static.radioleipzig.de/_assets/b064a890bbf9c9aa23cf2441594fe780/tpl/slp/favicon/radioleipzig_favicon.png?1796914322 |
+| RADIO PSR Sommerhits | `radio-psr.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c9/01/13/c9011318-d742-5751-2929-7b000726abe5/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.jpg |
+| Radio Leipzig Freitag Nacht | `radio-leipzig.webp` | 180x180 PNG | https://www.radioleipzig.de/favicon.ico |
+| R.SA 60ew Oldies | `r-sa-weihnachtsradio.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0b/a9/70/0ba97041-2ad9-98f4-a578-b89f2c53062d/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.jpg |
+| R.SA Hinhoerkanal | `r-sa-weihnachtsradio.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0b/a9/70/0ba97041-2ad9-98f4-a578-b89f2c53062d/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.jpg |
+| ONCE FM | `once-fm.webp` | 2048x2048 PNG | https://assets.laut.fm/63b5467eb2c4ee79fdae8caa4fb74f72 |
+| MDR Sachsen Event | `mdr-sachsen.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/be/61/d3/be61d359-cb8b-7c78-d8d7-921f869f7745/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg |
+| R.SA Classic Rock | `r-sa-weihnachtsradio.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0b/a9/70/0ba97041-2ad9-98f4-a578-b89f2c53062d/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.jpg |
+| Radio Leipzig - 90er | `radio-leipzig.webp` | 180x180 PNG | https://www.radioleipzig.de/favicon.ico |
+| Radio Leipzig 90er XXL | `radio-leipzig-zwei.webp` | 180x180 PNG (upscaled) | https://static.radioleipzig.de/_assets/b064a890bbf9c9aa23cf2441594fe780/tpl/slp/favicon/radioleipzig_favicon.png?1796914322 |
+| RADIO PSR Deutschpop Nonstop | `radio-psr.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c9/01/13/c9011318-d742-5751-2929-7b000726abe5/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.jpg |
+| RADIO PSR Relax | `radio-psr.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c9/01/13/c9011318-d742-5751-2929-7b000726abe5/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.jpg |
+| RADIO PSR Grosse Kids | `radio-psr.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c9/01/13/c9011318-d742-5751-2929-7b000726abe5/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.jpg |
+| R.SA 1.000 90er | `r-sa-weihnachtsradio.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0b/a9/70/0ba97041-2ad9-98f4-a578-b89f2c53062d/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.jpg |
+| Sechsperten Radio | `sechsperten-radio.webp` | 300x300 PNG | https://sites.google.com/sitesv-images-rt/APXyLQfF6YfM1JwCYWlV6LEaK3fDrS4C0s89wXTrupC4X-WO57OyrmRC6CfaTcDq2yKzo7oUmNQaH6Wqb4QVT2uvmlk-hJAfFuvgtTVI34U-JQjGmDZ2mJL_zNPl74djDVAXNorON9wGWpVUqSbk_kCEvsZ7epDWjtIBN2OdCuGyJ5sshWxt7AFTYCjAsmBH_ag=w16383 |
+| Star FM Sachsen | `star-fm-sachsen.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3f/44/1d/3f441d9c-2b36-8e95-0ac7-6b1ef0487490/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.jpg |
