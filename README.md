@@ -3,8 +3,9 @@
 Cover art for the Radiyo radio app. Each cover is a 1024 × 1024 WebP.
 35 Rwanda stations (34 files), 40 Germany stations (37 files).
 
-The app loads a cover when a station plays. The file stays in the image cache
-of the device after that; there is no custom cache layer here.
+The app loads a cover when a station appears in a list or in the player. The
+file stays in the image cache of the device after that; there is no custom cache
+layer here.
 
 ## URL
 
@@ -19,6 +20,10 @@ permanently. Bump the tag for new art.
 size of every file. Station ids are Radio Browser UUIDs; curated Rwandan rows
 use the app's `curated:` ids.
 
+The app bundles its own copy of this map (`assets/stations/<cc>/stations.json`),
+so a new cover needs an app release to appear. The CDN does not push changes into
+a shipped app.
+
 ## Update it
 
 Regenerate the files from the app repository:
@@ -27,8 +32,9 @@ Regenerate the files from the app repository:
 node scripts/build-artwork-repo.mjs
 ```
 
-Then commit, tag a new version (`art-v2`), push, and change
-`ARTWORK_CDN_BASE` in the app.
+Then commit, tag a new version (`art-v2`), push, and set the
+new tag in `artwork.config.json` in the app repository. The build refuses to
+change the files under a tag that is already published.
 
 ## Provenance
 
