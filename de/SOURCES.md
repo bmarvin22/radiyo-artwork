@@ -495,3 +495,276 @@ This folder grows in state batches. The app repository's `batches/` folder recor
 | W RADIO FM | `w-radio-fm.webp` | 1080x1080 PNG | https://wiedmanrecords.com/wp-content/uploads/2026/04/logo-icono-w.png |
 | Studentenfunk | `studentenfunk.webp` | 1121x900 WEBP | https://studentenfunk-regensburg.de/wp-content/uploads/2018/04/linien-schrift.png |
 | Akademieradio | `akademieradio.webp` | 112x112 PNG (upscaled) | https://akademieradio.de/favicon.png?v=8j82yw9X9p |
+| *Christmas* MOVIE HITS (Christmas Movie Soundtracks, Christmas Film Music, Christmas Soundtracks, Christmas Songs, Holiday Movie Music, Holiday Movie Soundtracks, Christmas Classics, Christmas Score, Christmas Themes, Holiday Movies, Christmas Cinema, Winter Movie Music, Christmas Playlist) | `christmas-movie-hits-christmas-movie-soundtracks-chris.webp` | 2000x2000 JPEG | https://i.ibb.co/MyLrMRxP/CH-Movie.jpg |
+| 0R - COFFEE LOUNGE \|\| Background Music, Jazz, Lounge, Chill, Smooth, Acoustic, Soft Pop, Easy Listening, Relax, Cafe, Background, Mellow, Evening, Instrumental, Romantic, Soft Jazz | `0r-coffee-lounge-background-music-jazz-lounge.webp` | 2500x2500 PNG | https://i.ibb.co/LDb4Ctnb/COFFEE-LOUNGE.png |
+| 0R - 80s ROCK \|\| Classic Rock, Hard Rock, Pop Rock, Rock Hits, Guitar, Ballads, Hair Metal, Rock Anthems, Retro, Vintage, Arena Rock, Party Rock, Rock Classics, Melodic Rock | `0r-80s-rock-classic-rock-hard-rock.webp` | 2500x2500 PNG | https://i.ibb.co/hFC0q0h8/80s-Rock.png |
+| WDR 2 Rhein und Ruhr | `wdr-2-rhein-und-ruhr.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/57/bd/12/57bd12de-7b2d-e5e5-9355-b393cd2b7b6a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg |
+| WDR 1Live Diggi | `wdr-1live-diggi.webp` | 180x180 PNG (upscaled) | https://www1.wdr.de/radio/1live-diggi/resources-v5.122.3/img/favicon/apple-touch-icon.png |
+| # REMIX & PARTYBREAKS - Your House - EDM - HipHop - RnB - Techno - TechHouse - Top 40 Charts - Latin - DJ Mixtape RADIO | `remix-partybreaks-your-house-edm-hiphop-rnb.webp` | 800x800 PNG | https://i.ibb.co/1bdF482/REMIX-PARTYNBREAKS-LOGO-1.png |
+| 0R - 80s \|\| 80s Pop, 80s Hits, Synthpop, New Wave, Dance, Disco, Pop Classics, Retro, Teen Pop, Funk, Pop Rock, Chart Hits, 80s Dance, Nostalgic, Hit Songs | `0r-80s-80s-pop-80s-hits-synthpop.webp` | 2500x2500 PNG | https://i.ibb.co/Xxj9zX6w/80s.png |
+| __THE CHRISTMAS CHANNEL__ by rautemusik (rm.fm) | `the-christmas-channel-by-rautemusik-rm-fm.webp` | 180x180 PNG (upscaled) | https://christmas-channel.com/img/apple-touch-icon.png |
+| WDR5 | `wdr5.webp` | 1536x1152 JPEG | https://www1.wdr.de/radio/startseite/symbolbilder/wellen-logo100~_v-HintergrundL.jpg |
+| * COUNTRY \|\| Country Pop, Country Rock, Nashville, Americana, Folk, Southern Rock, Roadtrip, Storytelling, Acoustic, Feel Good, Heartland, Modern Country, Classic Country, Chill, Roots | `country-country-pop-country-rock-nashville-americana.webp` | 640x640 PNG | https://i.ibb.co/GyTyFSC/Country.png |
+| 0R - 90s \|\| 90s Pop, 90s Hits, Eurodance, Hip Hop, R&B, Grunge, Alternative, Techno, Trance, Dance, Chill, Boyband, Girlband, Pop Rock, Nostalgic | `0r-90s-90s-pop-90s-hits-eurodance.webp` | 2500x2500 PNG | https://i.ibb.co/S4y9mSR9/90s.png |
+| # Mainstage Charts - Your FESTIVAL Radio @ EDM - TECHNO - DJ MIXTAPES - RAVE -  LATIN - REGGAETON - MOOMBAHTON - RnB - DJ Charts - HIPHOP - ELECTRO - DEEP HOUSE -  DANCE - LOUNGE - CHILLOUT - SUMMER - IBIZA HOUSE - WEDDING - BACH - SOULFUL - BEACH - CLUB -  GERMANY DJ RADIO - PARTY - BREAKZ - POOL - POP - URBAN - HOT NEW MUSIC | `mainstage-charts-your-festival-radio-edm-techno.webp` | 1200x1200 JPEG | https://i.ibb.co/bbRPNdd/charts-mainstage.jpg |
+| WDR 2 Ostwestfalen-Lippe | `wdr-2-rhein-und-ruhr.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/57/bd/12/57bd12de-7b2d-e5e5-9355-b393cd2b7b6a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg |
+| Technolovers ELECTRO HOUSE | `technolovers-electro-house.webp` | 500x500 JPEG | https://i.ibb.co/B4R6kNj/Electrohouse-tl.jpg |
+| * 70s \|\| Oldies, 70er, Disco, Funk, Soul, Classic Pop, Retro, Kultsongs, Evergreens, Vinyl Vibes, Groovy, Feel Good, Nostalgie, Zeitlos, Charts | `70s-oldies-70er-disco-funk-soul-classic.webp` | 2500x2500 PNG | https://i.ibb.co/B2YbXkQG/70s.png |
+| 0R - BACH - CLASSICAL \|\| Classical, Baroque, Orchestra, Piano, Strings, Chamber Music, Solo Instrument, Sacred, Symphonies, Concertos, Melodic, Calm, Relaxing, Instrumental, Elegant | `0r-bach-classical-classical-baroque-orchestra-piano.webp` | 2500x2500 PNG | https://i.ibb.co/FbmVd1LG/Bach-KL.png |
+| WDR 2 Ruhrgebiet | `wdr-2-rhein-und-ruhr.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/57/bd/12/57bd12de-7b2d-e5e5-9355-b393cd2b7b6a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg |
+| * HYPERTECHNO \|\| Techno, Hard Techno, Hands Up, Industrial Techno, Rave, Acid Techno, Peak Time, Warehouse, Underground, Driving Beats, High Energy, Dark, Fast BPM, Club, Festival, Night | `hypertechno-techno-hard-techno-hands-up-industrial.webp` | 2500x2500 PNG | https://i.ibb.co/JRb5Cj0K/Hypertechno.png |
+| __SCHLAGER OLDIES__ by rautemusik (rm.fm) | `schlager-oldies-by-rautemusik-rm-fm.webp` | 512x512 JPEG | https://i.ibb.co/NNxSg2H/schlageroldies.jpg |
+| WDR Sportschau - 2. Fussball Bundesliga-Konferenz LIVE | `wdr-sportschau-2-fussball-bundesliga-konferenz-live.webp` | 180x180 PNG (upscaled) | https://www1.wdr.de/assets-v5.184.1/img/favicon/apple-touch-icon.png |
+| WDR 2 Münsterland | `wdr-2-rhein-und-ruhr.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/57/bd/12/57bd12de-7b2d-e5e5-9355-b393cd2b7b6a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg |
+| 0R - ROMANTIC PIANO \|\| Piano, Romantic, Soft, Classical, Ballads, Love, Calm, Relaxing, Slow, Instrumental, Evening, Peaceful, Background, Melodic, Gentle | `0r-romantic-piano-piano-romantic-soft-classical.webp` | 640x640 PNG | https://i.ibb.co/1tW9hJhd/Romantic-Piano.png |
+| Technolovers - MINIMAL | `technolovers-minimal.webp` | 500x500 JPEG | https://i.ibb.co/LncDTYz/MINIMAL-TL.jpg |
+| 0R - CLASSICAL HOTEL LOUNGE - CLASSICAL \|\| Classical, Lounge, Piano, Strings, Elegant, Relax, Instrumental, Calm, Soft, Background, Timeless, Melodic, Sophisticated, Evening, Smooth | `0r-classical-hotel-lounge-classical-classical-lounge.webp` | 2500x2500 PNG | https://i.ibb.co/ZRZdcBkj/Classical-Hotel-Lounge.png |
+| __DEUTSCHRAP__ by rautemusik (rm.fm) | `deutschrap-by-rautemusik-rm-fm.webp` | 512x512 JPEG | https://i.ibb.co/jMH358Y/deutschrap.jpg |
+| * FRENCHCORE \|\| Hardcore, Frenchcore, Uptempo, Hard Dance, Rave, Industrial, Speedcore, Bass, Extreme, Dark, Energy, Festival, Underground, Aggressive, Peak Time | `frenchcore-hardcore-frenchcore-uptempo-hard-dance-rave.webp` | 2500x2500 PNG | https://i.ibb.co/BHsTFjH4/FRENCHCORE.png |
+| - CHARTS <3 EINFACH....DEIN LIEBLINGSRADIO <3, BEST OF REMIXES, CLUB, DANCE, HANDSUP, MASHUP, REMIX, DJ / DEEJAY, LIVE, TANZMUSIK, GROOVE, EDM, HARD, RAVE, DEEP HOUSE, CHILLOUT, TOP 100, TOP 40, REMIX RADIO, MIX, LOUNGE, SUNSET, AFRO HOUSE, HARDSTYLE, EDM, BLACK, RNB, HIP HOP, MIX, DEEP, SLOW, SLEEP, GERMAN DEEJAY RADIO,  MIXED DJ SET, FESTIVAL, MAINSTREAM,  DE, US, EN RADIO | `charts-3-einfach-dein-lieblingsradio-3-best.webp` | 2500x2500 JPEG | https://i.ibb.co/vzVWgBK/einfach-nur-charts-Kopie.jpg |
+| # PartyHits - Dein Musikmix aus Ballermann, Apres Ski, Wiesn, Karneval, Silvesterparty, TOP 100 Party, Malle, Nonstop, DJ LIVE, Abriss, Feier, Bass, Feiermusik, Partymusik, Apres ski Party, Fussball Hits | `partyhits-dein-musikmix-aus-ballermann-apres-ski.webp` | 512x512 JPEG | https://i.ibb.co/GFBh5tm/rautemusik-partyhits.jpg |
+| * EDM FESTIVAL \|\| Festival EDM, Big Room, Mainstage, Electro House, Progressive House, Hard EDM, Drops, Anthems, Party, Energy, Club, Rave, Future EDM, Bass, Peak Time | `edm-festival-festival-edm-big-room-mainstage.webp` | 640x640 PNG | https://i.ibb.co/fV1R2Br2/EDM-Festival.png |
+| * 2000s \|\| 2000er, Pop, Charts, Dance, Electro, RnB, Club Hits, Party, Radio Hits, Mainstream, Teen Pop, Eurodance, Feel Good, Throwback, Klassiker | `2000s-2000er-pop-charts-dance-electro-rnb.webp` | 2500x2500 PNG | https://i.ibb.co/674Yy9b8/2000s.png |
+| WDR2 Rheinland | `wdr-sportschau-2-fussball-bundesliga-konferenz-live.webp` | 180x180 PNG (upscaled) | https://www1.wdr.de/resources-v5.184.1/img/favicon/apple-touch-icon.png |
+| WDR 2 Rhein und Ruhr -- (https) | `wdr-2-rhein-und-ruhr.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/57/bd/12/57bd12de-7b2d-e5e5-9355-b393cd2b7b6a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg |
+| * KARNEVAL \|\| Fasching, Fastnacht, Alaaf, Helau, Jeck, Jeckenparty, Karnevalsparty, Schunkeln, Stimmungsmusik, Feierlaune, Gute-Laune-Hits, Mitsinghits, Kölsche Hits, Karnevalshits, Rosenmontag, Weiberfastnacht, Straßenkarneval, Kostümparty, Narrensession, Büttenrede, Prunksitzung, Après-Ski, Ballermann, Schlagerparty, Partyklassiker, Festzeltstimmung, Tanzparty, Konfetti, Ausnahmezustand | `karneval-fasching-fastnacht-alaaf-helau-jeck-jeckenpar.webp` | 2500x2500 PNG | https://i.ibb.co/zVqzn51m/0-R-Karneval.png |
+| # TOP 100 - PartyBreakZ @ DJ Mixe, Partyremixe, Remix Radio, Remix Charts, DJ Remix, Mashup, Remix Hits, Deejay Remix Radio, Partymix, Dance Music, Techno & Hypertechno, Top40, Latin Charts, Reggaeton, Urban, HipHop, Club & Party Radio - & LIVE DJ SETS | `top-100-partybreakz-dj-mixe-partyremixe-remix.webp` | 800x800 JPEG | https://i.postimg.cc/CL8S62xj/Top-100-Paerybreak-Z.jpg |
+| 0R - EURO DANCE \|\| Eurodance, 90s Dance, Pop, Dance, Club, Party, Trance, Techno, Electronic, Vocal, Hits, Energetic, Beat, Night, Dancefloor | `0r-euro-dance-eurodance-90s-dance-pop.webp` | 2500x2500 PNG | https://i.ibb.co/7dJcRxVv/EURODANCE.png |
+| 0nlineradio VIVALDI | `0nlineradio-vivaldi.webp` | 512x512 JPEG | https://i.ibb.co/HKNTfSQ/VIVALDI-NEW.jpg |
+| __WACKENRADIO__ by rautemusik (rm.fm) | `wackenradio-by-rautemusik-rm-fm.webp` | 512x512 JPEG | https://i.ibb.co/rGpB2Bx/wackenradio.jpg |
+| Radio Bielefeld | `radio-bielefeld.webp` | 180x180 PNG (upscaled) | https://www.radiobielefeld.de/icons/apple-icon-180.png |
+| 1LIVE Chillout | `wdr-1live-diggi.webp` | 180x180 PNG (upscaled) | https://www1.wdr.de/radio/1live/resources-v5.143.2/img/favicon/apple-touch-icon.png |
+| 0R - BEETHOVEN - CLASSICAL \|\| Classical, Orchestra, Symphony, Piano, Strings, Chamber Music, Concertos, Solo Instrument, Elegant, Relaxing, Timeless, Melodic, Instrumental, Calm, Meditative | `0r-beethoven-classical-classical-orchestra-symphony-pi.webp` | 2500x2500 PNG | https://i.ibb.co/6JrNQTzQ/BEETHOVEN-KL.png |
+| WDR 3 HQ | `wdr-3-hq.webp` | 800x800 JPEG | https://www1.wdr.de/radio/wdr3/wdr3logo100~_v-square-m.jpg |
+| 0R - SOFT ROCK \|\| Rock, Pop Rock, Ballads, Classic Rock, Soft, Guitar, Melodic, 70s, 80s, 90s, Easy Listening, Romantic, Hits, Mellow, Nostalgic | `0r-soft-rock-rock-pop-rock-ballads.webp` | 2500x2500 PNG | https://i.ibb.co/ZpnRsBPM/Soft-Rock.png |
+| WDR 2 Bergisches Land | `wdr-2-rhein-und-ruhr.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/57/bd/12/57bd12de-7b2d-e5e5-9355-b393cd2b7b6a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg |
+| WDR 4 Rhein und Ruhr | `wdr-4-rhein-und-ruhr.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2e/ba/65/2eba65dd-19bb-e5b7-2775-67d8c2e6abbc/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg |
+| 1LIVE DIGGI -- (https) | `wdr-1live-diggi.webp` | 180x180 PNG (upscaled) | https://www1.wdr.de/radio/1live-diggi/resources-v5.122.3/img/favicon/apple-touch-icon.png |
+| 0nlineradio COUNTRY | `0nlineradio-country.webp` | 512x512 JPEG | https://i.ibb.co/qmK33Rk/country.jpg |
+| __BREAKZ.FM__ by rm.fm (rautemusik) | `breakz-fm-by-rm-fm-rautemusik.webp` | 512x512 PNG | https://breakz.fm/assets/logo.png |
+| WDR Cosmo adaptive | `wdr-cosmo-adaptive.webp` | 600x600 PNG | https://images.seeklogo.com/logo-png/46/1/cosmo-wdr-logo-png_seeklogo-461401.png |
+| WDR 4 Rheinland | `wdr-4-rhein-und-ruhr.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2e/ba/65/2eba65dd-19bb-e5b7-2775-67d8c2e6abbc/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg |
+| Radio Köln | `radio-koln.webp` | 512x512 PNG | https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/0185-10-28.png |
+| Radio RSG | `radio-rsg.webp` | 512x512 PNG | https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/01ae-10-28.png |
+| __KARNEVAL__ by rautemusik (rm.fm) | `karneval-by-rautemusik-rm-fm.webp` | 512x512 JPEG | https://i.ibb.co/GHPKzgV/karneval.jpg |
+| Antenne Münster | `antenne-munster.webp` | 512x512 PNG | https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/01a1-10-28.png |
+| Technolovers - TECHNO | `technolovers-techno.webp` | 500x500 JPEG | https://i.ibb.co/ScwBQ49/TECHNO-TL.jpg |
+| WDR 5 Nachrichten | `wdr-5-nachrichten.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/22/23/7e/22237ef9-35ae-360d-9e03-0f6f3b31e9ab/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg |
+| WDR 5 [aac] | `wdr-5-nachrichten.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/22/23/7e/22237ef9-35ae-360d-9e03-0f6f3b31e9ab/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg |
+| 0nlineradio HÄNDEL | `0nlineradio-handel.webp` | 512x512 JPEG | https://i.ibb.co/y8Pcv7T/HA-NDEL-NEW.jpg |
+| WDR Event | `wdr-sportschau-2-fussball-bundesliga-konferenz-live.webp` | 180x180 PNG (upscaled) | https://www1.wdr.de/resources-v5.122.3/img/favicon/apple-touch-icon.png |
+| WDR4 Rheinland | `wdr-4-rhein-und-ruhr.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2e/ba/65/2eba65dd-19bb-e5b7-2775-67d8c2e6abbc/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg |
+| Technolovers FM - HYPERTECHNO | `technolovers-fm-hypertechno.webp` | 500x500 PNG | https://i.ibb.co/qj4zjZ7/Technolovers-HYPERTECHNO-LOGO.png |
+| #RAVE RADIO - 100% PURE TECHNO, HYPERTECHNO & HARD HOUSE | `rave-radio-100-pure-techno-hypertechno-hard.webp` | 2500x2500 PNG | https://i.ibb.co/Qj64JNTn/Technolovers-vorlage-2500px-2027.png |
+| WDR2 Münsterland | `wdr-sportschau-2-fussball-bundesliga-konferenz-live.webp` | 180x180 PNG (upscaled) | https://www1.wdr.de/resources-v5.184.1/img/favicon/apple-touch-icon.png |
+| WDR4 Südwestfalen | `wdr-4-rhein-und-ruhr.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2e/ba/65/2eba65dd-19bb-e5b7-2775-67d8c2e6abbc/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg |
+| WDR2 Rhein und Ruhr | `wdr-sportschau-2-fussball-bundesliga-konferenz-live.webp` | 180x180 PNG (upscaled) | https://www1.wdr.de/resources-v5.184.1/img/favicon/apple-touch-icon.png |
+| WDR2 Aachen und Region | `wdr-sportschau-2-fussball-bundesliga-konferenz-live.webp` | 180x180 PNG (upscaled) | https://www1.wdr.de/resources-v5.184.1/img/favicon/apple-touch-icon.png |
+| Radio Bonn/Rhein-Sieg | `radio-bonn-rhein-sieg.webp` | 1400x1400 PNG | https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/0143-24-5.png |
+| WDR2 Ruhrgebiet | `wdr-sportschau-2-fussball-bundesliga-konferenz-live.webp` | 180x180 PNG (upscaled) | https://www1.wdr.de/resources-v5.184.1/img/favicon/apple-touch-icon.png |
+| Radio Gütersloh | `radio-gutersloh.webp` | 180x180 PNG (upscaled) | https://www.radioguetersloh.de/icons/apple-icon-180.png |
+| ~~ CHARTHITS~~ ChartHits.FM ~~ House, Dance, Electro, Techno, Charts, Top40, Pop, EDM, Afro House, Deep House, Techhouse, Festival, Top Charts, Hits, DJ Live Set, Remix, Radio Charts | `charthits-charthits-fm-house-dance-electro-techno.webp` | 800x800 PNG | https://i.postimg.cc/zGcGsFCb/Charthits-rm.png |
+| WDR 2 Südwestfalen | `wdr-2-rhein-und-ruhr.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/57/bd/12/57bd12de-7b2d-e5e5-9355-b393cd2b7b6a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg |
+| Radio Siegen 88.2 FM | `radio-siegen-88-2-fm.webp` | 512x512 PNG | https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/01b1-15-28.png |
+| __LOVEHITS__ by rautemusik (rm.fm) | `lovehits-by-rautemusik-rm-fm.webp` | 512x512 JPEG | https://i.ibb.co/thKTGN3/lovehits.jpg |
+| #1 - NICHT EINSCHALTEN -- !!! Nichts außer House - EDM - HipHop - RnB - Techno - TechHouse - Top 40 Charts - Latin - Afro - Sunset - Beach - DJ Mixtape RADIO | `1-nicht-einschalten-nichts-au-er-house.webp` | 2500x2500 JPEG | https://i.ibb.co/gbvzvf8w/nichts-breakz.jpg |
+| WDR 4 Ostwestfalen-Lippe | `wdr-4-rhein-und-ruhr.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2e/ba/65/2eba65dd-19bb-e5b7-2775-67d8c2e6abbc/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg |
+| WDR 4 Münsterland | `wdr-4-rhein-und-ruhr.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2e/ba/65/2eba65dd-19bb-e5b7-2775-67d8c2e6abbc/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg |
+| Radio Euskirchen | `radio-euskirchen.webp` | 512x512 PNG | https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/0162-10-28.png |
+| RADIO 21 Nordrhein-Westfalen | `radio-21-nordrhein-westfalen.webp` | 6773x6773 PNG | https://www.radio21.de/fileadmin/footer-logos/The_WOLF_Reduktion_RGB_WH.svg |
+| WDR4 Ruhrgebiet | `wdr-4-rhein-und-ruhr.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2e/ba/65/2eba65dd-19bb-e5b7-2775-67d8c2e6abbc/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg |
+| * RAVE * YOUR NEXT RAVE STARTS HERE @ Technolovers.fm | `rave-radio-100-pure-techno-hypertechno-hard.webp` | 2500x2500 PNG | https://i.ibb.co/Qj64JNTn/Technolovers-vorlage-2500px-2027.png |
+| EPIC CLASSICAL - Classical Violin | `epic-classical-classical-violin.webp` | 1200x1200 JPEG | https://i.ibb.co/DkDPhcZ/Violin.jpg |
+| WDR Sportschau - 1. Fussball Bundesliga-Konferenz LIVE | `wdr-sportschau-2-fussball-bundesliga-konferenz-live.webp` | 180x180 PNG (upscaled) | https://www1.wdr.de/assets-v5.184.1/img/favicon/apple-touch-icon.png |
+| 1LIVE DIGGI | `wdr-1live-diggi.webp` | 180x180 PNG (upscaled) | https://www1.wdr.de/radio/1live-diggi/resources-v5.184.1/img/favicon/apple-touch-icon.png |
+| EPIC CLASSICAL - Classical Pan Flute | `epic-classical-classical-pan-flute.webp` | 1200x1200 JPEG | https://i.ibb.co/R2FqgKq/Pan-Flute.jpg |
+| Kinderweihnacht | `kinderweihnacht.webp` | 640x640 JPEG | https://assets.laut.fm/556edfa6b0f982dec8a2ba457dc1b440?t=_640x640 |
+| 0nlineradio BRAZIL | `0nlineradio-brazil.webp` | 300x300 JPEG | https://i.ibb.co/s90pDjm/brazil.jpg |
+| Hellweg Radio | `hellweg-radio.webp` | 512x512 PNG | https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/01b4-22-28.png |
+| Radio Duisburg | `radio-duisburg.webp` | 1400x1400 PNG | https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/0156-10-5.png |
+| !REMIX! MASHUP RADIO | `remix-mashup-radio.webp` | 800x800 PNG | https://i.ibb.co/jbJkcvt/BREAKZ-FM-LOGO.png |
+| Antenne NRW | `antenne-nrw.webp` | 512x512 PNG | https://antenne.nrw/wp-content/uploads/2025/07/cropped-ANRW-Favicon.png |
+| WDR 2 Aachen und Region | `wdr-2-rhein-und-ruhr.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/57/bd/12/57bd12de-7b2d-e5e5-9355-b393cd2b7b6a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg |
+| Radio ENERGY NRW | `radio-energy-nrw.webp` | 444x519 PNG | https://www.energy.de/themes/nrj_energy/assets/images/logo/ENERGY_Logo_OnDark.svg |
+| Radio Sauerland | `radio-sauerland.webp` | 1400x1400 PNG | https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/017c-10-5.png |
+| Antenne Niederrhein | `antenne-niederrhein.webp` | 1400x1400 PNG | https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/0182-9-5.png |
+| Radio PARALAX - Chiptune- & Videogame Remixes - SSL Stream | `radio-paralax-chiptune-videogame-remixes-ssl-stream.webp` | 512x512 PNG | https://www.radio-paralax.de/wp-content/uploads/2018/06/cropped-RP-Mobile.png |
+| TranceBase.FM - AAC 96k | `trancebase-fm-aac-96k.webp` | 395x103 PNG (upscaled) | https://www.trancebase.fm/content/images/site/logo-trancebase.fm.png |
+| 0nline DEEJAY RADIO | `remix-mashup-radio.webp` | 800x800 PNG | https://i.ibb.co/jbJkcvt/BREAKZ-FM-LOGO.png |
+| WDR 3 Klassik | `wdr-sportschau-2-fussball-bundesliga-konferenz-live.webp` | 180x180 PNG (upscaled) | https://www1.wdr.de/resources/img/favicon/apple-touch-icon.png |
+| 1LIVE Mix der Woche | `1live-mix-der-woche.webp` | 512x288 JPEG (upscaled) | https://www1.wdr.de/radio/1live/app/loopstream-cover-1live-mix-der-woche-100~_v-TeaserAufmacher.jpg |
+| WDR 4 Aachen | `wdr-4-rhein-und-ruhr.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2e/ba/65/2eba65dd-19bb-e5b7-2775-67d8c2e6abbc/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg |
+| Radio Paloma Weihnachts-Schlager Stream | `radio-paloma-weihnachts-schlager-stream.webp` | 512x512 PNG | https://www.radiopaloma.de/storage/thumbs/512x512/r:1720783851/wb743sceh3du5.png |
+| RAdio 90.1 MG | `radio-90-1-mg.webp` | 512x512 PNG | https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/019b-10-28.png |
+| Radio Ennepe-Ruhr | `radio-ennepe-ruhr.webp` | 512x512 PNG | https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/0159-10-28.png |
+| 674FM | `674fm.webp` | 370x370 PNG | https://674.fm/wp-content/uploads/2023/09/674FM-Favicon-370x370.png |
+| TranceBase.FM - AAC+ 40k | `trancebase-fm-aac-96k.webp` | 395x103 PNG (upscaled) | https://www.trancebase.fm/content/images/site/logo-trancebase.fm.png |
+| 0nlineradio CINEMA HITS | `0nlineradio-cinema-hits.webp` | 300x300 JPEG | https://i.ibb.co/NysqyMR/cinema-hits.jpg |
+| WDR2 Südwestfalen | `wdr-sportschau-2-fussball-bundesliga-konferenz-live.webp` | 180x180 PNG (upscaled) | https://www1.wdr.de/resources-v5.184.1/img/favicon/apple-touch-icon.png |
+| WDR4 Aachen und Region | `wdr-4-rhein-und-ruhr.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2e/ba/65/2eba65dd-19bb-e5b7-2775-67d8c2e6abbc/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg |
+| Epic Lounge - DINNER LOUNGE | `epic-lounge-dinner-lounge.webp` | 1200x1200 JPEG | https://i.ibb.co/MhFMB2k/Dinner-Lounge.jpg |
+| Radio Essen | `radio-essen.webp` | 512x512 PNG | https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/015f-10-28.png |
+| Kölncampus | `kolncampus.webp` | 152x152 PNG (upscaled) | https://static.koelncampus.com/apple-touch-icon-precomposed.png |
+| EPIC CLASSICAL - Modern Classical | `epic-classical-modern-classical.webp` | 1200x1200 JPEG | https://i.ibb.co/375rVWt/Modern.jpg |
+| bigFM NRW | `bigfm-nrw.webp` | 1024x768 WEBP | https://image.atsw.de/atsw/production/2024-07/bigfm-nrw-web-clean-1600x1600.jpg?crop=1600%2C1200%2C0%2C150&h=&rect=0%2C150%2C1600%2C1200&w=800&width=1024 |
+| 0nlineradio KARNEVAL | `0nlineradio-karneval.webp` | 300x300 JPEG | https://i.ibb.co/CJkTX9Q/karneval.jpg |
+| Radio Hagen | `radio-hagen.webp` | 512x512 PNG | https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/016c-10-28.png |
+| WDR2 Bergisches Land | `wdr-sportschau-2-fussball-bundesliga-konferenz-live.webp` | 180x180 PNG (upscaled) | https://www1.wdr.de/resources-v5.184.1/img/favicon/apple-touch-icon.png |
+| Energy NRW | `radio-energy-nrw.webp` | 444x519 PNG | https://www.energy.de/themes/nrj_energy/assets/images/logo/ENERGY_Logo_OnDark.svg |
+| !DEEJAY MIXES! | `remix-mashup-radio.webp` | 800x800 PNG | https://i.ibb.co/jbJkcvt/BREAKZ-FM-LOGO.png |
+| DEEJAY-RADIO GERMANY | `remix-mashup-radio.webp` | 800x800 PNG | https://i.ibb.co/jbJkcvt/BREAKZ-FM-LOGO.png |
+| 3Chords allez Ist Punk | `3chords-allez-ist-punk.webp` | 512x512 PNG | https://streamd.de/wp-content/uploads/2020/03/cropped-favicon.png |
+| bigFM Nordrhein-Westfalen | `bigfm-nordrhein-westfalen.webp` | 1600x1600 WEBP | https://image.atsw.de/atsw/production/2023-09/bigfm_nrw_wappen_1600x1600.jpg |
+| RauteMusik K-POP | `rautemusik-k-pop.webp` | 400x400 JPEG | https://i.ibb.co/Kbvr4xf/k-pop-400x400.jpg |
+| WDR3 | `wdr-3-hq.webp` | 800x800 JPEG | https://www1.wdr.de/radio/wdr3/wdr3logo100~_v-square-m.jpg |
+| TECHNOTHORIUM | `technothorium.webp` | 120x120 PNG (upscaled) | https://assets.laut.fm/9658828545e209b495a0f7594937e470?t=_120x120 |
+| Antenne AC | `antenne-ac.webp` | 1400x1400 PNG | https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/0172-2-5.png |
+| Radio Oberhausen | `radio-oberhausen.webp` | 800x800 PNG | https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/01c7-2-28.png |
+| 1LIVE Fiehe | `1live-fiehe.webp` | 1536x1152 JPEG | https://www1.wdr.de/radio/1live/app/sendereihen-grafik-fiehe-100~_v-HintergrundL.jpg |
+| Antenne Münster Deutsch Pop | `antenne-munster.webp` | 512x512 PNG | https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/01a1-10-28.png |
+| Radio Mixtape - 90er | `radio-mixtape-90er.webp` | 1400x1400 PNG | https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/rami-13-5.png |
+| Radio Herford | `radio-herford.webp` | 180x180 PNG (upscaled) | https://www.radioherford.de/icons/apple-icon-180.png |
+| Kultradio24 | `kultradio24.webp` | 640x640 PNG | https://meinradio.com/?mr_logo=christmasradio24 |
+| Radio Altstastwelle | `radio-altstastwelle.webp` | 180x180 PNG (upscaled) | https://www.altstadtwelle.de/images/style-4/apple-touch-icon.png |
+| Backroad Country Radio | `backroad-country-radio.webp` | 1200x1200 JPEG | https://backroadcountryradio.com/assets/img/logo-1200.jpg |
+| TSCHAIKOWSKI by Epic Piano | `tschaikowski-by-epic-piano.webp` | 500x500 JPEG | https://i.ibb.co/hLKJJQS/Tschaikovski-PIANO.jpg |
+| WDR3 HD | `wdr-3-hq.webp` | 800x800 JPEG | https://www1.wdr.de/radio/wdr3/wdr3logo100~_v-square-m.jpg |
+| Radio PARALAX | `radio-paralax-chiptune-videogame-remixes-ssl-stream.webp` | 512x512 PNG | https://www.radio-paralax.de/wp-content/uploads/2018/06/cropped-RP-Mobile.png |
+| Radio Herne | `radio-herne.webp` | 1400x1400 PNG | https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/0178-12-5.png |
+| WDR 3 (adaptive bitrate) | `wdr-3-hq.webp` | 800x800 JPEG | https://www1.wdr.de/radio/wdr3/wdr3logo100~_v-square-m.jpg |
+| BreakZ.FM - Charts & Remixe | `breakz-fm-by-rm-fm-rautemusik.webp` | 512x512 PNG | https://breakz.fm/assets/logo.png |
+| Welle Niederrhein | `welle-niederrhein.webp` | 512x512 PNG | https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/0188-8-28.png |
+| Nordpolradio | `nordpolradio.webp` | 1174x912 WEBP | https://nordpolradio.de/_next/image?url=%2Flinkewitz-logo-Dd0bBa43.webp&w=2048&q=75 |
+| ImTakt | `imtakt.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| Epic Lounge - SAX HOUSE LOUNGE | `epic-lounge-sax-house-lounge.webp` | 1200x1200 JPEG | https://i.ibb.co/LJByzTs/sax-house-lounge.jpg |
+| Radio Bob! Rockt NRW | `radio-bob-rockt-nrw.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| WDR2 Ostwestfalen-Lippe | `wdr-sportschau-2-fussball-bundesliga-konferenz-live.webp` | 180x180 PNG (upscaled) | https://www1.wdr.de/resources-v5.184.1/img/favicon/apple-touch-icon.png |
+| WDR4 Rhein und Ruhr | `wdr-4-rhein-und-ruhr.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2e/ba/65/2eba65dd-19bb-e5b7-2775-67d8c2e6abbc/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg |
+| DOMRADIO | `domradio.webp` | 1200x630 JPEG | https://www.domradio.de/themes/custom/w21_dmr_theme/build/images/logo_1200x630.jpg |
+| Radio Emscher Lippe - Dein 80er Radio | `radio-emscher-lippe-dein-80er-radio.webp` | 512x512 PNG | https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/0166-10-28.png |
+| Antenne Unna – Dein 80er Radio | `antenne-unna-dein-80er-radio.webp` | 512x512 PNG | https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/01ba-10-28.png |
+| SchlagerRadio.FM | `schlagerradio-fm.webp` | 1548x1214 WEBP | https://www.schlagerradio.de/wp-content/themes/ella-radio-theme/assets/images/logo-with-slogan.png?v=2 |
+| I love music – I love radio | `i-love-music-i-love-radio.webp` | 96x96 PNG (upscaled) | https://ilovemusic.de/favicon.png |
+| Radio Arminia \| ASC-Livestream | `radio-arminia-asc-livestream.webp` | 512x512 JPEG | https://www.arminia-supporters-club.de/wp-content/uploads/2023/11/cropped-hp-icon.jpg |
+| Antenne Bethel | `antenne-bethel.webp` | 600x600 PNG | https://www.antenne-bethel.de/wp-content/uploads/2020/11/ablogo.png |
+| RADIO HAFENSTRASSE | `radio-hafenstrasse.webp` | 192x192 PNG (upscaled) | https://radio-hafenstrasse.de/wp-content/themes/radio-hafenstrasse-2025/images/favicon/android-icon-192x192.png |
+| Radio Lippe Welle Hamm - Christmas | `radio-lippe-welle-hamm-christmas.webp` | 512x512 PNG | https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/016f-10-28.png |
+| WDR4 Ostwestfalen-Lippe | `wdr-4-rhein-und-ruhr.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2e/ba/65/2eba65dd-19bb-e5b7-2775-67d8c2e6abbc/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg |
+| Radio Vest | `radio-vest.webp` | 512x512 PNG | https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/01ab-10-28.png |
+| Nerds and Geeks: THE STATION (128kbps) | `nerds-and-geeks-the-station-128kbps.webp` | 512x512 PNG | https://the.nag.zone/wp-content/uploads/2018/01/nag_the_station1.png |
+| Radio WMW | `radio-wmw.webp` | 512x512 PNG | https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/0146-10-28.png |
+| Post-Rock Nation Radio | `post-rock-nation-radio.webp` | 1024x1024 PNG | https://postrocknation.com/build/assets/logo-217f81c3.png |
+| Radio Westfalica | `radio-herford.webp` | 180x180 PNG (upscaled) | https://www.radiowestfalica.de/icons/apple-icon-180.png |
+| as.if.records \| radio | `as-if-records-radio.webp` | 1024x1024 WEBP | https://www.as-if-records.com/cdn/shop/files/as_if_records_logo_quad_black.png?width=1024&height=1024 |
+| Callshop Radio | `callshop-radio.webp` | 500x500 PNG | https://cdn.sanity.io/images/0smxd0yv/production/e21c49aec89f19279ac0b5d37a283e0a5be838c1-500x500.svg?auto=format |
+| ElectroZombies | `electrozombies.webp` | 512x512 JPEG | https://electrozombies.com/wp-content/uploads/electrozombies_bolt_icon_512x512px.jpg |
+| Radio Holiday | `radio-holiday.webp` | 1063x709 PNG | https://radioholiday.de/wp-content/uploads/2020/06/radio_holiday_logo-min.png |
+| I Love Party Hard | `i-love-music-i-love-radio.webp` | 96x96 PNG (upscaled) | https://ilovemusic.de/favicon.png |
+| Radio Mixtape - Oldies | `radio-mixtape-oldies.webp` | 1400x1400 PNG | https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/rami-8-5.png |
+| Antenne NRW 70er Hits | `antenne-nrw.webp` | 512x512 PNG | https://antenne.nrw/wp-content/uploads/2025/07/cropped-ANRW-Favicon.png |
+| WDR4 Münsterland | `wdr-4-rhein-und-ruhr.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2e/ba/65/2eba65dd-19bb-e5b7-2775-67d8c2e6abbc/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg |
+| Epic Lounge - JAZZHOP | `epic-lounge-jazzhop.webp` | 1200x1200 JPEG | https://i.ibb.co/9Hc5TxR/Jazz-Hop-Lounge.jpg |
+| Hitradio Mathildenhof | `hitradio-mathildenhof.webp` | 270x270 PNG | https://www.hitradio-mathildenhof.de/images/favicon.ico |
+| I♥MASHUP | `i-mashup.webp` | 480x480 PNG | https://play-lh.googleusercontent.com/9Bsg9IdeIU-PUUGdKBrTuW4YVf7A27s3Gb5xzIba-9snvadpIUxG61qwue_ooxmnww=w480-h960 |
+| WDR 3 Jazz | `wdr-sportschau-2-fussball-bundesliga-konferenz-live.webp` | 180x180 PNG (upscaled) | https://www1.wdr.de/apple-touch-icon.png |
+| XXL-Radio | `xxl-radio.webp` | 512x512 JPEG | https://www.xxl-radio.de/wp-content/uploads/2020/06/cropped-noimageavailable.jpg |
+| Hochschulradio Aachen | `hochschulradio-aachen.webp` | 512x512 WEBP | https://hochschulradio-aachen.de/wp-content/uploads/2026/09/hora-site-icon-512.png |
+| Laut.FM Befreite-Musik | `laut-fm-befreite-musik.webp` | 700x700 PNG | https://www.befreitemusik.de/wp-content/uploads/elementor/thumbs/bm_Logo_RadioFrau_klein_rund_1024x1024-pudrlsfgxjx5ohxvlycl2ujraorrhhkzd46dbvbsyg.png |
+| Antenne Unna | `antenne-unna-dein-80er-radio.webp` | 512x512 PNG | https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/01ba-10-28.png |
+| NEWS 89,4 | `news-89-4.webp` | 512x512 PNG | https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/01a4-10-28.png |
+| Radio MK | `radio-mk.webp` | 1400x1400 PNG | https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/0192-15-5.png |
+| Feebels World Radio | `feebels-world-radio.webp` | 300x300 PNG | https://feebels-world-radio.feebelsworld.workers.dev/assets/img/station-logo-300.png |
+| Kiepenkerl Songwriter | `kiepenkerl-songwriter.webp` | 512x512 JPEG | https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/0149-10-28.png |
+| Antenne Unna – Dein New Country Radio | `antenne-unna-dein-80er-radio.webp` | 512x512 PNG | https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/01ba-10-28.png |
+| BOBs Gothic Rock-Stream | `radio-bob-rockt-nrw.webp` | 1024x1024 WEBP | https://images.radiobob.de/files/2026-08/bobfest_2027_logo.png?crop=7843%2C7843%2Ccenter%2Cmiddle&rect=center%2Cmiddle%2C7843%2C7843&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
+| Radio K.W. | `radio-k-w.webp` | 512x512 PNG | https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/01c1-10-28.png |
+| TranceBase.FM | `trancebase-fm-aac-96k.webp` | 395x103 PNG (upscaled) | https://www.trancebase.fm/content/images/site/logo-trancebase.fm.png |
+| Slonsky Radio | `slonsky-radio.webp` | 512x512 PNG | https://slonskyradio.eu/wp-content/uploads/2023/11/cropped-slonskyradio-favicon.png |
+| karneval-radio.de | `karneval-radio-de.webp` | 1250x1250 PNG | https://www.fruits.co/favicon.svg |
+| Colognebeats | `colognebeats.webp` | 180x180 PNG (upscaled) | https://colognebeats.com/img/apple-touch-icon.png?v=fcbc340b |
+| NE-WS 89.4 | `news-89-4.webp` | 512x512 PNG | https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/01a4-10-28.png |
+| Campus FM Uni Duisburg/Essen | `campus-fm-uni-duisburg-essen.webp` | 3252x871 PNG | https://www.campusfm.info/_nuxt/CFM-logo-upper.BNO0f0no.png |
+| Radio Emscher Lippe - Dein Urban Radio | `radio-emscher-lippe-dein-80er-radio.webp` | 512x512 PNG | https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/0166-10-28.png |
+| Radio 91.2 | `radio-91-2.webp` | 512x512 PNG | https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/014d-10-28.png |
+| NOXX | `noxx.webp` | 1000x501 PNG | https://www.noxx.de/wp-content/uploads/sites/3/2025/09/noxx_logo.png |
+| Radio Velbert | `radio-velbert.webp` | 1280x1278 PNG | https://radiovelbert.de/favicon.png |
+| WDR 4 M�nsterland | `wdr-4-rhein-und-ruhr.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2e/ba/65/2eba65dd-19bb-e5b7-2775-67d8c2e6abbc/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg |
+| radio.XES – Metal | `radio-xes-metal.webp` | 256x256 PNG | https://radioxes.de/favicon.ico?v=20261105-red-x-icons |
+| Anntene Münster | `antenne-munster.webp` | 512x512 PNG | https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/01a1-10-28.png |
+| Altstadtwelle | `radio-altstastwelle.webp` | 180x180 PNG (upscaled) | https://www.altstadtwelle.de/images/style-4/apple-touch-icon.png |
+| Radio Siegen Dein 90er Radio | `radio-siegen-88-2-fm.webp` | 512x512 PNG | https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/01b1-15-28.png |
+| Radius 92.1 - Das Campusradio für Siegen | `radius-92-1-das-campusradio-fur-siegen.webp` | 1100x1080 PNG | https://radius921.de/wp-content/uploads/2026/05/Cafe-Teilchen-Logo-Druck-Farbe-300.png |
+| Nerds and Geeks: THE STATION (96kbps) | `nerds-and-geeks-the-station-128kbps.webp` | 512x512 PNG | https://the.nag.zone/wp-content/uploads/2018/01/nag_the_station1.png |
+| Radio Aix-Clusive | `radio-aix-clusive.webp` | 1200x1200 PNG | https://radio-aix-clusive.eu/img/logo-aix-1200.png |
+| Radio Cult Play | `radio-cult-play.webp` | 1993x1501 PNG | https://radiocultplay.de/wp-content/uploads/2025/10/LOGO-RCP-NEU-transparent.png |
+| Radio Erft | `radio-erft.webp` | 512x512 PNG | https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/015c-10-28.png |
+| Antenne Unna – Dein Lounge Radio | `antenne-unna-dein-80er-radio.webp` | 512x512 PNG | https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/01ba-10-28.png |
+| Radio Emscher Lippe - Dein Love Radio | `radio-emscher-lippe-dein-80er-radio.webp` | 512x512 PNG | https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/0166-10-28.png |
+| ntv Live Audio | `ntv-live-audio.webp` | 1384x862 PNG | https://www.n-tv.de/logo.svg |
+| AI.OnAir | `ai-onair.webp` | 512x512 PNG | https://ai-onair.com/wp-content/uploads/2026/06/cropped-AI-OnAirLogo.png |
+| Radio Mixtape - 80er | `radio-mixtape-80er.webp` | 1400x1400 PNG | https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/rami-2-5.png |
+| Radio Mixtape - Schlager | `radio-mixtape-schlager.webp` | 1400x1400 PNG | https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/rami-3-5.png |
+| Radio Larmo | `radio-larmo.webp` | 192x192 PNG (upscaled) | https://larmo.de/images/lfavicon/android-icon-192x192.png |
+| WDR 3 World | `wdr-sportschau-2-fussball-bundesliga-konferenz-live.webp` | 180x180 PNG (upscaled) | https://www1.wdr.de/apple-touch-icon.png |
+| Radio Vest aac | `radio-vest.webp` | 512x512 PNG | https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/01ab-10-28.png |
+| BN-Radio | `bn-radio.webp` | 512x512 PNG | https://bn-radio.de/wp-content/uploads/2021/09/cropped-pr-demo3-favicon.png |
+| WDR 4 S�dwestfalen | `wdr-4-rhein-und-ruhr.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2e/ba/65/2eba65dd-19bb-e5b7-2775-67d8c2e6abbc/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg |
+| Radio Köln [MP3-128kbit] | `radio-koln.webp` | 512x512 PNG | https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/0185-10-28.png |
+| Radio Haspe | `radio-haspe.webp` | 2048x2048 PNG | https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQe4NolRl33-Hj_fcNCeqOwpgCEc3v16G10bxepTFuAEMbLGLwceG8RTipCXVlrDFgUHAd8XzsSqITLD-Ok-o4kG7tV6CKT9w11kFnvQ6mTXXnWTMEnFnUPh-PhV28WiuUlQp6nKmQatp06HG4E-_di65qlvd0CG8fNC8QElY1fB_b8NeIBwqxynDHgpgx5AWQSS60D2sdUPvE014rMTReTIRg |
+| bonn.fm | `bonn-fm.webp` | 1000x1146 WEBP | https://i0.wp.com/bonn.fm/wp-content/uploads/2021/06/bonnfm-logo-kopfhoerer-farbig.png?fit=1000%2C1146&ssl=1 |
+| WDR Lokalzeit Ruhr | `wdr-lokalzeit-ruhr.webp` | 1600x900 JPEG | https://www1.wdr.de/fernsehen/programmschema-fernsehen-102~_v-gseagaleriexl.jpg |
+| Latehome Radio | `latehome-radio.webp` | 244x244 PNG (upscaled) | https://latehome.de/user/themes/quark2/images/favicon.png |
+| Powertrance Two | `imtakt.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| Radio NRW | `radio-nrw.webp` | 1000x1000 PNG | https://radionrw.de/assets/uploads/icon/favicon.svg |
+| Retrowelle 2 - Das Melodienradio (neu) | `retrowelle-2-das-melodienradio-neu.webp` | 3878x1025 PNG | https://www.retrowelle.com/wp-content/uploads/2023/12/Logo-mit-Slogan.png |
+| WDR Lokalzeit Münsterland | `wdr-lokalzeit-ruhr.webp` | 1600x900 JPEG | https://www1.wdr.de/fernsehen/programmschema-fernsehen-102~_v-gseagaleriexl.jpg |
+| Slonski MusikBox | `slonski-musikbox.webp` | 1174x544 JPEG | https://www.slonski-musikbox.de/Joomla/images/Linki/logo_Opola_2.jpg |
+| Radio Emscher Lippe - Dein Deutschpop Radio | `radio-emscher-lippe-dein-80er-radio.webp` | 512x512 PNG | https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/0166-10-28.png |
+| STREETFIGHTER | `streetfighter.webp` | 180x180 WEBP (upscaled) | https://www.radio.de/assets/fav/apple-touch-icon.png |
+| WDR Lokalzeit Dortmund | `wdr-lokalzeit-ruhr.webp` | 1600x900 JPEG | https://www1.wdr.de/fernsehen/programmschema-fernsehen-102~_v-gseagaleriexl.jpg |
+| 100% Radio-Zoom.de | `100-radio-zoom-de.webp` | 512x512 PNG | https://www.radio-zoom.de/fileadmin/template_2022/image/favicon.png |
+| WDR Lokalzeit Südwestfalen | `wdr-lokalzeit-ruhr.webp` | 1600x900 JPEG | https://www1.wdr.de/fernsehen/programmschema-fernsehen-102~_v-gseagaleriexl.jpg |
+| Modul303 [MP3 160k] | `modul303-mp3-160k.webp` | 1280x398 PNG | https://www.modul303.com/wp-content/uploads/2026/12/cropped-modul303-weihnachts-logo.png |
+| Radio Rheinland | `radio-rheinland.webp` | 2048x2048 PNG | https://radiorheinland.de/assets/images/station.png |
+| Radio Emscher Lippe - Dein Lounge Radio | `radio-emscher-lippe-dein-80er-radio.webp` | 512x512 PNG | https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/0166-10-28.png |
+| Radio Fox and More | `radio-fox-and-more.webp` | 960x960 JPEG | https://foxandmore.de/wp-content/uploads/2023/08/image.jpg |
+| lunico | `lunico.webp` | 512x512 PNG | https://l-unico.uni-paderborn.de/wp-content/uploads/2016/05/cropped-LUniCo-icon.png |
+| Antenne Sauerland | `antenne-sauerland.webp` | 512x512 JPEG | https://antenne-sauerland.de/wp-content/uploads/2024/03/cropped-AN-Logo-Webseite-20012023-512-512.jpg |
+| Radio Leverkusen | `radio-leverkusen.webp` | 512x512 PNG | https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/018b-10-28.png |
+| Radio Köln - Dein Karnevalsradio High | `radio-koln.webp` | 512x512 PNG | https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/0185-10-28.png |
+| Star Fm NRW 192kbps | `star-fm-nrw-192kbps.webp` | 1024x1024 JPEG | https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3f/44/1d/3f441d9c-2b36-8e95-0ac7-6b1ef0487490/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.jpg |
+| Andreas Schroeder | `andreas-schroeder.webp` | 800x800 JPEG | https://www1.wdr.de/radio/wdr4/wdrvier-logo-100~_v-square-m.jpg |
+| Rainer Peter | `kiepenkerl-songwriter.webp` | 512x512 JPEG | https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/0149-10-28.png |
+| WDR Lokalzeit Duisburg | `wdr-lokalzeit-ruhr.webp` | 1600x900 JPEG | https://www1.wdr.de/fernsehen/programmschema-fernsehen-102~_v-gseagaleriexl.jpg |
+| radio.XES – Gothic | `radio-xes-metal.webp` | 256x256 PNG | https://radioxes.de/favicon.ico?v=20261105-red-x-icons |
+| WDR Lokalzeit Bonn | `wdr-lokalzeit-ruhr.webp` | 1600x900 JPEG | https://www1.wdr.de/fernsehen/programmschema-fernsehen-102~_v-gseagaleriexl.jpg |
+| WDR Lokalzeit Aachen | `wdr-lokalzeit-ruhr.webp` | 1600x900 JPEG | https://www1.wdr.de/fernsehen/programmschema-fernsehen-102~_v-gseagaleriexl.jpg |
+| REMIX RADIO GERMANY | `remix-mashup-radio.webp` | 800x800 PNG | https://i.ibb.co/jbJkcvt/BREAKZ-FM-LOGO.png |
+| Jumpstyle Sound Radio | `imtakt.webp` | 1200x1200 PNG | https://laut.fm/assets/images/lautfm/lautfm-logo-share-image.png |
+| Radio MK (for Neo Radio) | `radio-mk.webp` | 1400x1400 PNG | https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/0192-15-5.png |
+| RHB1 | `rhb1.webp` | 512x512 PNG | https://rhb1.de/wp-content/uploads/2026/06/cropped-cropped-1760038714339-bearbeitet-bearbeitet.png |
+| RadioHBR | `radiohbr.webp` | 512x512 PNG | https://heukelbach.org/wp-content/uploads/2025/05/cropped-heukelbach-bildmarke-favicon-1.png |
+| Sprockytown | `rhb1.webp` | 512x512 PNG | https://rhb1.de/wp-content/uploads/2026/06/cropped-cropped-1760038714339-bearbeitet-bearbeitet.png |
+| Radio-Vest 90.8 | `radio-vest.webp` | 512x512 PNG | https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/01ab-10-28.png |
+| Radio Zeitreise | `radio-zeitreise.webp` | 1000x1000 WEBP | https://radiozeitreise.de/senderlogo.webp |
+| Radio Geschmack | `radio-geschmack.webp` | 600x600 PNG | https://radiogeschmack.de/media/picture/logo01.png |
+| 674FM Event | `674fm.webp` | 370x370 PNG | https://674.fm/wp-content/uploads/2023/09/674FM-Favicon-370x370.png |
+| I Love The Office | `i-love-music-i-love-radio.webp` | 96x96 PNG (upscaled) | https://ilovemusic.de/favicon.png |
+| WDR Lokalzeit Bergisches Land | `wdr-lokalzeit-ruhr.webp` | 1600x900 JPEG | https://www1.wdr.de/fernsehen/programmschema-fernsehen-102~_v-gseagaleriexl.jpg |
+| Ruhrpott Treff | `ruhrpott-treff.webp` | 180x180 PNG (upscaled) | https://www.shoutcast.com/apple-touch-icon.png |
+| WDR Lokalzeit Düsseldorf | `wdr-lokalzeit-ruhr.webp` | 1600x900 JPEG | https://www1.wdr.de/fernsehen/programmschema-fernsehen-102~_v-gseagaleriexl.jpg |
+| Radio Emscher Lippe - Dein 90er Radio | `radio-emscher-lippe-dein-80er-radio.webp` | 512x512 PNG | https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/0166-10-28.png |
+| Radio Emscher Lippe - Dein Rock Radio | `radio-emscher-lippe-dein-80er-radio.webp` | 512x512 PNG | https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/0166-10-28.png |
+| Radio Emscher Lippe - Dein Top40 Radio | `radio-emscher-lippe-dein-80er-radio.webp` | 512x512 PNG | https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/0166-10-28.png |
+| Radio Emscher Lippe - Dein Schlager Radio | `radio-emscher-lippe-dein-80er-radio.webp` | 512x512 PNG | https://logos-der-nrwlokalradios.s3.eu-central-1.amazonaws.com/0166-10-28.png |
+| NRW1 | `bigfm-nrw.webp` | 1024x768 WEBP | https://image.atsw.de/atsw/production/2024-07/bigfm-nrw-web-clean-1600x1600.jpg?crop=1600%2C1200%2C0%2C150&h=&rect=0%2C150%2C1600%2C1200&w=800&width=1024 |
+| Cubanradiolive | `cubanradiolive.webp` | 640x640 PNG | https://assets.laut.fm/ce9fe937da438d1bcb1f84724f1d76aa?t=_640x640 |
+| Discosound-Radio | `discosound-radio.webp` | 200x101 PNG (upscaled) | https://et-host.de/assets/ethost-homepage-logo.png |
+| Fire Radio | `fire-radio.webp` | 180x180 PNG (upscaled) | https://www.fireradio.fm/apple-touch-icon.png |
+| ERO Radio 1 | `ero-radio-1.webp` | 512x512 PNG | https://ero-radio.de/assets/img/favicon-512.png |
+| Radio-Rob | `radio-rob.webp` | 512x512 JPEG | https://roberto-mattei.com/wp-content/uploads/2019/04/cropped-cd14ff26372007320caaedc525a7aae4127671455884754623.jpg |
+| Wolke7 | `wolke7.webp` | 600x600 WEBP | https://cdn-profiles.tunein.com/s311063/images/logog.png?t=890 |
+| RadioBaj Live | `radiobaj-live.webp` | 300x99 JPEG (upscaled) | https://www.radiobaj.com/images/logo.jpg |
+| NRW Paradiso | `nrw-paradiso.webp` | 192x192 PNG (upscaled) | https://www.paradiso.de/assets/favicons/apple-icon.png |
+| Radio Surfstaion | `radio-surfstaion.webp` | 1080x1080 PNG | https://radio-surfstation.com/assets/img/radio-surfstation-mic.png?v=0.1.65 |
+| Feierfreund | `feierfreund.webp` | 1024x1024 WEBP | https://images.feierfreund.de/files/2020-04/90s90s_logo_schwarz-auf-gruen_1000x1000.jpg?crop=4167%2C4167%2C0%2C0&rect=0%2C0%2C4167%2C4167&fit=crop&crop=faces&w=80&h=80&dpr=1&blur=10&width=1024&height=1024 |
