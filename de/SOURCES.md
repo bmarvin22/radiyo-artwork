@@ -1796,3 +1796,4 @@ This folder grows in state batches. The app repository's `batches/` folder recor
 | N90 4.. BEAT | `n90-4-beat.webp` | 512x512 PNG | https://www.n904beat.de/storage/thumbs/512x512/r:1728554662/3fq0seq93uy43.png |
 | Radio Leipzig - Wir lieben Leipzig | `radio-leipzig-wir-lieben-leipzig.webp` | 180x180 PNG | https://www.radioleipzig.de/favicon.ico |
 | TeutoRadio | `teutoradio.webp` | 3130x2043 JPEG | https://teutoradio.de/wp-content/uploads/2018/08/teutoradio1-1.jpg |
+| REYFM - #original (64kbps) | `reyfm-original-64kbps.webp` | 512x512 PNG | https://rey.fm/icons/icon-512.png |
